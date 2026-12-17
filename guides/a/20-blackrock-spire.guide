@@ -1,0 +1,92 @@
+guide okamis-dungeon-leveling/a/20-blackrock-spire
+title Blackrock Spire (quests and farm)
+levels 57-59
+zone map 1427
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, blackrock spire
+why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 59.
+next okamis-dungeon-leveling/a/21-stratholme
+version 1
+
+step Prospector Ironboot
+  zone map 1446
+  when available 4788
+  tip In Tanaris. Pick up the Blackrock Spire quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 4788 "The Final Tablets" npc 10460
+
+step Kibler
+  zone map 1418
+  tip In Badlands.
+  accept 4729 "Kibler's Exotic Pets" npc 10260
+  turnin 4729 "Kibler's Exotic Pets" npc 10260
+  accept 4862 "En-Ay-Es-Tee-Why" npc 10260
+
+step Helendis Riverhorn
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4701 "Put Her Down" npc 9562
+
+step Mayara Brightwing
+  zone map 1428
+  when available 4765
+  tip In Burning Steppes.
+  accept 4765 "Delivery to Ridgewell" npc 9565
+
+step Count Remington Ridgewell
+  zone map 1453
+  when onquest 4765
+  tip In Stormwind City.
+  turnin 4765 "Delivery to Ridgewell" npc 2285
+
+step Blackrock Spire: quest run
+  zone map 1427
+  tip This is Lower Blackrock Spire. Urok Doomhowl: plant the Roughshod Pike in the skull pile with Omokk's Head for waves and a large quest reward. For Mother's Milk, get poisoned by Mother Smolderweb and hand it in before it wears off.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Blackrock Spire" @34.8,85.3 map 1427 live
+  complete 4788 "The Final Tablets" @34.8,85.3 map 1427 live
+  complete 4701 "Put Her Down" @34.8,85.3 map 1427 live
+  complete 4862 "En-Ay-Es-Tee-Why" @34.8,85.3 map 1427 live
+  accept 5001 "Bijou's Belongings" @34.8,85.3 map 1427 live npc 10257 optional
+  complete 5001 "Bijou's Belongings" @34.8,85.3 map 1427 live optional
+  turnin 5001 "Bijou's Belongings" @34.8,85.3 map 1427 live npc 10257 optional
+  accept 5002 "Message to Maxwell" @34.8,85.3 map 1427 live npc 10257 optional
+  accept 4867 "Urok Doomhowl" @34.8,85.3 map 1427 live npc 10799 optional
+  complete 4867 "Urok Doomhowl" @34.8,85.3 map 1427 live optional
+  turnin 4867 "Urok Doomhowl" @34.8,85.3 map 1427 live npc 10799 optional
+
+step Blackrock Spire: farm to level 59
+  tip Ogre, troll and orc floors are packed back to back. The spider and worg wings die fastest.
+  tip About 18,000 XP per hour from kills at level 58 in a group of five (estimated from spawn counts, no rested XP). Expect around 16 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 59
+
+step Kibler
+  zone map 1418
+  when complete 4862
+  tip In Badlands.
+  turnin 4862 "En-Ay-Es-Tee-Why" npc 10260
+
+step Marshal Maxwell
+  zone map 1428
+  when onquest 5002
+  tip In Burning Steppes.
+  turnin 5002 "Message to Maxwell" npc 9560
+
+step Helendis Riverhorn
+  zone map 1428
+  when complete 4701
+  tip In Burning Steppes.
+  turnin 4701 "Put Her Down" npc 9562
+
+step Prospector Ironboot
+  zone map 1446
+  when complete 4788
+  tip In Tanaris.
+  turnin 4788 "The Final Tablets" npc 10460
+
+step Level 59 check
+  tip If you are short of 59 after the hand-ins, do another clear of Blackrock Spire. Otherwise train, repair and go on.
+  level 59

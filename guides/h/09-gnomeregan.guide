@@ -1,0 +1,81 @@
+guide okamis-dungeon-leveling/h/09-gnomeregan
+title Gnomeregan (quests and farm)
+levels 33-34
+zone map 1426
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, gnomeregan
+why 6 quests for the first run, then repeat clears to 34.
+next okamis-dungeon-leveling/h/10-scarlet-monastery
+version 1
+
+step Nogg
+  zone map 1454
+  tip In Orgrimmar. Pick up the Gnomeregan quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 2841 "Rig Wars" npc 3412
+
+step Sovik
+  zone map 1454
+  tip In Orgrimmar.
+  accept 2842 "Chief Engineer Scooty" npc 3413 -- Ends with a goblin transponder from Booty Bay that takes Horde straight to Gnomeregan.
+
+step Scooty
+  zone map 1434
+  tip In Stranglethorn Vale.
+  turnin 2842 "Chief Engineer Scooty" npc 7853
+  accept 2843 "Gnomer-gooooone!" npc 7853 -- Scooty finishes this on the spot. After it you can use the goblin transponder here, straight to Gnomeregan.
+  turnin 2843 "Gnomer-gooooone!" npc 7853
+
+step Gnomeregan: quest run
+  zone map 1426
+  tip Bring the dungeon quests, the kills alone are slow. Emi Shortfuse starts the trogg waves before Grubbis. Jump from the Electrocutioner's platform into the bay. On Thermaplugg, one player presses the red button on each bomb machine.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Gnomeregan" @22,38.7 map 1426 live
+  accept 2904 "A Fine Mess" @22,38.7 map 1426 live npc 7850 optional
+  complete 2904 "A Fine Mess" @22,38.7 map 1426 live optional
+  accept 2945 "Grime-Encrusted Ring" item 9326 optional
+  turnin 2945 "Grime-Encrusted Ring" @22,38.7 map 1426 live object 142487 optional
+  accept 2949 "Return of the Ring" @22,38.7 map 1426 live object 142487 optional
+  complete 2841 "Rig Wars" @22,38.7 map 1426 live
+
+step Gnomeregan: farm to level 34
+  tip Trogg tunnels and the Hall of Gears have the best packs. The run is long, so one full clear is usually enough.
+  tip About 15,000 XP per full clear from kills at level 33 in a group of five (kill speed from logged runs, no rested XP). Expect around 2 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 34
+
+step Krazek
+  zone map 1434
+  when available 95789
+  tip In Stranglethorn Vale. Some stops also give quests for the next dungeons.
+  accept 95789 "Shady Saltseers" npc 773
+
+step Krazek
+  zone map 1434
+  when available 95791
+  tip In Stranglethorn Vale.
+  accept 95791 "The Saltseer Captain" npc 773
+
+step Scooty
+  zone map 1434
+  when complete 2904
+  tip In Stranglethorn Vale.
+  turnin 2904 "A Fine Mess" npc 7853
+
+step Nogg
+  zone map 1454
+  when onquest 2949
+  tip In Orgrimmar.
+  turnin 2949 "Return of the Ring" npc 3412
+
+step Nogg
+  zone map 1454
+  when complete 2841
+  tip In Orgrimmar.
+  turnin 2841 "Rig Wars" npc 3412
+
+step Level 34 check
+  tip If you are short of 34 after the hand-ins, do another clear of Gnomeregan. Otherwise train, repair and go on.
+  level 34

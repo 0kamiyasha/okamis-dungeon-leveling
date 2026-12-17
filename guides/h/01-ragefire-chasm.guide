@@ -1,0 +1,128 @@
+guide okamis-dungeon-leveling/h/01-ragefire-chasm
+title Ragefire Chasm (quests and farm)
+levels 13-17
+zone map 1454
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, ragefire chasm
+why Starts at 13, the first level a dungeon pays. Below that, use a starting zone guide. 5 quests for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 17.
+next okamis-dungeon-leveling/h/02-ruins-of-lordaeron
+version 1
+
+step Varimathras
+  zone map 1458
+  tip In Undercity. Pick up the Ragefire Chasm quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 5725 "The Power to Destroy..." npc 2425
+
+step Rahauro
+  zone map 1456
+  tip In Thunder Bluff.
+  accept 5723 "Testing an Enemy's Strength" npc 11833
+  accept 5722 "Searching for the Lost Satchel" npc 11833
+
+step Thrall
+  zone map 1454
+  when available 5728
+  tip In Orgrimmar.
+  accept 5728 "Hidden Enemies" npc 4949
+
+step Neeru Fireblade
+  zone map 1454
+  tip In Orgrimmar.
+  accept 5761 "Slaying the Beast" npc 3216
+
+step Ragefire Chasm: quest run
+  zone map 1454
+  tip A short dungeon under Orgrimmar. Taragaman stands by the lava: fight him with your backs to a wall, because his Uppercut knocks people in. Maur Grimtotem's body, with the satchel, lies in the side cave.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Ragefire Chasm" @52,49.5 map 1454 live
+  complete 5723 "Testing an Enemy's Strength" @52,49.5 map 1454 live
+  turnin 5722 "Searching for the Lost Satchel" @52,49.5 map 1454 live npc 11834
+  accept 5724 "Returning the Lost Satchel" @52,49.5 map 1454 live npc 11834 optional
+  complete 5725 "The Power to Destroy..." @52,49.5 map 1454 live
+  complete 5728 "Hidden Enemies" @52,49.5 map 1454 live
+  complete 5761 "Slaying the Beast" @52,49.5 map 1454 live
+
+step Ragefire Chasm: farm to level 17
+  tip Troggs up to the first bridge, then the cultist caves, are the densest packs. Skip Bazzalan and Jergosh on repeat clears if your group is slow on them.
+  tip About 4,500 XP per full clear from kills at level 15 in a group of five (kill speed from logged runs, no rested XP). Expect around 9 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 17
+
+step Thrall
+  zone map 1454
+  when complete 5728
+  tip In Orgrimmar. Some stops also give quests for the next dungeons.
+  turnin 5728 "Hidden Enemies" npc 4949
+
+step Thrall
+  zone map 1454
+  when available 5729
+  tip In Orgrimmar.
+  accept 5729 "Hidden Enemies" npc 4949
+
+step Neeru Fireblade
+  zone map 1454
+  when onquest 5729
+  tip In Orgrimmar.
+  turnin 5729 "Hidden Enemies" npc 3216
+
+step Neeru Fireblade
+  zone map 1454
+  when complete 5761
+  tip In Orgrimmar.
+  turnin 5761 "Slaying the Beast" npc 3216
+
+step Neeru Fireblade
+  zone map 1454
+  when available 5730
+  tip In Orgrimmar.
+  accept 5730 "Hidden Enemies" npc 3216
+
+step Thrall
+  zone map 1454
+  when onquest 5730
+  tip In Orgrimmar.
+  turnin 5730 "Hidden Enemies" npc 4949
+
+step Rahauro
+  zone map 1456
+  when complete 5723
+  tip In Thunder Bluff.
+  turnin 5723 "Testing an Enemy's Strength" npc 11833
+
+step Rahauro
+  zone map 1456
+  when onquest 5724
+  tip In Thunder Bluff.
+  turnin 5724 "Returning the Lost Satchel" npc 11833
+
+step Apothecary Zamah
+  zone map 1456
+  when available 962
+  tip In Thunder Bluff.
+  accept 962 "Serpentbloom" npc 3419
+
+step Varimathras
+  zone map 1458
+  when complete 5725
+  tip In Undercity.
+  turnin 5725 "The Power to Destroy..." npc 2425
+
+step Morbin Lightbane
+  zone map 1458
+  when available 92421
+  tip In Undercity.
+  accept 92421 "Light's Justice" npc 266484
+
+step Keeper Bel'dugur
+  zone map 1458
+  when available 1013
+  tip In Undercity.
+  accept 1013 "The Book of Ur" npc 2934
+
+step Level 17 check
+  tip If you are short of 17 after the hand-ins, do another clear of Ragefire Chasm. Otherwise train, repair and go on.
+  level 17

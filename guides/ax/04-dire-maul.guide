@@ -1,0 +1,84 @@
+guide okamis-dungeon-leveling/ax/04-dire-maul
+title Dire Maul (quests and farm)
+levels 56-60
+zone map 1444
+faction Alliance
+category Leveling
+kind dungeon
+folder Extra dungeons (Alliance)
+keywords dungeon, dungeon leveling, dire maul
+why Not on the main route. 6 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 60.
+version 1
+
+step Rabine Saturna
+  zone map 1450
+  when available 5526
+  tip In Moonglade. Pick up the Dire Maul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 5526 "Shards of the Felvine" npc 11801
+
+step Rabine Saturna
+  zone map 1450
+  when onquest 5526
+  tip In Moonglade.
+  turnin 5526 "Shards of the Felvine" npc 11801
+
+step Azj'Tordin
+  zone map 1444
+  tip In Feralas.
+  accept 7441 "Pusillin and the Elder Azj'Tordin" npc 14355
+
+step Latronicus Moonspear
+  zone map 1444
+  tip In Feralas.
+  accept 7488 "Lethtendris's Web" npc 7877
+
+step Scholar Runethorn
+  zone map 1444
+  tip In Feralas.
+  accept 7482 "Elven Legends" npc 14374
+
+step Dire Maul: quest run
+  zone map 1444
+  tip East wing: chase Pusillin for the Crescent Key, then Lethtendris and Alzzin. North and West need the key. Talk to Old Ironbark after Zevrim to open the last door.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Dire Maul" @62.3,25.5 map 1444 live
+  complete 7488 "Lethtendris's Web" @62.3,25.5 map 1444 live
+  complete 7441 "Pusillin and the Elder Azj'Tordin" @62.3,25.5 map 1444 live
+  accept 5518 "The Gordok Ogre Suit" @62.3,25.5 map 1444 live npc 14338 optional
+  complete 5518 "The Gordok Ogre Suit" @62.3,25.5 map 1444 live optional
+  turnin 5518 "The Gordok Ogre Suit" @62.3,25.5 map 1444 live npc 14338 optional
+  accept 7461 "The Madness Within" @62.3,25.5 map 1444 live npc 14358 optional
+  complete 7461 "The Madness Within" @62.3,25.5 map 1444 live optional
+  turnin 7461 "The Madness Within" @62.3,25.5 map 1444 live npc 14358 optional
+  complete 7482 "Elven Legends" @62.3,25.5 map 1444 live
+  accept 7703 "Unfinished Gordok Business" @62.3,25.5 map 1444 live npc 14325 optional
+  complete 7703 "Unfinished Gordok Business" @62.3,25.5 map 1444 live optional
+  turnin 7703 "Unfinished Gordok Business" @62.3,25.5 map 1444 live npc 14325 optional
+
+step Dire Maul: farm to level 60
+  tip East wing satyrs and the lasher garden are the easiest XP: lashers are non-elite and come in large groups.
+  tip About 15,500 XP per hour from kills at level 58 in a group of five (estimated from spawn counts, no rested XP). Expect around 45 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 60
+
+step Azj'Tordin
+  zone map 1444
+  when complete 7441
+  tip In Feralas.
+  turnin 7441 "Pusillin and the Elder Azj'Tordin" npc 14355
+
+step Scholar Runethorn
+  zone map 1444
+  when complete 7482
+  tip In Feralas.
+  turnin 7482 "Elven Legends" npc 14374
+
+step Latronicus Moonspear
+  zone map 1444
+  when complete 7488
+  tip In Feralas.
+  turnin 7488 "Lethtendris's Web" npc 7877
+
+step Level 60 check
+  tip Keep clearing Dire Maul until 60.
+  level 60

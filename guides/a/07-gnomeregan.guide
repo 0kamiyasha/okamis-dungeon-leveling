@@ -1,0 +1,158 @@
+guide okamis-dungeon-leveling/a/07-gnomeregan
+title Gnomeregan (quests and farm)
+levels 29-31
+zone map 1426
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, gnomeregan
+why 12 quests for the first run, then repeat clears to 31.
+next okamis-dungeon-leveling/a/08-city-of-dalaran
+version 1
+
+step Shoni the Shilent
+  zone map 1453
+  tip In Stormwind City. Pick up the Gnomeregan quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 2928 "Gyrodrillmatic Excavationators" npc 6579
+
+step Brother Sarno
+  zone map 1453
+  tip In Stormwind City.
+  accept 2923 "Tinkmaster Overspark" npc 7917
+
+step Tinkmaster Overspark
+  zone map 1455
+  tip In Ironforge.
+  turnin 2923 "Tinkmaster Overspark" npc 7944
+  accept 2922 "Save Techbot's Brain!" npc 7944
+
+step Master Mechanic Castpipe
+  zone map 1455
+  tip In Ironforge.
+  accept 2930 "Data Rescue" npc 7950
+
+step Klockmort Spannerspan
+  zone map 1455
+  tip In Ironforge.
+  accept 2924 "Essential Artificials" npc 6169
+
+step High Tinker Mekkatorque
+  zone map 1455
+  tip In Ironforge.
+  accept 2929 "The Grand Betrayal" npc 7937
+
+step Gnoarn
+  zone map 1455
+  tip In Ironforge.
+  accept 2927 "The Day After" npc 6569
+
+step Ozzie Togglevolt
+  zone map 1426
+  tip In Dun Morogh.
+  turnin 2927 "The Day After" npc 1268
+  accept 2926 "Gnogaine" npc 1268
+
+step Gnogaine
+  zone map 1426
+  tip In Dun Morogh.
+  complete 2926 "Gnogaine" @22,38.7 map 1426 live -- Use Ozzie's phial on a living Irradiated Invader: the troggs stand outside Gnomeregan's door.
+
+step Ozzie Togglevolt
+  zone map 1426
+  tip In Dun Morogh.
+  turnin 2926 "Gnogaine" npc 1268
+  accept 2962 "The Only Cure is More Green Glow" npc 1268
+
+step Gnomeregan: quest run
+  zone map 1426
+  tip Bring the dungeon quests, the kills alone are slow. Emi Shortfuse starts the trogg waves before Grubbis. Jump from the Electrocutioner's platform into the bay. On Thermaplugg, one player presses the red button on each bomb machine.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Gnomeregan" @22,38.7 map 1426 live
+  complete 2922 "Save Techbot's Brain!" @22,38.7 map 1426 live -- Techbot stands outside the portal.
+  accept 2904 "A Fine Mess" @22,38.7 map 1426 live npc 7850 optional
+  complete 2904 "A Fine Mess" @22,38.7 map 1426 live optional
+  complete 2924 "Essential Artificials" @22,38.7 map 1426 live
+  complete 2928 "Gyrodrillmatic Excavationators" @22,38.7 map 1426 live
+  complete 2930 "Data Rescue" @22,38.7 map 1426 live
+  complete 2962 "The Only Cure is More Green Glow" @22,38.7 map 1426 live
+  accept 2945 "Grime-Encrusted Ring" item 9326 optional
+  turnin 2945 "Grime-Encrusted Ring" @22,38.7 map 1426 live object 142487 optional
+  accept 2947 "Return of the Ring" @22,38.7 map 1426 live object 142487 optional
+  complete 2929 "The Grand Betrayal" @22,38.7 map 1426 live
+
+step Gnomeregan: farm to level 31
+  tip Trogg tunnels and the Hall of Gears have the best packs. The run is long, so one full clear is usually enough.
+  tip About 18,500 XP per full clear from kills at level 30 in a group of five (kill speed from logged runs, no rested XP). Expect around 2 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 31
+
+step Tinkmaster Overspark
+  zone map 1455
+  when complete 2922
+  tip In Ironforge. Some stops also give quests for the next dungeons.
+  turnin 2922 "Save Techbot's Brain!" npc 7944
+
+step High Tinker Mekkatorque
+  zone map 1455
+  when complete 2929
+  tip In Ironforge.
+  turnin 2929 "The Grand Betrayal" npc 7937
+
+step Master Mechanic Castpipe
+  zone map 1455
+  when complete 2930
+  tip In Ironforge.
+  turnin 2930 "Data Rescue" npc 7950
+
+step Klockmort Spannerspan
+  zone map 1455
+  when complete 2924
+  tip In Ironforge.
+  turnin 2924 "Essential Artificials" npc 6169
+
+step Librarian Mae Paledust
+  zone map 1455
+  when available 1050
+  tip In Ironforge.
+  accept 1050 "Mythology of the Titans" npc 3979
+
+step Talvash del Kissel
+  zone map 1455
+  when onquest 2947
+  tip In Ironforge.
+  turnin 2947 "Return of the Ring" npc 6826
+
+step Ozzie Togglevolt
+  zone map 1426
+  when complete 2962
+  tip In Dun Morogh.
+  turnin 2962 "The Only Cure is More Green Glow" npc 1268
+
+step Shoni the Shilent
+  zone map 1453
+  when complete 2928
+  tip In Stormwind City.
+  turnin 2928 "Gyrodrillmatic Excavationators" npc 6579
+
+step Shylamiir
+  zone map 1453
+  when available 92456
+  tip In Stormwind City.
+  accept 92456 "A Green Sample" npc 5502
+
+step High Sorcerer Andromath
+  zone map 1453
+  when available 92489
+  tip In Stormwind City.
+  accept 92489 "Power Overwhelming" npc 5694
+
+step Scooty
+  zone map 1434
+  when complete 2904
+  tip In Stranglethorn Vale.
+  turnin 2904 "A Fine Mess" npc 7853
+
+step Level 31 check
+  tip If you are short of 31 after the hand-ins, do another clear of Gnomeregan. Otherwise train, repair and go on.
+  level 31

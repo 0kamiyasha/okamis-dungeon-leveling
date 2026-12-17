@@ -1,0 +1,128 @@
+guide okamis-dungeon-leveling/a/19-blackmaw-hold
+title Blackmaw Hold (quests and farm)
+levels 56-57
+zone map 1447
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, blackmaw hold
+why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 57.
+next okamis-dungeon-leveling/a/20-blackrock-spire
+version 1
+
+step Archmage Timear
+  zone map 1416
+  tip In Alterac Mountains. Pick up the Blackmaw Hold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 97173 "Blackmaw Magic" npc 31439
+
+step Commander Truesong
+  zone map 1447
+  tip In Azshara.
+  accept 92345 "Beneath Nordrassil" npc 239822
+
+step Mathrengyl Bearwalker
+  zone map 1457
+  tip In Darnassus.
+  turnin 92345 "Beneath Nordrassil" npc 4217
+  accept 92344 "Get to the Roots of It" npc 4217
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  accept 92069 "Claws That Rend, Tusks that Gore" npc 8405
+
+step Ekkal
+  zone map 1447
+  when available 96246
+  tip In Azshara.
+  accept 96246 "Blackmaw Pouches" npc 235903
+
+step Ekkal
+  zone map 1447
+  tip In Azshara.
+  accept 97327 "Blackmaw Pouches" npc 235903
+
+step Gatekeeper Rageroar
+  zone map 1447
+  when available 92065
+  tip In Azshara.
+  accept 92065 "Blackmaw Reclamation" npc 236573
+
+step Lorekeeper Nok
+  zone map 1447
+  tip In Azshara.
+  accept 92066 "The Twin Bears" npc 249853
+
+step Blackmaw Hold: quest run
+  zone map 1447
+  tip Kill the four Legashi Ritualists to drop Bonesnout's shield. Clear the Devotees around Elder Shaman Bloodmane and interrupt Chain Lightning. Talk to Elder Bramblesnap to start the Unbound Spirit.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Blackmaw Hold" @35,23.5 map 1447 live
+  complete 92066 "The Twin Bears" @35,23.5 map 1447 live
+  accept 92070 "A Lost Memento" item 249698 optional
+  complete 92070 "A Lost Memento" @35,23.5 map 1447 live optional
+  complete 92344 "Get to the Roots of It" @35,23.5 map 1447 live
+  complete 92069 "Claws That Rend, Tusks that Gore" @35,23.5 map 1447 live
+  complete 97173 "Blackmaw Magic" @35,23.5 map 1447 live
+  complete 92065 "Blackmaw Reclamation" @35,23.5 map 1447 live
+  complete 97327 "Blackmaw Pouches" @35,23.5 map 1447 live
+  complete 96246 "Blackmaw Pouches" @35,23.5 map 1447 live
+
+step Blackmaw Hold: farm to level 57
+  tip Furbolg camps in the burrow stand close together and pull in groups.
+  tip About 17,500 XP per full clear from kills at level 56 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 57
+
+step Lorekeeper Nok
+  zone map 1447
+  when complete 92066
+  tip In Azshara.
+  turnin 92066 "The Twin Bears" npc 249853
+
+step Unele
+  zone map 1447
+  when complete 92070
+  tip In Azshara.
+  turnin 92070 "A Lost Memento" npc 249855
+
+step Gatekeeper Rageroar
+  zone map 1447
+  when complete 92065
+  tip In Azshara.
+  turnin 92065 "Blackmaw Reclamation" npc 236573
+
+step Ekkal
+  zone map 1447
+  when complete 97327
+  tip In Azshara.
+  turnin 97327 "Blackmaw Pouches" npc 235903
+
+step Ekkal
+  zone map 1447
+  when complete 96246
+  tip In Azshara.
+  turnin 96246 "Blackmaw Pouches" npc 235903
+
+step Ogtinc
+  zone map 1447
+  when complete 92069
+  tip In Azshara.
+  turnin 92069 "Claws That Rend, Tusks that Gore" npc 8405
+
+step Mathrengyl Bearwalker
+  zone map 1457
+  when complete 92344
+  tip In Darnassus.
+  turnin 92344 "Get to the Roots of It" npc 4217
+
+step Archmage Timear
+  zone map 1416
+  when complete 97173
+  tip In Alterac Mountains.
+  turnin 97173 "Blackmaw Magic" npc 31439
+
+step Level 57 check
+  tip If you are short of 57 after the hand-ins, do another clear of Blackmaw Hold. Otherwise train, repair and go on.
+  level 57

@@ -1,0 +1,118 @@
+guide okamis-dungeon-leveling/a/03-deadmines
+title Deadmines (quests and farm)
+levels 18-24
+zone map 1436
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, deadmines
+why 4 quests for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 24.
+next okamis-dungeon-leveling/a/04-stormwind-stockade
+version 1
+
+step Wilder Thistlenettle
+  zone map 1453
+  tip In Stormwind City. Pick up the Deadmines quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 168 "Collecting Memories" npc 656
+  accept 167 "Oh Brother..." npc 656
+
+step Shoni the Shilent
+  zone map 1453
+  tip In Stormwind City.
+  accept 2040 "Underground Assault" npc 6579
+
+step Scout Riell
+  zone map 1436
+  when available 214
+  tip In Westfall.
+  accept 214 "Red Silk Bandanas" npc 820
+
+step Gryan Stoutmantle
+  zone map 1436
+  when available 166
+  tip In Westfall.
+  accept 166 "The Defias Brotherhood" npc 234
+
+step Alba Fairmoon
+  zone map 1436
+  when available 92753
+  tip In Westfall.
+  accept 92753 "Destruction in Deadmines" npc 253092
+
+step Deadmines: quest run
+  zone map 1436
+  tip Take the mine route to the ship. Destroy Sneed's Shredder, then kill Sneed. Mr. Smite stuns the whole group twice: kill his two Blackguards first. VanCleef calls two more guards at half health.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "The Deadmines" @41.9,72.8 map 1436 live
+  complete 214 "Red Silk Bandanas" @41.9,72.8 map 1436 live
+  complete 168 "Collecting Memories" @41.9,72.8 map 1436 live -- The cards drop in the mine before the portal.
+  complete 92753 "Destruction in Deadmines" @41.9,72.8 map 1436 live
+  complete 167 "Oh Brother..." @41.9,72.8 map 1436 live -- Drops in the mine before the portal.
+  complete 2040 "Underground Assault" @41.9,72.8 map 1436 live
+  complete 166 "The Defias Brotherhood" @41.9,72.8 map 1436 live
+  accept 373 "The Unsent Letter" item 2874 optional
+
+step Deadmines: farm to level 24
+  tip The goblin foundry and the ship deck are the densest parts, with many non-elites: pull them together and AoE. Tired of it at 22? The Shadowfang Keep guide under Extra dungeons covers 22 to 25 and leads on to the Stockade.
+  tip About 6,500 XP per full clear from kills at level 21 in a group of five (estimated from spawn counts, no rested XP). Expect around 21 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 24
+
+step Alba Fairmoon
+  zone map 1436
+  when complete 92753
+  tip In Westfall. Some stops also give quests for the next dungeons.
+  turnin 92753 "Destruction in Deadmines" npc 253279
+
+step Gryan Stoutmantle
+  zone map 1436
+  when complete 166
+  tip In Westfall.
+  turnin 166 "The Defias Brotherhood" npc 234
+
+step Scout Riell
+  zone map 1436
+  when complete 214
+  tip In Westfall.
+  turnin 214 "Red Silk Bandanas" npc 820
+
+step Baros Alexston
+  zone map 1453
+  when onquest 373
+  tip In Stormwind City.
+  turnin 373 "The Unsent Letter" npc 1646
+
+step Shoni the Shilent
+  zone map 1453
+  when complete 2040
+  tip In Stormwind City.
+  turnin 2040 "Underground Assault" npc 6579
+
+step Wilder Thistlenettle
+  zone map 1453
+  when complete 168
+  tip In Stormwind City.
+  turnin 168 "Collecting Memories" npc 656
+
+step Wilder Thistlenettle
+  zone map 1453
+  when complete 167
+  tip In Stormwind City.
+  turnin 167 "Oh Brother..." npc 656
+
+step Nikova Raskol
+  zone map 1453
+  when available 388
+  tip In Stormwind City.
+  accept 388 "The Color of Blood" npc 1721
+
+step Warden Thelwater
+  zone map 1453
+  when available 387
+  tip In Stormwind City.
+  accept 387 "Quell the Uprising" npc 1719
+
+step Level 24 check
+  tip If you are short of 24 after the hand-ins, do another clear of Deadmines. Otherwise train, repair and go on.
+  level 24

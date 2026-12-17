@@ -1,0 +1,71 @@
+guide okamis-dungeon-leveling/a/02-ruins-of-lordaeron
+title Ruins of Lordaeron (quests and farm)
+levels 16-18
+zone map 1420
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, ruins of lordaeron
+why 4 quests for the first run, then repeat clears to 18.
+next okamis-dungeon-leveling/a/03-deadmines
+version 1
+
+step Ruins of Lordaeron: quest run
+  zone map 1420
+  tip Witherfang patrols right after the entrance. Viktor: click the fireplace in the burned-down house and hold five waves. The Abandoned: walk up to the red-eyed statue for three waves, and interrupt Life Drain. Rath'mael is last, in the fenced graveyard: step out of Flamestrike.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Ruins of Lordaeron" @63.2,67.5 map 1420 live
+  accept 95250 "Abominable Creatures" @63.2,67.5 map 1420 live npc 265701 optional
+  complete 95250 "Abominable Creatures" @63.2,67.5 map 1420 live optional
+  turnin 95250 "Abominable Creatures" @63.2,67.5 map 1420 live npc 265701 optional
+  accept 92415 "Remember That I Love You" item 251270 optional
+  accept 95189 "Crest of Lordaeron" item 268579 optional
+  accept 95195 "Bloodied Insignia" item 268535 optional
+  complete 95195 "Bloodied Insignia" @63.2,67.5 map 1420 live optional
+
+step Ruins of Lordaeron: farm to level 18
+  tip The Viktor and Abandoned wave events are the best XP per minute here, because the mobs run to you. Do both every run.
+  tip About 7,000 XP per full clear from kills at level 17 in a group of five (kill speed from logged runs, no rested XP). Expect around 1 more clear.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 18
+
+step Lady Dena Kennedy
+  zone map 1453
+  when onquest 95189
+  tip In Stormwind City. Some stops also give quests for the next dungeons.
+  turnin 95189 "Crest of Lordaeron" npc 15991
+
+step Wilder Thistlenettle
+  zone map 1453
+  when available 168
+  tip In Stormwind City.
+  accept 168 "Collecting Memories" npc 656
+
+step Wilder Thistlenettle
+  zone map 1453
+  when available 167
+  tip In Stormwind City.
+  accept 167 "Oh Brother..." npc 656
+
+step Shoni the Shilent
+  zone map 1453
+  when available 2040
+  tip In Stormwind City.
+  accept 2040 "Underground Assault" npc 6579
+
+step Orphan Matron Nightingale
+  zone map 1453
+  when onquest 92415
+  tip In Stormwind City.
+  turnin 92415 "Remember That I Love You" npc 14450
+
+step General Marcus Jonathan
+  zone map 1453
+  when complete 95195
+  tip In Stormwind City.
+  turnin 95195 "Bloodied Insignia" npc 466
+
+step Level 18 check
+  tip If you are short of 18 after the hand-ins, do another clear of Ruins of Lordaeron. Otherwise train, repair and go on.
+  level 18

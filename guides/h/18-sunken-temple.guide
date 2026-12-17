@@ -1,0 +1,220 @@
+guide okamis-dungeon-leveling/h/18-sunken-temple
+title Sunken Temple (quests and farm)
+levels 52-53
+zone map 1435
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, sunken temple
+why 3 quests for the first run, up to 13 more if you did the earlier quests or play the right class, then repeat clears to 53.
+next okamis-dungeon-leveling/h/19-blackrock-depths
+version 1
+
+step Ogtinc
+  zone map 1447
+  when available 8232
+  tip In Azshara. Pick up the Sunken Temple quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 8232 "The Green Drake" npc 8405 only Hunter
+
+step Ogtinc
+  zone map 1447
+  when available 8257
+  tip In Azshara.
+  accept 8257 "Blood of Morphaz" npc 8405 only Priest
+
+step Archmage Xylem
+  zone map 1447
+  when available 8236
+  tip In Azshara.
+  accept 8236 "The Azure Key" npc 8379 only Rogue
+
+step Archmage Xylem
+  zone map 1447
+  when available 8253
+  tip In Azshara.
+  accept 8253 "Destroy Morphaz" npc 8379 only Mage
+
+step Impsy
+  zone map 1448
+  when available 8422
+  tip In Felwood.
+  accept 8422 "Trolls of a Feather" npc 14470 only Warlock
+
+step Liv Rizzlefix
+  zone map 1413
+  when available 4146
+  tip In The Barrens.
+  accept 4146 "Zapper Fuel" npc 8496
+
+step Witch Doctor Uzer'i
+  zone map 1444
+  tip In Feralas.
+  accept 3380 "The Sunken Temple" npc 8115
+
+step Marvon Rivetseeker
+  zone map 1446
+  tip In Tanaris.
+  turnin 3380 "The Sunken Temple" npc 7771
+
+step Marvon Rivetseeker
+  zone map 1446
+  when available 3446
+  tip In Tanaris.
+  accept 3446 "Into the Depths" npc 7771
+
+step Marvon Rivetseeker
+  zone map 1446
+  when available 3447
+  tip In Tanaris.
+  accept 3447 "Secret of the Circle" npc 7771
+
+step Yeh'kinya
+  zone map 1446
+  when available 3528
+  tip In Tanaris.
+  accept 3528 "The God Hakkar" npc 8579
+
+step Yeh'kinya
+  zone map 1446
+  when onquest 3528
+  tip In Tanaris.
+  turnin 3528 "The God Hakkar" npc 8579
+
+step Torwa Pathfinder
+  zone map 1446
+  when available 9053
+  tip In Tanaris.
+  accept 9053 "A Better Ingredient" npc 9619 only Druid
+
+step Bath'rah the Windwatcher
+  zone map 1416
+  when available 8413
+  tip In Alterac Mountains.
+  accept 8413 "Da Voodoo" npc 6176 only Shaman
+
+step Atal'ai Exile
+  zone map 1425
+  tip In The Hinterlands.
+  accept 1446 "Jammal'an the Prophet" npc 5598
+
+step Fallen Hero of the Horde
+  zone map 1435
+  when available 8425
+  tip In Swamp of Sorrows.
+  accept 8425 "Voodoo Feathers" npc 7572 only Warrior
+
+step Fel'zerul
+  zone map 1435
+  when available 1445
+  tip In Swamp of Sorrows.
+  accept 1445 "The Temple of Atal'Hakkar" npc 1443
+
+step Sunken Temple: quest run
+  zone map 1435
+  tip Kill the six trolls on the upper gallery to drop Jammal'an's force field. For Atal'alarion, click the statues in the order south, north, southwest, southeast, northwest, northeast. Fight the pit dragons away from the hole.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Sunken Temple" @69.9,53.5 map 1435 live
+  complete 1445 "The Temple of Atal'Hakkar" @69.9,53.5 map 1435 live
+  complete 4146 "Zapper Fuel" @69.9,53.5 map 1435 live
+  complete 8232 "The Green Drake" @69.9,53.5 map 1435 live only Hunter
+  complete 8236 "The Azure Key" @69.9,53.5 map 1435 live only Rogue
+  complete 8253 "Destroy Morphaz" @69.9,53.5 map 1435 live only Mage
+  complete 8257 "Blood of Morphaz" @69.9,53.5 map 1435 live only Priest
+  complete 8413 "Da Voodoo" @69.9,53.5 map 1435 live only Shaman
+  complete 8422 "Trolls of a Feather" @69.9,53.5 map 1435 live only Warlock
+  complete 8425 "Voodoo Feathers" @69.9,53.5 map 1435 live only Warrior
+  complete 9053 "A Better Ingredient" @69.9,53.5 map 1435 live only Druid
+  complete 1446 "Jammal'an the Prophet" @69.9,53.5 map 1435 live
+  accept 3373 "The Essence of Eranikus" item 10454 optional
+  turnin 3373 "The Essence of Eranikus" @69.9,53.5 map 1435 live object 148512 optional
+  turnin 3446 "Into the Depths" @69.9,53.5 map 1435 live object 148836
+  turnin 3447 "Secret of the Circle" @69.9,53.5 map 1435 live object 148838
+
+step Sunken Temple: farm to level 53
+  tip The upper troll ring is the dense part. The dragonkin pit is slow: skip it on repeats.
+  tip About 13,000 XP per full clear from kills at level 52 in a group of five (estimated from spawn counts, no rested XP). Expect around 10 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 53
+
+step Fel'zerul
+  zone map 1435
+  when complete 1445
+  tip In Swamp of Sorrows. Some stops also give quests for the next dungeons.
+  turnin 1445 "The Temple of Atal'Hakkar" npc 1443
+
+step Fallen Hero of the Horde
+  zone map 1435
+  when complete 8425
+  tip In Swamp of Sorrows.
+  turnin 8425 "Voodoo Feathers" npc 7572 only Warrior
+
+step Torwa Pathfinder
+  zone map 1446
+  when complete 9053
+  tip In Tanaris.
+  turnin 9053 "A Better Ingredient" npc 9619 only Druid
+
+step Larion
+  zone map 1449
+  when complete 4146
+  tip In Un'Goro Crater.
+  turnin 4146 "Zapper Fuel" npc 9118
+
+step Greta Mosshoof
+  zone map 1448
+  when complete 8257
+  tip In Felwood.
+  turnin 8257 "Blood of Morphaz" npc 10922 only Priest
+
+step Impsy
+  zone map 1448
+  when complete 8422
+  tip In Felwood.
+  turnin 8422 "Trolls of a Feather" npc 14470 only Warlock
+
+step Archmage Xylem
+  zone map 1447
+  when complete 8253
+  tip In Azshara.
+  turnin 8253 "Destroy Morphaz" npc 8379 only Mage
+
+step Ogtinc
+  zone map 1447
+  when complete 8232
+  tip In Azshara.
+  turnin 8232 "The Green Drake" npc 8405 only Hunter
+
+step Ogtinc
+  zone map 1447
+  when available 92069
+  tip In Azshara.
+  accept 92069 "Claws That Rend, Tusks that Gore" npc 8405
+
+step Lorekeeper Nok
+  zone map 1447
+  when available 92066
+  tip In Azshara.
+  accept 92066 "The Twin Bears" npc 249853
+
+step Bath'rah the Windwatcher
+  zone map 1416
+  when complete 8413
+  tip In Alterac Mountains.
+  turnin 8413 "Da Voodoo" npc 6176 only Shaman
+
+step Lord Jorach Ravenholdt
+  zone map 1416
+  when complete 8236
+  tip In Alterac Mountains.
+  turnin 8236 "The Azure Key" npc 6768 only Rogue
+
+step Atal'ai Exile
+  zone map 1425
+  when complete 1446
+  tip In The Hinterlands.
+  turnin 1446 "Jammal'an the Prophet" npc 5598
+
+step Level 53 check
+  tip If you are short of 53 after the hand-ins, do another clear of Sunken Temple. Otherwise train, repair and go on.
+  level 53

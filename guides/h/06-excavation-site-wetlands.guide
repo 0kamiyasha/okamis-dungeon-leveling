@@ -1,0 +1,90 @@
+guide okamis-dungeon-leveling/h/06-excavation-site-wetlands
+title Excavation Site: Wetlands (quests and farm)
+levels 26-29
+zone map 1437
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, excavation site: wetlands
+why 4 quests for the first run, then repeat clears to 29.
+next okamis-dungeon-leveling/h/07-razorfen-kraul
+version 1
+
+step Borstan
+  zone map 1454
+  tip In Orgrimmar. Pick up the Excavation Site: Wetlands quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95697 "Changing Tastes" npc 3368
+
+step Zaruk
+  zone map 1417
+  tip In Arathi Highlands.
+  accept 95663 "Dragonmaw Rumors" npc 2787
+
+step Deathstalker Agent
+  zone map 1437
+  tip In Wetlands.
+  turnin 95663 "Dragonmaw Rumors" npc 13155
+  accept 95682 "Open the Maw" npc 13155
+
+step Excavation Site: Wetlands: quest run
+  zone map 1437
+  tip Pull Saltspine out of the lake to dry ground. Clear the stealthed raptors in the grass before Shadetooth, his roar fears people into them. The Relic Guardian starts from the panel on his right.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Excavation Site: Wetlands" @50.7,61.1 map 1437 live
+  accept 95664 "Elder Knowledge" item 270866 optional
+  complete 95664 "Elder Knowledge" @50.7,61.1 map 1437 live optional
+  complete 95682 "Open the Maw" @50.7,61.1 map 1437 live
+  complete 95697 "Changing Tastes" @50.7,61.1 map 1437 live
+
+step Excavation Site: Wetlands: farm to level 29
+  tip Raptors in Stalker's Thicket come in groups and are the best pulls. The lake is slow: skip it on repeats.
+  tip About 7,500 XP per full clear from kills at level 27 in a group of five (kill speed from logged runs, no rested XP). Expect around 12 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 29
+
+step Deathstalker Agent
+  zone map 1437
+  when complete 95682
+  tip In Wetlands. Some stops also give quests for the next dungeons.
+  turnin 95682 "Open the Maw" npc 13155
+
+step Nogg
+  zone map 1454
+  when available 2841
+  tip In Orgrimmar.
+  accept 2841 "Rig Wars" npc 3412
+
+step Borstan
+  zone map 1454
+  when complete 95697
+  tip In Orgrimmar.
+  turnin 95697 "Changing Tastes" npc 3368
+
+step Bashana Runetotem
+  zone map 1456
+  when complete 95664
+  tip In Thunder Bluff.
+  turnin 95664 "Elder Knowledge" npc 9087
+
+step Bashana Runetotem
+  zone map 1456
+  when available 98823
+  tip In Thunder Bluff.
+  accept 98823 "Earthen Echo" npc 9087
+
+step Muln Earthfury
+  zone map 1412
+  when onquest 98823
+  tip In Mulgore.
+  turnin 98823 "Earthen Echo" npc 259118
+
+step Auld Stonespire
+  zone map 1456
+  when available 1102
+  tip In Thunder Bluff.
+  accept 1102 "A Vengeful Fate" npc 4451
+
+step Level 29 check
+  tip If you are short of 29 after the hand-ins, do another clear of Excavation Site: Wetlands. Otherwise train, repair and go on.
+  level 29

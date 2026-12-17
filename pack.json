@@ -1,0 +1,10 @@
+{
+	"id": "okamis-dungeon-leveling",
+	"title": "Okami's Dungeon Leveling",
+	"folder": "PolestarPack_okamis-dungeon-leveling",
+	"author": "Okamiyasha",
+	"version": "1.0.6",
+	"license": "GPL-3.0-only",
+	"source": "Routes built from Polestar's quest data, CMaNGOS mob counts and logged dungeon runs.",
+	"notes": "Level 13 to 60 through dungeons only, for Alliance and Horde."
+}

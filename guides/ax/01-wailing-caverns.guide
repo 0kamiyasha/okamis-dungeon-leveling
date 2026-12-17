@@ -1,0 +1,90 @@
+guide okamis-dungeon-leveling/ax/01-wailing-caverns
+title Wailing Caverns (quests and farm)
+levels 18-21
+zone map 1413
+faction Alliance
+category Leveling
+kind dungeon
+folder Extra dungeons (Alliance)
+keywords dungeon, dungeon leveling, wailing caverns
+why Not on the main route. 4 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 21.
+next okamis-dungeon-leveling/a/03-deadmines
+version 1
+
+step Crane Operator Bigglefuzz
+  zone map 1413
+  tip In The Barrens. Pick up the Wailing Caverns quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 959 "Trouble at the Docks" npc 3665
+
+step Mebok Mizzyrix
+  zone map 1413
+  when available 1491
+  tip In The Barrens.
+  accept 1491 "Smart Drinks" npc 3446
+
+step Nalpak
+  zone map 1413
+  tip In The Barrens.
+  accept 1486 "Deviate Hides" npc 5767
+
+step Ebru
+  zone map 1413
+  tip In The Barrens.
+  accept 1487 "Deviate Eradication" npc 5768
+
+step Wailing Caverns: quest run
+  zone map 1413
+  tip Mobs are spread out, so this is mainly a quest stop. Kill all four Fanglords, then escort the Disciple of Naralex from the entrance for Mutanus and the Glowing Shard. Interrupt Sleep and Healing Touch on the Fanglords.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Wailing Caverns" @46.6,35.7 map 1413 live
+  complete 1486 "Deviate Hides" @46.6,35.7 map 1413 live
+  complete 959 "Trouble at the Docks" @46.6,35.7 map 1413 live
+  complete 1491 "Smart Drinks" @46.6,35.7 map 1413 live
+  complete 1487 "Deviate Eradication" @46.6,35.7 map 1413 live
+  accept 6981 "The Glowing Shard" item 10441 optional
+
+step Wailing Caverns: farm to level 21
+  tip Most mobs in the side caves are non-elite and die quickly: pull several packs together. If your group is already strong enough, go on to the next dungeon instead.
+  tip About 10,000 XP per full clear from kills at level 19 in a group of five (kill speed from logged runs, no rested XP). Expect around 4 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 21
+
+step Nalpak
+  zone map 1413
+  when complete 1486
+  tip In The Barrens.
+  turnin 1486 "Deviate Hides" npc 5767
+
+step Ebru
+  zone map 1413
+  when complete 1487
+  tip In The Barrens.
+  turnin 1487 "Deviate Eradication" npc 5768
+
+step Mebok Mizzyrix
+  zone map 1413
+  when complete 1491
+  tip In The Barrens.
+  turnin 1491 "Smart Drinks" npc 3446
+
+step Crane Operator Bigglefuzz
+  zone map 1413
+  when complete 959
+  tip In The Barrens.
+  turnin 959 "Trouble at the Docks" npc 3665
+
+step The Glowing Shard
+  zone map 1413
+  when onquest 6981
+  tip In The Barrens.
+  complete 6981 "The Glowing Shard" @62.9,37.2 map 1413 live -- Speak with Sputtervalve.
+
+step Falla Sagewind
+  zone map 1413
+  when complete 6981
+  tip In The Barrens.
+  turnin 6981 "The Glowing Shard" npc 8418
+
+step Level 21 check
+  tip If you are short of 21, do another clear. Then go back to the main route: Deadmines.
+  level 21

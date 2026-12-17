@@ -1,0 +1,81 @@
+guide okamis-dungeon-leveling/a/10-razorfen-downs
+title Razorfen Downs (quests and farm)
+levels 39-40
+zone map 1413
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, razorfen downs
+why 5 quests for the first run, then repeat clears to 40.
+next okamis-dungeon-leveling/a/11-the-drowned-city
+version 1
+
+step Archmage Lan'dalock
+  zone map 1416
+  tip In Alterac Mountains. Pick up the Razorfen Downs quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 96773 "The Coldbringer's Eye" npc 20735
+
+step Archbishop Benedictus
+  zone map 1453
+  tip In Stormwind City.
+  accept 3636 "Bring the Light" npc 1284
+
+step Myriam Moonsinger
+  zone map 1413
+  tip In The Barrens.
+  accept 6626 "A Host of Evil" npc 12866
+
+step Razorfen Downs: quest run
+  zone map 1413
+  tip Ring the gong three times for Tuten'kash: two spider waves come first. Free Belnistrasz in the Murder Pens, then defend him at the idol for about five minutes: the waves are extra XP and the quest pays over 10,000.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Razorfen Downs" @49.8,93 map 1413 live
+  complete 6626 "A Host of Evil" @49.8,93 map 1413 live -- The kills are the quilboar outside the portal.
+  accept 3523 "Scourge of the Downs" @49.8,93 map 1413 live npc 8516 optional
+  turnin 3523 "Scourge of the Downs" @49.8,93 map 1413 live npc 8516 optional
+  accept 3525 "Extinguishing the Idol" @49.8,93 map 1413 live npc 8516 optional
+  complete 3525 "Extinguishing the Idol" @49.8,93 map 1413 live optional -- One full defence at the idol.
+  turnin 3525 "Extinguishing the Idol" @49.8,93 map 1413 live object 152097 optional
+  complete 96773 "The Coldbringer's Eye" @49.8,93 map 1413 live
+  complete 3636 "Bring the Light" @49.8,93 map 1413 live
+
+step Razorfen Downs: farm to level 40
+  tip The best farm of the 30s and early 40s: about half the mobs are non-elite skeletons and spiders that come in big groups. Ring the gong every run and do not skip the spiral.
+  tip About 10,500 XP per full clear from kills at level 39 in a group of five (kill speed from logged runs, no rested XP). Expect around 4 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 40
+
+step Myriam Moonsinger
+  zone map 1413
+  when complete 6626
+  tip In The Barrens. Some stops also give quests for the next dungeons.
+  turnin 6626 "A Host of Evil" npc 12866
+
+step Ranath Nightstride
+  zone map 1416
+  when available 96771
+  tip In Alterac Mountains.
+  accept 96771 "Vengeance of the Highborne" npc 268425
+
+step Archmage Timear
+  zone map 1416
+  when available 97130
+  tip In Alterac Mountains.
+  accept 97130 "Ancient Gurubashi Secrets" npc 31439
+
+step Archmage Lan'dalock
+  zone map 1416
+  when complete 96773
+  tip In Alterac Mountains.
+  turnin 96773 "The Coldbringer's Eye" npc 20735
+
+step Archbishop Benedictus
+  zone map 1453
+  when complete 3636
+  tip In Stormwind City.
+  turnin 3636 "Bring the Light" npc 1284
+
+step Level 40 check
+  tip If you are short of 40 after the hand-ins, do another clear of Razorfen Downs. Otherwise train, repair and go on.
+  level 40

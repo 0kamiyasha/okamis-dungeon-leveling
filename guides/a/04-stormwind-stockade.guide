@@ -1,0 +1,120 @@
+guide okamis-dungeon-leveling/a/04-stormwind-stockade
+title Stormwind Stockade (quests and farm)
+levels 24-26
+zone map 1453
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, stormwind stockade
+why 4 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 26.
+next okamis-dungeon-leveling/a/05-blackfathom-deeps
+version 1
+
+step Warden Thelwater
+  zone map 1453
+  tip In Stormwind City. Pick up the Stormwind Stockade quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 387 "Quell the Uprising" npc 1719
+
+step Warden Thelwater
+  zone map 1453
+  when available 391
+  tip In Stormwind City.
+  accept 391 "The Stockade Riots" npc 1719
+
+step Nikova Raskol
+  zone map 1453
+  tip In Stormwind City.
+  accept 388 "The Color of Blood" npc 1721
+
+step Councilman Millstipe
+  zone map 1431
+  tip In Duskwood.
+  accept 377 "Crime and Punishment" npc 270
+
+step Guard Berton
+  zone map 1433
+  tip In Redridge Mountains.
+  accept 386 "What Comes Around..." npc 859
+
+step Motley Garmason
+  zone map 1437
+  when available 378
+  tip In Wetlands.
+  accept 378 "The Fury Runs Deep" npc 1074
+
+step Stormwind Stockade: quest run
+  zone map 1453
+  tip One straight corridor of packed cells. Targorr spawns in one of three cells. Clear the cells around Dextren Ward before pulling him, his fear runs people into more prisoners.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "The Stockade" @50.8,67 map 1453 live
+  complete 386 "What Comes Around..." @50.8,67 map 1453 live
+  complete 377 "Crime and Punishment" @50.8,67 map 1453 live
+  complete 387 "Quell the Uprising" @50.8,67 map 1453 live
+  complete 388 "The Color of Blood" @50.8,67 map 1453 live
+  complete 378 "The Fury Runs Deep" @50.8,67 map 1453 live
+  complete 391 "The Stockade Riots" @50.8,67 map 1453 live
+
+step Stormwind Stockade: farm to level 26
+  tip The densest dungeon in this bracket and it sits inside Stormwind: pull whole cells, clear to Thredd, walk out, reset.
+  tip About 5,500 XP per full clear from kills at level 25 in a group of five (estimated from spawn counts, no rested XP). Expect around 8 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 26
+
+step Warden Thelwater
+  zone map 1453
+  when complete 387
+  tip In Stormwind City. Some stops also give quests for the next dungeons.
+  turnin 387 "Quell the Uprising" npc 1719
+
+step Warden Thelwater
+  zone map 1453
+  when complete 391
+  tip In Stormwind City.
+  turnin 391 "The Stockade Riots" npc 1719
+
+step Shoni the Shilent
+  zone map 1453
+  when available 2928
+  tip In Stormwind City.
+  accept 2928 "Gyrodrillmatic Excavationators" npc 6579
+
+step Nikova Raskol
+  zone map 1453
+  when complete 388
+  tip In Stormwind City.
+  turnin 388 "The Color of Blood" npc 1721
+
+step Councilman Millstipe
+  zone map 1431
+  when complete 377
+  tip In Duskwood.
+  turnin 377 "Crime and Punishment" npc 270
+
+step Guard Berton
+  zone map 1433
+  when complete 386
+  tip In Redridge Mountains.
+  turnin 386 "What Comes Around..." npc 859
+
+step Dorin Songblade
+  zone map 1433
+  when available 95772
+  tip In Redridge Mountains.
+  accept 95772 "Songblade Search" npc 956
+
+step Caitlin Grassman
+  zone map 1437
+  when available 95647
+  tip In Wetlands.
+  accept 95647 "Lost in the Thicket Things" npc 1480
+
+step Motley Garmason
+  zone map 1437
+  when complete 378
+  tip In Wetlands.
+  turnin 378 "The Fury Runs Deep" npc 1074
+
+step Level 26 check
+  tip If you are short of 26 after the hand-ins, do another clear of Stormwind Stockade. Otherwise train, repair and go on.
+  level 26

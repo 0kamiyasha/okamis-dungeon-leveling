@@ -1,0 +1,134 @@
+guide okamis-dungeon-leveling/h/02-ruins-of-lordaeron
+title Ruins of Lordaeron (quests and farm)
+levels 17-20
+zone map 1420
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, ruins of lordaeron
+why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 20.
+next okamis-dungeon-leveling/h/03-wailing-caverns
+version 1
+
+step Theodore Griffs
+  zone map 1458
+  when available 95216
+  tip In Undercity. Pick up the Ruins of Lordaeron quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95216 "The New Plague" npc 11835
+
+step Morbin Lightbane
+  zone map 1458
+  tip In Undercity.
+  accept 92421 "Light's Justice" npc 266484
+
+step Tabitha Heartweaver
+  zone map 1421
+  tip In Silverpine Forest.
+  accept 92401 "A Frightened Request" npc 250686
+
+step Deathguard Kristof
+  zone map 1420
+  when available 92422
+  tip In Tirisfal Glades.
+  accept 92422 "The Wrath of Rath'mael" npc 251001
+
+step Ruins of Lordaeron: quest run
+  zone map 1420
+  tip Witherfang patrols right after the entrance. Viktor: click the fireplace in the burned-down house and hold five waves. The Abandoned: walk up to the red-eyed statue for three waves, and interrupt Life Drain. Rath'mael is last, in the fenced graveyard: step out of Flamestrike.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Ruins of Lordaeron" @63.2,67.5 map 1420 live
+  accept 97288 "Unending Torment" item 280438 optional
+  complete 92401 "A Frightened Request" @63.2,67.5 map 1420 live
+  complete 92421 "Light's Justice" @63.2,67.5 map 1420 live
+  complete 92422 "The Wrath of Rath'mael" @63.2,67.5 map 1420 live
+  accept 95204 "Crest of Lordaeron" item 275521 optional
+  complete 95216 "The New Plague" @63.2,67.5 map 1420 live
+
+step Ruins of Lordaeron: farm to level 20
+  tip The Viktor and Abandoned wave events are the best XP per minute here, because the mobs run to you. Do both every run.
+  tip About 7,000 XP per full clear from kills at level 18 in a group of five (kill speed from logged runs, no rested XP). Expect around 5 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 20
+
+step Deathguard Kristof
+  zone map 1420
+  when complete 92422
+  tip In Tirisfal Glades. Some stops also give quests for the next dungeons.
+  turnin 92422 "The Wrath of Rath'mael" npc 251001
+
+step Oran Snakewrithe
+  zone map 1458
+  when onquest 95204
+  tip In Undercity.
+  turnin 95204 "Crest of Lordaeron" npc 7825
+
+step Keeper Bel'dugur
+  zone map 1458
+  when available 1013
+  tip In Undercity.
+  accept 1013 "The Book of Ur" npc 2934
+
+step Master Apothecary Faranell
+  zone map 1458
+  when onquest 97288
+  tip In Undercity.
+  turnin 97288 "Unending Torment" npc 2055
+
+step Master Apothecary Faranell
+  zone map 1458
+  when available 97289
+  tip In Undercity.
+  accept 97289 "Unending Torment" npc 2055
+
+step Unfinished Abomination
+  zone map 1458
+  when onquest 97289
+  tip In Undercity.
+  turnin 97289 "Unending Torment" npc 271613
+
+step Unfinished Abomination
+  zone map 1458
+  when available 97290
+  tip In Undercity.
+  accept 97290 "Unending Torment" npc 271613
+
+step Master Apothecary Faranell
+  zone map 1458
+  when onquest 97290
+  tip In Undercity.
+  turnin 97290 "Unending Torment" npc 2055
+
+step Theodore Griffs
+  zone map 1458
+  when complete 95216
+  tip In Undercity.
+  turnin 95216 "The New Plague" npc 11835
+
+step Morbin Lightbane
+  zone map 1458
+  when complete 92421
+  tip In Undercity.
+  turnin 92421 "Light's Justice" npc 266484
+
+step Dalar Dawnweaver
+  zone map 1421
+  when available 1014
+  tip In Silverpine Forest.
+  accept 1014 "Arugal Must Die" npc 1938
+
+step High Executor Hadrec
+  zone map 1421
+  when available 1098
+  tip In Silverpine Forest.
+  accept 1098 "Deathstalkers in Shadowfang" npc 1952
+
+step Tabitha Heartweaver
+  zone map 1421
+  when complete 92401
+  tip In Silverpine Forest.
+  turnin 92401 "A Frightened Request" npc 250686
+
+step Level 20 check
+  tip If you are short of 20 after the hand-ins, do another clear of Ruins of Lordaeron. Otherwise train, repair and go on.
+  level 20

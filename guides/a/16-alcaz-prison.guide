@@ -1,0 +1,81 @@
+guide okamis-dungeon-leveling/a/16-alcaz-prison
+title Alcaz Prison (quests and farm)
+levels 49-52
+zone map 1445
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, alcaz prison
+why 2 quests for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 52.
+next okamis-dungeon-leveling/a/17-sunken-temple
+version 1
+
+step Sully McCleary
+  zone map 1445
+  when available 95262
+  tip In Dustwallow Marsh. Pick up the Alcaz Prison quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95262 "The Secret Prison" npc 260271
+
+step Sully McCleary
+  zone map 1445
+  when available 96381
+  tip In Dustwallow Marsh.
+  accept 96381 "A Bit of Wet Work" npc 260271
+
+step Renzik "The Shiv"
+  zone map 1453
+  when available 96377
+  tip In Stormwind City.
+  accept 96377 "State Secrets" npc 6946
+
+step Renzik "The Shiv"
+  zone map 1453
+  when onquest 96377
+  tip In Stormwind City.
+  turnin 96377 "State Secrets" npc 6946
+
+step Archmage Lan'dalock
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96772 "The Dragon's Journal" npc 20735
+
+step Alcaz Prison: quest run
+  zone map 1445
+  tip Kill the two naga adds first on Ca'zass and interrupt Polymorph. Clear the cells around Overseer Wrex. His key opens the way to Katerina. Talk to Mason Connery in Blazeroar's hall before you kill The Questioner, or his quest is lost.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Alcaz Prison" @75.4,13.9 map 1445 live optional
+  turnin 95262 "The Secret Prison" @75.4,13.9 map 1445 live
+  accept 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live npc 264770 optional
+  complete 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live optional
+  turnin 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live npc 264770 optional
+  complete 96381 "A Bit of Wet Work" @75.4,13.9 map 1445 live
+  complete 96772 "The Dragon's Journal" @75.4,13.9 map 1445 live
+
+step Alcaz Prison: farm to level 52
+  tip Short run with cells close together. Pull cell blocks one after another, kill The Questioner on the way out, reset.
+  tip About 14,000 XP per full clear from kills at level 50 in a group of five (estimated from spawn counts, no rested XP). Expect around 30 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 52
+
+step Sully McCleary
+  zone map 1445
+  when complete 96381
+  tip In Dustwallow Marsh. Some stops also give quests for the next dungeons.
+  turnin 96381 "A Bit of Wet Work" npc 260271
+
+step Archmage Lan'dalock
+  zone map 1416
+  when complete 96772
+  tip In Alterac Mountains.
+  turnin 96772 "The Dragon's Journal" npc 20735
+
+step Archmage Timear
+  zone map 1416
+  when available 97173
+  tip In Alterac Mountains.
+  accept 97173 "Blackmaw Magic" npc 31439
+
+step Level 52 check
+  tip If you are short of 52 after the hand-ins, do another clear of Alcaz Prison. Otherwise train, repair and go on.
+  level 52

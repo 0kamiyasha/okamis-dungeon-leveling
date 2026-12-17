@@ -1,0 +1,137 @@
+guide okamis-dungeon-leveling/a/21-stratholme
+title Stratholme (quests and farm)
+levels 59-60
+zone map 1423
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, stratholme
+why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 60.
+version 1
+
+step Orthas
+  zone map 1423
+  when available 84330
+  tip In Eastern Plaguelands. Pick up the Stratholme quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 84330 "A Wee Bit O' Necromancy" npc 228619 only Paladin
+
+step Smokey LaRue
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 5214 "The Great Ezra Grimm" npc 11033
+
+step Leonid Barthalomew the Revered
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 5243 "Houses of the Holy" npc 11036
+
+step Betina Bigglezink
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 5212 "The Flesh Does Not Lie" npc 11035
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 5251 "The Archivist" npc 11039
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  when available 5263
+  tip In Eastern Plaguelands.
+  accept 5263 "Above and Beyond" npc 11039
+
+step Caretaker Alen
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 5281 "The Restless Souls" npc 11038
+
+step Egan
+  zone map 1423
+  tip In Eastern Plaguelands.
+  turnin 5281 "The Restless Souls" npc 11140
+  accept 5282 "The Restless Souls" npc 11140
+
+step Stratholme: quest run
+  zone map 1423
+  tip Both sides count: the live side ends at Balnazzar, the undead side at Baron Rivendare. Open postboxes only if you want the Postmaster.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Stratholme" @26.6,10.6 map 1423 live
+  complete 84330 "A Wee Bit O' Necromancy" @26.6,10.6 map 1423 live only Paladin
+  complete 5212 "The Flesh Does Not Lie" @26.6,10.6 map 1423 live
+  complete 5214 "The Great Ezra Grimm" @26.6,10.6 map 1423 live
+  complete 5243 "Houses of the Holy" @26.6,10.6 map 1423 live
+  complete 5251 "The Archivist" @26.6,10.6 map 1423 live
+  complete 5263 "Above and Beyond" @26.6,10.6 map 1423 live
+  complete 5282 "The Restless Souls" @26.6,10.6 map 1423 live
+
+step Egan
+  zone map 1423
+  when complete 5282
+  tip In Eastern Plaguelands.
+  turnin 5282 "The Restless Souls" npc 11140
+
+step Rotting Dwarf Corpse
+  zone map 1423
+  when complete 84330
+  tip In Eastern Plaguelands.
+  turnin 84330 "A Wee Bit O' Necromancy" npc 229018 only Paladin
+
+step Smokey LaRue
+  zone map 1423
+  when complete 5214
+  tip In Eastern Plaguelands.
+  turnin 5214 "The Great Ezra Grimm" npc 11033
+
+step Leonid Barthalomew the Revered
+  zone map 1423
+  when complete 5243
+  tip In Eastern Plaguelands.
+  turnin 5243 "Houses of the Holy" npc 11036
+
+step Betina Bigglezink
+  zone map 1423
+  when complete 5212
+  tip In Eastern Plaguelands.
+  turnin 5212 "The Flesh Does Not Lie" npc 11035
+
+step Betina Bigglezink
+  zone map 1423
+  when available 5213
+  tip In Eastern Plaguelands.
+  accept 5213 "The Active Agent" npc 11035
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  when complete 5251
+  tip In Eastern Plaguelands.
+  turnin 5251 "The Archivist" npc 11039
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  when complete 5263
+  tip In Eastern Plaguelands.
+  turnin 5263 "Above and Beyond" npc 11039
+
+step Stratholme: second run
+  zone map 1423
+  tip The follow-up quests send you back in.
+  enter "Stratholme" @26.6,10.6 map 1423 live
+  complete 5213 "The Active Agent" @26.6,10.6 map 1423 live
+
+step Stratholme: farm to level 60
+  tip The undead side streets come in large, weak packs: gather them and AoE. A fast group resets after Baron Rivendare.
+  tip About 18,000 XP per hour from kills at level 59 in a group of five (estimated from spawn counts, no rested XP). Expect around 7 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 60
+
+step Betina Bigglezink
+  zone map 1423
+  when complete 5213
+  tip In Eastern Plaguelands.
+  turnin 5213 "The Active Agent" npc 11035
+
+step Level 60 check
+  tip Keep clearing Stratholme until 60.
+  level 60

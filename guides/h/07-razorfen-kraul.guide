@@ -1,0 +1,113 @@
+guide okamis-dungeon-leveling/h/07-razorfen-kraul
+title Razorfen Kraul (quests and farm)
+levels 29-31
+zone map 1413
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, razorfen kraul
+why 5 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 31.
+next okamis-dungeon-leveling/h/08-city-of-dalaran
+version 1
+
+step Razorfen Kraul: farm to level 30
+  zone map 1413
+  tip The quests here open at level 29 and 30, so farm first and take them afterwards.
+  tip Quilboar camps between Ramtusk and Charlga are the best packs. Healers with totems die first.
+  tip About 5 clears without rested XP.
+  tip Everyone should be within 12 levels of the mobs. You can enter ten instances per hour.
+  enter "Razorfen Kraul" @42.5,90 map 1413 live
+  level 30
+
+step Auld Stonespire
+  zone map 1456
+  tip In Thunder Bluff. Pick up the Razorfen Kraul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 1102 "A Vengeful Fate" npc 4451
+
+step Master Apothecary Faranell
+  zone map 1458
+  tip In Undercity.
+  accept 1109 "Going, Going, Guano!" npc 2055
+
+step Mebok Mizzyrix
+  zone map 1413
+  tip In The Barrens.
+  accept 1221 "Blueleaf Tubers" npc 3446 -- Also take the crate, the command stick and the manual beside Mebok.
+
+step Searn Firewarder
+  zone map 1454
+  tip In Orgrimmar.
+  accept 1531 "Call of Air" npc 5892 only Shaman
+
+step Prate Cloudseer
+  zone map 1441
+  tip In Thousand Needles.
+  turnin 1531 "Call of Air" npc 5905 only Shaman
+  accept 79360 "Elemental Aid" npc 5905 only Shaman
+
+step Razorfen Kraul: quest run
+  zone map 1413
+  tip Interrupt or dispel Death Speaker Jargba's mind control. In Forever, Roogug is past Overlord Ramtusk, left before the long bridge. Escort Willix from his spot near the end: his quest counts only if he survives. Kraul Bats for guano are in the bat caves.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Razorfen Kraul" @42.5,90 map 1413 live
+  complete 1221 "Blueleaf Tubers" @42.5,90 map 1413 live -- Take the crate, the command stick and the manual beside Mebok.
+  accept 1144 "Willix the Importer" @42.5,90 map 1413 live npc 4508 optional
+  complete 1144 "Willix the Importer" @42.5,90 map 1413 live optional -- Escort: stay with him.
+  turnin 1144 "Willix the Importer" @42.5,90 map 1413 live npc 4508 optional
+  complete 1109 "Going, Going, Guano!" @42.5,90 map 1413 live
+  complete 79360 "Elemental Aid" @42.5,90 map 1413 live only Shaman
+  complete 1102 "A Vengeful Fate" @42.5,90 map 1413 live
+  accept 6522 "An Unholy Alliance" item 17008 optional
+
+step Razorfen Kraul: farm to level 31
+  tip Quilboar camps between Ramtusk and Charlga are the best packs. Healers with totems die first.
+  tip About 10,000 XP per full clear from kills at level 30 in a group of five (estimated from spawn counts, no rested XP). Expect around 1 more clear.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 31
+
+step Rau Cliffrunner
+  zone map 1441
+  when complete 79360
+  tip In Thousand Needles. Some stops also give quests for the next dungeons.
+  turnin 79360 "Elemental Aid" npc 4722 only Shaman
+
+step Mebok Mizzyrix
+  zone map 1413
+  when complete 1221
+  tip In The Barrens.
+  turnin 1221 "Blueleaf Tubers" npc 3446
+
+step Auld Stonespire
+  zone map 1456
+  when complete 1102
+  tip In Thunder Bluff.
+  turnin 1102 "A Vengeful Fate" npc 4451
+
+step Sage Truthseeker
+  zone map 1456
+  when available 1049
+  tip In Thunder Bluff.
+  accept 1049 "Compendium of the Fallen" npc 3978 only Orc,Tauren,Troll,Skyborne
+
+step Master Apothecary Faranell
+  zone map 1458
+  when complete 1109
+  tip In Undercity.
+  turnin 1109 "Going, Going, Guano!" npc 2055
+
+step Doctor Martin Felben
+  zone map 1458
+  when available 96988
+  tip In Undercity.
+  accept 96988 "Source of Power" npc 11044
+
+step Varimathras
+  zone map 1458
+  when onquest 6522
+  tip In Undercity.
+  turnin 6522 "An Unholy Alliance" npc 2425
+
+step Level 31 check
+  tip If you are short of 31 after the hand-ins, do another clear of Razorfen Kraul. Otherwise train, repair and go on.
+  level 31

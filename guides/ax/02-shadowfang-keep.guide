@@ -1,0 +1,29 @@
+guide okamis-dungeon-leveling/ax/02-shadowfang-keep
+title Shadowfang Keep (quests and farm)
+levels 22-25
+zone map 1421
+faction Alliance
+category Leveling
+kind dungeon
+folder Extra dungeons (Alliance)
+keywords dungeon, dungeon leveling, shadowfang keep
+why Not on the main route. No Alliance quests here, only clears to 25.
+next okamis-dungeon-leveling/a/04-stormwind-stockade
+version 1
+
+step Shadowfang Keep: first clear
+  keep instance the first clear starts at the portal
+  zone map 1421
+  tip After Rethilgore, free the prisoner in the cell: he opens the courtyard door. Dispel Baron Silverlaine's curse from the tank at once, it cuts healing by 75%. On Arugal, crowd-control a cursed player, do not kill them.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it.
+  enter "Shadowfang Keep" @45,67.9 map 1421 live
+
+step Shadowfang Keep: farm to level 25
+  tip One of the densest low-level dungeons: courtyard, dining hall and the upper walls are packed, and runs are short. Reset as soon as Arugal is dead.
+  tip About 5,500 XP per full clear from kills at level 23 in a group of five (kill speed from logged runs, no rested XP). Expect around 15 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 25
+
+step Level 25 check
+  tip If you are short of 25, do another clear. Then go back to the main route: Stormwind Stockade.
+  level 25

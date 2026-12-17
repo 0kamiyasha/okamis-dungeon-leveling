@@ -1,0 +1,93 @@
+guide okamis-dungeon-leveling/a/15-maraudon
+title Maraudon (quests and farm)
+levels 47-49
+zone map 1443
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, maraudon
+why 7 quests for the first run, then repeat clears to 49.
+next okamis-dungeon-leveling/a/16-alcaz-prison
+version 1
+
+step Archmage Tervosh
+  zone map 1445
+  tip In Dustwallow Marsh. Pick up the Maraudon quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 7070 "Shadowshard Fragments" npc 4967
+
+step Willow
+  zone map 1443
+  tip In Desolace.
+  accept 7028 "Twisted Evils" npc 13656
+
+step Keeper Marandis
+  zone map 1442
+  tip In Stonetalon Mountains.
+  accept 7065 "Corruption of Earth and Seed" npc 13698
+
+step Talendria
+  zone map 1443
+  tip In Desolace.
+  accept 7041 "Vyletongue Corruption" npc 11715
+
+step Cavindra
+  zone map 1443
+  tip In Desolace.
+  accept 7044 "Legends of Maraudon" npc 13697
+
+step Maraudon: quest run
+  zone map 1443
+  tip Do the purple side, then Celebras and the inner waterfalls. Celebras the Redeemed gives the Scepter: with it you can port straight to the inner part on later runs. Kill Landslide and ignore his adds.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Maraudon" @31,60.8 map 1443 live
+  complete 7070 "Shadowshard Fragments" @31,60.8 map 1443 live -- Shards also drop outside the portal.
+  complete 7028 "Twisted Evils" @31,60.8 map 1443 live
+  complete 7041 "Vyletongue Corruption" @31,60.8 map 1443 live -- Fill the vial at the pool outside the instance, orange side.
+  complete 7044 "Legends of Maraudon" @31,60.8 map 1443 live
+  turnin 7044 "Legends of Maraudon" @31,60.8 map 1443 live npc 13716
+  accept 7046 "The Scepter of Celebras" @31,60.8 map 1443 live npc 13716 optional
+  complete 7046 "The Scepter of Celebras" @31,60.8 map 1443 live optional
+  turnin 7046 "The Scepter of Celebras" @31,60.8 map 1443 live npc 13716 optional
+  complete 7065 "Corruption of Earth and Seed" @31,60.8 map 1443 live
+  accept 7066 "Seed of Life" @31,60.8 map 1443 live npc 12238 optional
+
+step Maraudon: farm to level 49
+  tip Very large, so do not walk all of it each time. Use the Scepter and farm the inner half. Larvas and slimes on the orange side are good AoE.
+  tip About 12,000 XP per hour from kills at level 48 in a group of five (estimated from spawn counts, no rested XP). Expect around 13 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 49
+
+step Willow
+  zone map 1443
+  when complete 7028
+  tip In Desolace.
+  turnin 7028 "Twisted Evils" npc 13656
+
+step Keeper Marandis
+  zone map 1442
+  when complete 7065
+  tip In Stonetalon Mountains.
+  turnin 7065 "Corruption of Earth and Seed" npc 13698
+
+step Talendria
+  zone map 1443
+  when complete 7041
+  tip In Desolace.
+  turnin 7041 "Vyletongue Corruption" npc 11715
+
+step Keeper Remulos
+  zone map 1450
+  when onquest 7066
+  tip In Moonglade.
+  turnin 7066 "Seed of Life" npc 11832
+
+step Archmage Tervosh
+  zone map 1445
+  when complete 7070
+  tip In Dustwallow Marsh.
+  turnin 7070 "Shadowshard Fragments" npc 4967
+
+step Level 49 check
+  tip If you are short of 49 after the hand-ins, do another clear of Maraudon. Otherwise train, repair and go on.
+  level 49

@@ -1,0 +1,86 @@
+guide okamis-dungeon-leveling/h/12-the-drowned-city
+title The Drowned City (quests and farm)
+levels 40-41
+zone map 1434
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, the drowned city
+why 3 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 41.
+next okamis-dungeon-leveling/h/13-kroldok-stronghold
+version 1
+
+step Mazu'kon
+  zone map 1412
+  tip In Mulgore. Pick up the The Drowned City quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 96774 "Ancient Gurubashi Idol" npc 264074
+
+step Krazek
+  zone map 1434
+  tip In Stranglethorn Vale.
+  accept 95789 "Shady Saltseers" npc 773
+  accept 95791 "The Saltseer Captain" npc 773
+
+step Commander Aggro'gosh
+  zone map 1434
+  when available 95776
+  tip In Stranglethorn Vale.
+  accept 95776 "The Only Good Brinescale..." npc 2464
+
+step Kin'weelay
+  zone map 1434
+  when available 95775
+  tip In Stranglethorn Vale.
+  accept 95775 "The Drowned City" npc 2519
+
+step The Drowned City: quest run
+  zone map 1434
+  tip Zul'Alai is at the west end, up the hill. Var'Taka's two priestesses heal him: kill them first. Click the Glowing Pearl after Var'Taka and after Captain Dreadrise to lower the barrier. Cure the poison fast on Min'loth, and use Tremor Totem for his fear.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "The Drowned City" @21.6,27.7 map 1434 live optional
+  complete 95776 "The Only Good Brinescale..." @21.6,27.7 map 1434 live
+  complete 95775 "The Drowned City" @21.6,27.7 map 1434 live
+  complete 95789 "Shady Saltseers" @21.6,27.7 map 1434 live
+  complete 95791 "The Saltseer Captain" @21.6,27.7 map 1434 live
+  complete 96774 "Ancient Gurubashi Idol" @21.6,27.7 map 1434 live
+
+step The Drowned City: farm to level 41
+  tip Saltseer pirates and the naga around the Altar of the Serpent are the best packs. Trash inside respawns slowly, so reset between clears.
+  tip About 9,000 XP per full clear from kills at level 40 in a group of five (kill speed from logged runs, no rested XP). Expect around 6 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 41
+
+step Kin'weelay
+  zone map 1434
+  when complete 95775
+  tip In Stranglethorn Vale.
+  turnin 95775 "The Drowned City" npc 2519
+
+step Commander Aggro'gosh
+  zone map 1434
+  when complete 95776
+  tip In Stranglethorn Vale.
+  turnin 95776 "The Only Good Brinescale..." npc 2464
+
+step Krazek
+  zone map 1434
+  when complete 95789
+  tip In Stranglethorn Vale.
+  turnin 95789 "Shady Saltseers" npc 773
+
+step Krazek
+  zone map 1434
+  when complete 95791
+  tip In Stranglethorn Vale.
+  turnin 95791 "The Saltseer Captain" npc 773
+
+step Mazu'kon
+  zone map 1412
+  when complete 96774
+  tip In Mulgore.
+  turnin 96774 "Ancient Gurubashi Idol" npc 264074
+
+step Level 41 check
+  tip If you are short of 41 after the hand-ins, do another clear of The Drowned City. Otherwise train, repair and go on.
+  level 41

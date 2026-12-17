@@ -1,0 +1,132 @@
+guide okamis-dungeon-leveling/ax/05-scholomance
+title Scholomance (quests and farm)
+levels 58-60
+zone map 1422
+faction Alliance
+category Leveling
+kind dungeon
+folder Extra dungeons (Alliance)
+keywords dungeon, dungeon leveling, scholomance
+why Not on the main route. 4 quests for the first run, up to 4 more if you did the earlier quests or play the right class, then repeat clears to 60.
+version 1
+
+step Eldrun Stormbreaker
+  zone map 1455
+  when available 97169
+  tip In Ironforge. Pick up the Scholomance quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 97169 "The Darkreaver Menace" npc 258098 only Shaman
+
+step Weldon Barov
+  zone map 1422
+  tip In Western Plaguelands.
+  accept 5343 "Barov Family Fortune" npc 11023
+
+step Leonid Barthalomew the Revered
+  zone map 1423
+  when available 5531
+  tip In Eastern Plaguelands.
+  accept 5531 "Betina Bigglezink" npc 11036
+
+step Betina Bigglezink
+  zone map 1423
+  when onquest 5531
+  tip In Eastern Plaguelands.
+  turnin 5531 "Betina Bigglezink" npc 11035
+
+step Betina Bigglezink
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 5529 "Plagued Hatchlings" npc 11035
+
+step Betina Bigglezink
+  zone map 1423
+  when available 4771
+  tip In Eastern Plaguelands.
+  accept 4771 "Dawn's Gambit" npc 11035
+
+step Magistrate Marduke
+  zone map 1422
+  when available 5466
+  tip In Western Plaguelands.
+  accept 5466 "The Lich, Ras Frostwhisper" npc 11286
+
+step Eva Sarkhoff
+  zone map 1422
+  tip In Western Plaguelands.
+  accept 5382 "Doctor Theolen Krastinov, the Butcher" npc 11216
+
+step Scholomance: quest run
+  zone map 1422
+  tip Clear the six bosses around the Headmaster's Study to make Gandling appear. The door needs the Skeleton Key or a rogue.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Scholomance" @69.9,74 map 1422 live
+  complete 5529 "Plagued Hatchlings" @69.9,74 map 1422 live
+  complete 4771 "Dawn's Gambit" @69.9,74 map 1422 live
+  complete 5343 "Barov Family Fortune" @69.9,74 map 1422 live
+  complete 5382 "Doctor Theolen Krastinov, the Butcher" @69.9,74 map 1422 live
+  complete 5466 "The Lich, Ras Frostwhisper" @69.9,74 map 1422 live
+  complete 97169 "The Darkreaver Menace" @69.9,74 map 1422 live only Shaman
+
+step Eva Sarkhoff
+  zone map 1422
+  when complete 5382
+  tip In Western Plaguelands.
+  turnin 5382 "Doctor Theolen Krastinov, the Butcher" npc 11216
+
+step Eva Sarkhoff
+  zone map 1422
+  when available 5515
+  tip In Western Plaguelands.
+  accept 5515 "Krastinov's Bag of Horrors" npc 11216
+
+step Magistrate Marduke
+  zone map 1422
+  when complete 5466
+  tip In Western Plaguelands.
+  turnin 5466 "The Lich, Ras Frostwhisper" npc 11286
+
+step Betina Bigglezink
+  zone map 1423
+  when complete 5529
+  tip In Eastern Plaguelands.
+  turnin 5529 "Plagued Hatchlings" npc 11035
+
+step Betina Bigglezink
+  zone map 1423
+  when complete 4771
+  tip In Eastern Plaguelands.
+  turnin 4771 "Dawn's Gambit" npc 11035
+
+step Weldon Barov
+  zone map 1422
+  when complete 5343
+  tip In Western Plaguelands.
+  turnin 5343 "Barov Family Fortune" npc 11023
+
+step Eldrun Stormbreaker
+  zone map 1455
+  when complete 97169
+  tip In Ironforge.
+  turnin 97169 "The Darkreaver Menace" npc 258098 only Shaman
+
+step Scholomance: second run
+  zone map 1422
+  tip The follow-up quests send you back in.
+  enter "Scholomance" @69.9,74 map 1422 live
+  complete 5515 "Krastinov's Bag of Horrors" @69.9,74 map 1422 live
+
+step Scholomance: farm to level 60
+  tip By far the tightest spawns in our data: the first hall and the ossuary hold dozens of weak undead. Best with strong AoE and fear resistance.
+  tip About 26,500 XP per full clear from kills at level 59 in a group of five (estimated from spawn counts, no rested XP). Expect around 14 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 60
+
+step Eva Sarkhoff
+  zone map 1422
+  when complete 5515
+  tip In Western Plaguelands.
+  turnin 5515 "Krastinov's Bag of Horrors" npc 11216
+
+step Level 60 check
+  tip Keep clearing Scholomance until 60.
+  level 60

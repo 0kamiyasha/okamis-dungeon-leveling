@@ -1,0 +1,76 @@
+guide okamis-dungeon-leveling/h/17-alcaz-prison
+title Alcaz Prison (quests and farm)
+levels 49-52
+zone map 1445
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, alcaz prison
+why 1 quest for the first run, up to 4 more if you did the earlier quests or play the right class, then repeat clears to 52.
+next okamis-dungeon-leveling/h/18-sunken-temple
+version 1
+
+step Nazgrel
+  zone map 1454
+  when available 96376
+  tip In Orgrimmar. Pick up the Alcaz Prison quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 96376 "State Secrets" npc 3230
+
+step Nazgrel
+  zone map 1454
+  when onquest 96376
+  tip In Orgrimmar.
+  turnin 96376 "State Secrets" npc 3230
+
+step Sergeant Ulka
+  zone map 1445
+  when available 95309
+  tip In Dustwallow Marsh.
+  accept 95309 "No Orc Left Behind" npc 260383
+
+step Sergeant Ulka
+  zone map 1445
+  when available 96332
+  tip In Dustwallow Marsh.
+  accept 96332 "A Little Payback" npc 260383
+
+step Sergeant Ulka
+  zone map 1445
+  when available 96334
+  tip In Dustwallow Marsh.
+  accept 96334 "Blood Red Bandanas" npc 260383
+
+step Alcaz Prison: quest run
+  zone map 1445
+  tip Kill the two naga adds first on Ca'zass and interrupt Polymorph. Clear the cells around Overseer Wrex. His key opens the way to Katerina. Talk to Mason Connery in Blazeroar's hall before you kill The Questioner, or his quest is lost.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Alcaz Prison" @75.4,13.9 map 1445 live optional
+  turnin 95309 "No Orc Left Behind" @75.4,13.9 map 1445 live
+  complete 96332 "A Little Payback" @75.4,13.9 map 1445 live
+  complete 96334 "Blood Red Bandanas" @75.4,13.9 map 1445 live
+  accept 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live npc 264770 optional
+  complete 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live optional
+  turnin 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live npc 264770 optional
+
+step Alcaz Prison: farm to level 52
+  tip Short run with cells close together. Pull cell blocks one after another, kill The Questioner on the way out, reset.
+  tip About 14,000 XP per full clear from kills at level 50 in a group of five (estimated from spawn counts, no rested XP). Expect around 31 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 52
+
+step Sergeant Ulka
+  zone map 1445
+  when complete 96332
+  tip In Dustwallow Marsh.
+  turnin 96332 "A Little Payback" npc 260383
+
+step Eitrigg
+  zone map 1454
+  when complete 96334
+  tip In Orgrimmar.
+  turnin 96334 "Blood Red Bandanas" npc 3144
+
+step Level 52 check
+  tip If you are short of 52 after the hand-ins, do another clear of Alcaz Prison. Otherwise train, repair and go on.
+  level 52

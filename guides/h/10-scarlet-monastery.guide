@@ -1,0 +1,97 @@
+guide okamis-dungeon-leveling/h/10-scarlet-monastery
+title Scarlet Monastery (quests and farm)
+levels 34-38
+zone map 1420
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, scarlet monastery
+why 1 quest for the first run, up to 4 more if you did the earlier quests or play the right class, then repeat clears to 38.
+next okamis-dungeon-leveling/h/11-razorfen-downs
+version 1
+
+step Sage Truthseeker
+  zone map 1456
+  tip In Thunder Bluff. Pick up the Scarlet Monastery quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 1049 "Compendium of the Fallen" npc 3978 only Orc,Tauren,Troll,Skyborne
+
+step Magus Tirth
+  zone map 1441
+  when available 1951
+  tip In Thousand Needles.
+  accept 1951 "Rituals of Power" npc 6548 only Mage
+
+step Varimathras
+  zone map 1458
+  tip In Undercity.
+  accept 1048 "Into The Scarlet Monastery" npc 2425
+
+step Master Apothecary Faranell
+  zone map 1458
+  when available 1113
+  tip In Undercity.
+  accept 1113 "Hearts of Zeal" npc 2055
+
+step Parqual Fintallas
+  zone map 1458
+  when available 1160
+  tip In Undercity.
+  accept 1160 "Test of Lore" npc 4488
+
+step Scarlet Monastery: quest run
+  zone map 1420
+  tip Do the Library first: the Scarlet Key from Arcanist Doan's chest opens Armory and Cathedral. Leave line of sight before Doan's Detonation. Step out of Herod's Whirlwind. Clear the whole chapel before Mograine.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Scarlet Monastery" @85.2,31.3 map 1420 live
+  complete 1113 "Hearts of Zeal" @85.2,31.3 map 1420 live
+  complete 1160 "Test of Lore" @85.2,31.3 map 1420 live
+  complete 1049 "Compendium of the Fallen" @85.2,31.3 map 1420 live only Orc,Tauren,Troll,Skyborne
+  complete 1951 "Rituals of Power" @85.2,31.3 map 1420 live only Mage
+  complete 1048 "Into The Scarlet Monastery" @85.2,31.3 map 1420 live
+
+step Scarlet Monastery: farm to level 38
+  tip The farm for these levels. Cathedral and Armory are packed with humanoids that pull in groups. Rotate the wings as you level: Graveyard and Library first, Armory and Cathedral from about 36.
+  tip About 21,500 XP per full clear from kills at level 36 in a group of five (kill speed from logged runs, no rested XP). Expect around 12 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 38
+
+step Andrew Brownell
+  zone map 1458
+  when available 3341
+  tip In Undercity. Some stops also give quests for the next dungeons.
+  accept 3341 "Bring the End" npc 2308
+
+step Parqual Fintallas
+  zone map 1458
+  when complete 1160
+  tip In Undercity.
+  turnin 1160 "Test of Lore" npc 4488
+
+step Master Apothecary Faranell
+  zone map 1458
+  when complete 1113
+  tip In Undercity.
+  turnin 1113 "Hearts of Zeal" npc 2055
+
+step Varimathras
+  zone map 1458
+  when complete 1048
+  tip In Undercity.
+  turnin 1048 "Into The Scarlet Monastery" npc 2425
+
+step Sage Truthseeker
+  zone map 1456
+  when complete 1049
+  tip In Thunder Bluff.
+  turnin 1049 "Compendium of the Fallen" npc 3978 only Orc,Tauren,Troll,Skyborne
+
+step Tabetha
+  zone map 1445
+  when complete 1951
+  tip In Dustwallow Marsh.
+  turnin 1951 "Rituals of Power" npc 6546 only Mage
+
+step Level 38 check
+  tip If you are short of 38 after the hand-ins, do another clear of Scarlet Monastery. Otherwise train, repair and go on.
+  level 38

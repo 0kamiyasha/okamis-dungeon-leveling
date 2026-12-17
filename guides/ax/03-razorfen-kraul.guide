@@ -1,0 +1,82 @@
+guide okamis-dungeon-leveling/ax/03-razorfen-kraul
+title Razorfen Kraul (quests and farm)
+levels 30-32
+zone map 1413
+faction Alliance
+category Leveling
+kind dungeon
+folder Extra dungeons (Alliance)
+keywords dungeon, dungeon leveling, razorfen kraul
+why Not on the main route. 3 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 32.
+next okamis-dungeon-leveling/a/08-city-of-dalaran
+version 1
+
+step Eldrun Stormbreaker
+  zone map 1455
+  tip In Ironforge. Pick up the Razorfen Kraul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 94789 "Call of Air" npc 258098 only Shaman
+
+step Veyric Thunderhame
+  zone map 1417
+  tip In Arathi Highlands.
+  turnin 94789 "Call of Air" npc 259023 only Shaman
+  accept 96264 "Elemental Aid" npc 259023 only Shaman
+
+step Mebok Mizzyrix
+  zone map 1413
+  tip In The Barrens.
+  accept 1221 "Blueleaf Tubers" npc 3446 -- Also take the crate, the command stick and the manual beside Mebok.
+
+step Falfindel Waywarder
+  zone map 1444
+  when available 1101
+  tip In Feralas.
+  accept 1101 "The Crone of the Kraul" npc 4048
+
+step Razorfen Kraul: quest run
+  zone map 1413
+  tip Interrupt or dispel Death Speaker Jargba's mind control. In Forever, Roogug is past Overlord Ramtusk, left before the long bridge. Escort Willix from his spot near the end: his quest counts only if he survives. Kraul Bats for guano are in the bat caves.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Razorfen Kraul" @42.5,90 map 1413 live
+  complete 1221 "Blueleaf Tubers" @42.5,90 map 1413 live -- Take the crate, the command stick and the manual beside Mebok.
+  accept 1142 "Mortality Wanes" @42.5,90 map 1413 live npc 4510 optional
+  complete 1142 "Mortality Wanes" @42.5,90 map 1413 live optional
+  accept 1144 "Willix the Importer" @42.5,90 map 1413 live npc 4508 optional
+  complete 1144 "Willix the Importer" @42.5,90 map 1413 live optional -- Escort: stay with him.
+  turnin 1144 "Willix the Importer" @42.5,90 map 1413 live npc 4508 optional
+  complete 96264 "Elemental Aid" @42.5,90 map 1413 live only Shaman
+  complete 1101 "The Crone of the Kraul" @42.5,90 map 1413 live
+
+step Razorfen Kraul: farm to level 32
+  tip Quilboar camps between Ramtusk and Charlga are the best packs. Healers with totems die first.
+  tip About 9,500 XP per full clear from kills at level 31 in a group of five (estimated from spawn counts, no rested XP). Expect around 8 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 32
+
+step Falfindel Waywarder
+  zone map 1444
+  when complete 1101
+  tip In Feralas.
+  turnin 1101 "The Crone of the Kraul" npc 4048
+
+step Mebok Mizzyrix
+  zone map 1413
+  when complete 1221
+  tip In The Barrens.
+  turnin 1221 "Blueleaf Tubers" npc 3446
+
+step Treshala Fallowbrook
+  zone map 1457
+  when complete 1142
+  tip In Darnassus.
+  turnin 1142 "Mortality Wanes" npc 4521
+
+step Veyric Thunderhame
+  zone map 1417
+  when complete 96264
+  tip In Arathi Highlands.
+  turnin 96264 "Elemental Aid" npc 259023 only Shaman
+
+step Level 32 check
+  tip If you are short of 32, do another clear. Then go back to the main route: City of Dalaran.
+  level 32

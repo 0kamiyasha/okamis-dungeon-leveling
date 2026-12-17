@@ -1,0 +1,132 @@
+guide okamis-dungeon-leveling/a/14-zulfarrak
+title Zul'Farrak (quests and farm)
+levels 45-47
+zone map 1446
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, zul'farrak
+why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 47.
+next okamis-dungeon-leveling/a/15-maraudon
+version 1
+
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh. Pick up the Zul'Farrak quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 2846 "Tiara of the Deep" npc 6546
+
+step Archmage Lan'dalock
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96770 "The Witch Doctor's Head" npc 20735
+
+step Thadius Grimshade
+  zone map 1419
+  when available 2991
+  tip In Blasted Lands.
+  accept 2991 "Nekrum's Medallion" npc 8022
+
+step Yeh'kinya
+  zone map 1446
+  when available 3527
+  tip In Tanaris.
+  accept 3527 "The Prophecy of Mosh'aru" npc 8579
+
+step Wizzle Brassbolts
+  zone map 1441
+  tip In Thousand Needles.
+  accept 2770 "Gahz'rilla" npc 4453
+
+step Tran'rek
+  zone map 1446
+  tip In Tanaris.
+  accept 2865 "Scarab Shells" npc 7876
+
+step Chief Engineer Bilgewhizzle
+  zone map 1446
+  tip In Tanaris.
+  accept 2768 "Divino-matic Rod" npc 7407
+
+step Trenton Lighthammer
+  zone map 1446
+  tip In Tanaris.
+  accept 3042 "Troll Temper" npc 7804
+
+step Zul'Farrak: quest run
+  zone map 1446
+  tip Order matters: free Bly's group on the pyramid, hold the stairs, then talk to Weegli for the door before you talk to Bly about the Divino-matic Rod. Gahz'rilla needs the Mallet of Zul'Farrak, one per group.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Zul'Farrak" @39.8,21.8 map 1446 live
+  complete 2865 "Scarab Shells" @39.8,21.8 map 1446 live
+  complete 3042 "Troll Temper" @39.8,21.8 map 1446 live
+  complete 2846 "Tiara of the Deep" @39.8,21.8 map 1446 live
+  complete 96770 "The Witch Doctor's Head" @39.8,21.8 map 1446 live
+  complete 2768 "Divino-matic Rod" @39.8,21.8 map 1446 live
+  complete 2991 "Nekrum's Medallion" @39.8,21.8 map 1446 live
+  complete 3527 "The Prophecy of Mosh'aru" @39.8,21.8 map 1446 live
+  complete 2770 "Gahz'rilla" @39.8,21.8 map 1446 live -- One Mallet of Zul'Farrak per group is enough.
+
+step Zul'Farrak: farm to level 47
+  tip The stairs event and the graveyard are the fastest XP: both bring large groups of weak trolls to you. Scarabs around Antu'sul also count.
+  tip About 19,500 XP per full clear from kills at level 46 in a group of five (estimated from spawn counts, no rested XP). Expect around 8 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 47
+
+step Trenton Lighthammer
+  zone map 1446
+  when complete 3042
+  tip In Tanaris. Some stops also give quests for the next dungeons.
+  turnin 3042 "Troll Temper" npc 7804
+
+step Chief Engineer Bilgewhizzle
+  zone map 1446
+  when complete 2768
+  tip In Tanaris.
+  turnin 2768 "Divino-matic Rod" npc 7407
+
+step Tran'rek
+  zone map 1446
+  when complete 2865
+  tip In Tanaris.
+  turnin 2865 "Scarab Shells" npc 7876
+
+step Wizzle Brassbolts
+  zone map 1441
+  when complete 2770
+  tip In Thousand Needles.
+  turnin 2770 "Gahz'rilla" npc 4453
+
+step Yeh'kinya
+  zone map 1446
+  when complete 3527
+  tip In Tanaris.
+  turnin 3527 "The Prophecy of Mosh'aru" npc 8579
+
+step Tabetha
+  zone map 1445
+  when complete 2846
+  tip In Dustwallow Marsh.
+  turnin 2846 "Tiara of the Deep" npc 6546
+
+step Archmage Lan'dalock
+  zone map 1416
+  when complete 96770
+  tip In Alterac Mountains.
+  turnin 96770 "The Witch Doctor's Head" npc 20735
+
+step Archmage Lan'dalock
+  zone map 1416
+  when available 96772
+  tip In Alterac Mountains.
+  accept 96772 "The Dragon's Journal" npc 20735
+
+step Thadius Grimshade
+  zone map 1419
+  when complete 2991
+  tip In Blasted Lands.
+  turnin 2991 "Nekrum's Medallion" npc 8022
+
+step Level 47 check
+  tip If you are short of 47 after the hand-ins, do another clear of Zul'Farrak. Otherwise train, repair and go on.
+  level 47

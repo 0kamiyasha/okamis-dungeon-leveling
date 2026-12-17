@@ -1,0 +1,131 @@
+guide okamis-dungeon-leveling/a/06-excavation-site-wetlands
+title Excavation Site: Wetlands (quests and farm)
+levels 27-29
+zone map 1437
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, excavation site: wetlands
+why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 29.
+next okamis-dungeon-leveling/a/07-gnomeregan
+version 1
+
+step Dorin Songblade
+  zone map 1433
+  tip In Redridge Mountains. Pick up the Excavation Site: Wetlands quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95772 "Songblade Search" npc 956
+
+step James Halloran
+  zone map 1437
+  when available 98815
+  tip In Wetlands.
+  accept 98815 "Highland Hides" npc 2094
+
+step Caitlin Grassman
+  zone map 1437
+  tip In Wetlands.
+  accept 95647 "Lost in the Thicket Things" npc 1480
+
+step Rethiel the Greenwarden
+  zone map 1437
+  when available 95646
+  tip In Wetlands.
+  accept 95646 "Horrors in the Highland" npc 1244
+
+step Excavation Site: Wetlands: quest run
+  zone map 1437
+  tip Pull Saltspine out of the lake to dry ground. Clear the stealthed raptors in the grass before Shadetooth, his roar fears people into them. The Relic Guardian starts from the panel on his right.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Excavation Site: Wetlands" @50.7,61.1 map 1437 live
+  complete 98815 "Highland Hides" @50.7,61.1 map 1437 live
+  complete 95646 "Horrors in the Highland" @50.7,61.1 map 1437 live
+  complete 95647 "Lost in the Thicket Things" @50.7,61.1 map 1437 live
+  turnin 95647 "Lost in the Thicket Things" @50.7,61.1 map 1437 live npc 262681
+  turnin 95772 "Songblade Search" @50.7,61.1 map 1437 live npc 262465
+  accept 95795 "Fallen in the Fen" @50.7,61.1 map 1437 live npc 262465 optional
+  accept 95809 "Heartwoven" @50.7,61.1 map 1437 live npc 262681 optional
+  accept 95810 "Lost Relic Carry" item 270865 optional
+  complete 95810 "Lost Relic Carry" @50.7,61.1 map 1437 live optional
+
+step Excavation Site: Wetlands: farm to level 29
+  tip Raptors in Stalker's Thicket come in groups and are the best pulls. The lake is slow: skip it on repeats.
+  tip About 7,000 XP per full clear from kills at level 28 in a group of five (kill speed from logged runs, no rested XP). Expect around 6 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 29
+
+step Rethiel the Greenwarden
+  zone map 1437
+  when complete 95646
+  tip In Wetlands. Some stops also give quests for the next dungeons.
+  turnin 95646 "Horrors in the Highland" npc 1244
+
+step Prospector Whelgar
+  zone map 1437
+  when complete 95810
+  tip In Wetlands.
+  turnin 95810 "Lost Relic Carry" npc 1077
+
+step Prospector Whelgar
+  zone map 1437
+  when available 98824
+  tip In Wetlands.
+  accept 98824 "Prehistoric Prism" npc 1077
+
+step High Explorer Magellas
+  zone map 1455
+  when onquest 98824
+  tip In Ironforge.
+  turnin 98824 "Prehistoric Prism" npc 5387
+
+step Librarian Mae Paledust
+  zone map 1455
+  when available 1050
+  tip In Ironforge.
+  accept 1050 "Mythology of the Titans" npc 3979
+
+step Klockmort Spannerspan
+  zone map 1455
+  when available 2924
+  tip In Ironforge.
+  accept 2924 "Essential Artificials" npc 6169
+
+step Master Mechanic Castpipe
+  zone map 1455
+  when available 2930
+  tip In Ironforge.
+  accept 2930 "Data Rescue" npc 7950
+
+step High Tinker Mekkatorque
+  zone map 1455
+  when available 2929
+  tip In Ironforge.
+  accept 2929 "The Grand Betrayal" npc 7937
+
+step Tinkmaster Overspark
+  zone map 1455
+  when available 2922
+  tip In Ironforge.
+  accept 2922 "Save Techbot's Brain!" npc 7944
+
+step Caitlin Grassman
+  zone map 1437
+  when onquest 95809
+  tip In Wetlands.
+  turnin 95809 "Heartwoven" npc 1480
+
+step James Halloran
+  zone map 1437
+  when complete 98815
+  tip In Wetlands.
+  turnin 98815 "Highland Hides" npc 2094
+
+step Dorin Songblade
+  zone map 1433
+  when onquest 95795
+  tip In Redridge Mountains.
+  turnin 95795 "Fallen in the Fen" npc 956
+
+step Level 29 check
+  tip If you are short of 29 after the hand-ins, do another clear of Excavation Site: Wetlands. Otherwise train, repair and go on.
+  level 29

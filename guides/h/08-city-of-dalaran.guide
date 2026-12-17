@@ -1,0 +1,74 @@
+guide okamis-dungeon-leveling/h/08-city-of-dalaran
+title City of Dalaran (quests and farm)
+levels 31-33
+zone map 1416
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, city of dalaran
+why 3 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 33.
+next okamis-dungeon-leveling/h/09-gnomeregan
+version 1
+
+step Doctor Martin Felben
+  zone map 1458
+  tip In Undercity. Pick up the City of Dalaran quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 96988 "Source of Power" npc 11044
+
+step Melisara
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96986 "The Grave Knight" npc 2278
+
+step Image of Archmage Modera
+  zone map 1421
+  when available 96984
+  tip In Silverpine Forest.
+  accept 96984 "Heart of Disruption" npc 269127
+
+step City of Dalaran: quest run
+  zone map 1416
+  tip One of the best quest dungeons in the game. Order: Atrexis in the sewers, Arcane Anomaly at Krasus' Landing, Mana Devourer (clear everything near him first), Fel Ancient, Arcanic Enigma, Unstable Sentinel, then talk to Archmage Modera for the Shade.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "City of Dalaran" @8.8,59.6 map 1416 live
+  complete 96984 "Heart of Disruption" @8.8,59.6 map 1416 live
+  complete 96986 "The Grave Knight" @8.8,59.6 map 1416 live
+  accept 96987 "Opportunistic Education" @8.8,59.6 map 1416 live npc 268743 optional
+  complete 96987 "Opportunistic Education" @8.8,59.6 map 1416 live optional
+  turnin 96987 "Opportunistic Education" @8.8,59.6 map 1416 live npc 268743 optional
+  complete 96988 "Source of Power" @8.8,59.6 map 1416 live
+
+step City of Dalaran: farm to level 33
+  tip The sewers and the streets around the Violet Hold have the tightest packs.
+  tip About 8,000 XP per full clear from kills at level 32 in a group of five (kill speed from logged runs, no rested XP). Expect around 9 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 33
+
+step Doctor Martin Felben
+  zone map 1458
+  when complete 96988
+  tip In Undercity. Some stops also give quests for the next dungeons.
+  turnin 96988 "Source of Power" npc 11044
+
+step Varimathras
+  zone map 1458
+  when available 1048
+  tip In Undercity.
+  accept 1048 "Into The Scarlet Monastery" npc 2425
+
+step Magus Wordeen Voidglare
+  zone map 1416
+  when complete 96984
+  tip In Alterac Mountains.
+  turnin 96984 "Heart of Disruption" npc 2410
+
+step Melisara
+  zone map 1416
+  when complete 96986
+  tip In Alterac Mountains.
+  turnin 96986 "The Grave Knight" npc 2278
+
+step Level 33 check
+  tip If you are short of 33 after the hand-ins, do another clear of City of Dalaran. Otherwise train, repair and go on.
+  level 33

@@ -1,0 +1,162 @@
+guide okamis-dungeon-leveling/a/18-blackrock-depths
+title Blackrock Depths (quests and farm)
+levels 53-56
+zone map 1427
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, blackrock depths
+why 6 quests for the first run, up to 8 more if you did the earlier quests or play the right class, then repeat clears to 56.
+next okamis-dungeon-leveling/a/19-blackmaw-hold
+version 1
+
+step King Magni Bronzebeard
+  zone map 1455
+  when available 4341
+  tip In Ironforge. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 4341 "Kharan Mighthammer" npc 2784
+
+step King Magni Bronzebeard
+  zone map 1455
+  when available 4362
+  tip In Ironforge.
+  accept 4362 "The Fate of the Kingdom" npc 2784
+
+step Ragnar Thunderbrew
+  zone map 1426
+  tip In Dun Morogh.
+  accept 4126 "Hurley Blackbreath" npc 1267
+
+step Maxwort Uberglint
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4123 "The Heart of the Mountain" npc 9536
+
+step Yuka Screwspigot
+  zone map 1418
+  tip In Badlands.
+  accept 4136 "Ribbly Screwspigot" npc 9544
+
+step Cyrus Therepentous
+  zone map 1428
+  when available 4024
+  tip In Burning Steppes.
+  accept 4024 "A Taste of Flame" npc 9459
+
+step Oralius
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4286 "The Good Stuff" npc 9177
+
+step Marshal Maxwell
+  zone map 1428
+  when available 4241
+  tip In Burning Steppes.
+  accept 4241 "Marshal Windsor" npc 9560
+
+step Jalinda Sprig
+  zone map 1428
+  when available 4263
+  tip In Burning Steppes.
+  accept 4263 "Incendius!" npc 9561
+
+step Franclorn Forgewright
+  zone map 1428
+  tip In Burning Steppes.
+  accept 3801 "Dark Iron Legacy" npc 8888 -- Franclorn only talks to you while you are dead: die near Blackrock Mountain and speak to him as a ghost. His quests lead to the Shadowforge Key, which opens the short cuts. Skip this step if it is too much trouble.
+  turnin 3801 "Dark Iron Legacy" npc 8888
+  accept 3802 "Dark Iron Legacy" npc 8888
+
+step Blackrock Depths: quest run
+  zone map 1427
+  tip Split it up: prison wing and Ring of Law first, then the bar, then the Emperor. Give Rocknot his ales before you touch anyone in the bar. Do not kill Princess Moira if you have her quest.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Blackrock Depths" @26.8,72.6 map 1427 live
+  complete 3802 "Dark Iron Legacy" @26.8,72.6 map 1427 live -- Franclorn only talks to you while you are dead: die near Blackrock Mountain and speak to him as a ghost. It leads to the Shadowforge Key.
+  turnin 3802 "Dark Iron Legacy" @26.8,72.6 map 1427 live object 164689
+  complete 4136 "Ribbly Screwspigot" @26.8,72.6 map 1427 live
+  turnin 4241 "Marshal Windsor" @26.8,72.6 map 1427 live npc 9023
+  accept 4242 "Abandoned Hope" @26.8,72.6 map 1427 live npc 9023 optional
+  complete 4123 "The Heart of the Mountain" @26.8,72.6 map 1427 live
+  complete 4126 "Hurley Blackbreath" @26.8,72.6 map 1427 live
+  complete 4263 "Incendius!" @26.8,72.6 map 1427 live
+  complete 4286 "The Good Stuff" @26.8,72.6 map 1427 live
+  complete 4024 "A Taste of Flame" @26.8,72.6 map 1427 live
+  turnin 4341 "Kharan Mighthammer" @26.8,72.6 map 1427 live npc 9021
+  accept 4342 "Kharan's Tale" @26.8,72.6 map 1427 live npc 9021 optional
+  complete 4342 "Kharan's Tale" @26.8,72.6 map 1427 live optional
+  turnin 4342 "Kharan's Tale" @26.8,72.6 map 1427 live npc 9021 optional
+  accept 4361 "The Bearer of Bad News" @26.8,72.6 map 1427 live npc 9021 optional
+  complete 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live
+  turnin 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live npc 8929
+
+step Blackrock Depths: farm to level 56
+  tip The largest dungeon in the game, so you never run out of mobs. Farm the prison wing and the Ring of Law, then the Manufactory and Shadowforge City. Leave and reset when you reach the bar.
+  tip About 14,000 XP per hour from kills at level 54 in a group of five (estimated from spawn counts, no rested XP). Expect around 29 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 56
+
+step Ragnar Thunderbrew
+  zone map 1426
+  when complete 4126
+  tip In Dun Morogh. Some stops also give quests for the next dungeons.
+  turnin 4126 "Hurley Blackbreath" npc 1267
+
+step King Magni Bronzebeard
+  zone map 1455
+  when onquest 4361
+  tip In Ironforge.
+  turnin 4361 "The Bearer of Bad News" npc 2784
+
+step Maxwort Uberglint
+  zone map 1428
+  when complete 4123
+  tip In Burning Steppes.
+  turnin 4123 "The Heart of the Mountain" npc 9536
+
+step Kibler
+  zone map 1418
+  when available 4862
+  tip In Badlands.
+  accept 4862 "En-Ay-Es-Tee-Why" npc 10260
+
+step Yuka Screwspigot
+  zone map 1418
+  when complete 4136
+  tip In Badlands.
+  turnin 4136 "Ribbly Screwspigot" npc 9544
+
+step Cyrus Therepentous
+  zone map 1428
+  when complete 4024
+  tip In Burning Steppes.
+  turnin 4024 "A Taste of Flame" npc 9459
+
+step Helendis Riverhorn
+  zone map 1428
+  when available 4701
+  tip In Burning Steppes.
+  accept 4701 "Put Her Down" npc 9562
+
+step Jalinda Sprig
+  zone map 1428
+  when complete 4263
+  tip In Burning Steppes.
+  turnin 4263 "Incendius!" npc 9561
+
+step Marshal Maxwell
+  zone map 1428
+  when onquest 4242
+  tip In Burning Steppes.
+  turnin 4242 "Abandoned Hope" npc 9560
+
+step Oralius
+  zone map 1428
+  when complete 4286
+  tip In Burning Steppes.
+  turnin 4286 "The Good Stuff" npc 9177
+
+step Level 56 check
+  tip If you are short of 56 after the hand-ins, do another clear of Blackrock Depths. Otherwise train, repair and go on.
+  level 56

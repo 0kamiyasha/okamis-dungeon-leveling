@@ -1,0 +1,75 @@
+guide okamis-dungeon-leveling/a/01-the-hall-of-thanes
+title The Hall of Thanes (quests and farm)
+levels 13-16
+zone map 1455
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, the hall of thanes
+why Starts at 13, the first level a dungeon pays. Below that, use a starting zone guide. 4 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 16.
+next okamis-dungeon-leveling/a/02-ruins-of-lordaeron
+version 1
+
+step Earthseer Farsen
+  zone map 1426
+  when available 96393
+  tip In Dun Morogh. Pick up the The Hall of Thanes quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 96393 "Old Ironforge Incursion" npc 264936
+
+step Afadra Dunwall
+  zone map 1455
+  tip In Ironforge.
+  accept 96394 "The Restless Dead" npc 264943
+
+step Thom Filch
+  zone map 1455
+  tip In Ironforge.
+  accept 96403 "Important Heirlooms" npc 265003
+
+step The Hall of Thanes: quest run
+  zone map 1455
+  tip Faldrim Anvilmar patrols around his tomb. Infurnus is in the Dark Iron cave east of the main hall: kill his summoner first. Pull Plunder back into the cleared tunnel, his knockback throws people into other packs. Clear Durgen's room before you pull him, he fears.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "The Hall of Thanes" @28.3,47.6 map 1455 live
+  complete 96394 "The Restless Dead" @28.3,47.6 map 1455 live
+  accept 96395 "An Ancient Grudge" @28.3,47.6 map 1455 live npc 265002 optional
+  complete 96395 "An Ancient Grudge" @28.3,47.6 map 1455 live optional
+  turnin 96395 "An Ancient Grudge" @28.3,47.6 map 1455 live npc 265002 optional
+  complete 96403 "Important Heirlooms" @28.3,47.6 map 1455 live
+  complete 96393 "Old Ironforge Incursion" @28.3,47.6 map 1455 live
+  accept 98423 "The Treaty of Understanding" item 281030 optional
+
+step The Hall of Thanes: farm to level 16
+  tip The Dark Iron cave and the pillared hall are the best packs. After Durgen, the lever in the vault opens a shortcut back to the entrance.
+  tip About 4,500 XP per full clear from kills at level 14 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 16
+
+step Thom Filch
+  zone map 1455
+  when complete 96403
+  tip In Ironforge.
+  turnin 96403 "Important Heirlooms" npc 265003
+
+step Afadra Dunwall
+  zone map 1455
+  when complete 96394
+  tip In Ironforge.
+  turnin 96394 "The Restless Dead" npc 264943
+
+step King Magni Bronzebeard
+  zone map 1455
+  when complete 96393
+  tip In Ironforge.
+  turnin 96393 "Old Ironforge Incursion" npc 2784
+
+step King Magni Bronzebeard
+  zone map 1455
+  when onquest 98423
+  tip In Ironforge.
+  turnin 98423 "The Treaty of Understanding" npc 2784
+
+step Level 16 check
+  tip If you are short of 16 after the hand-ins, do another clear of The Hall of Thanes. Otherwise train, repair and go on.
+  level 16

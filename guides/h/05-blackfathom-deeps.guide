@@ -1,0 +1,93 @@
+guide okamis-dungeon-leveling/h/05-blackfathom-deeps
+title Blackfathom Deeps (quests and farm)
+levels 25-26
+zone map 1440
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, blackfathom deeps
+why 6 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 26.
+next okamis-dungeon-leveling/h/06-excavation-site-wetlands
+version 1
+
+step Tsunaman
+  zone map 1442
+  tip In Stonetalon Mountains. Pick up the Blackfathom Deeps quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 6562 "Trouble in the Deeps" npc 11862
+
+step Je'neu Sancrea
+  zone map 1440
+  tip In Ashenvale.
+  turnin 6562 "Trouble in the Deeps" npc 12736
+  accept 6563 "The Essence of Aku'Mai" npc 12736
+
+step Je'neu Sancrea
+  zone map 1440
+  when available 6565
+  tip In Ashenvale.
+  accept 6565 "Allegiance to the Old Gods" npc 12736
+
+step Je'neu Sancrea
+  zone map 1440
+  tip In Ashenvale.
+  accept 6921 "Amongst the Ruins" npc 12736
+
+step Blackfathom Deeps: quest run
+  zone map 1440
+  tip A long run with scattered packs, so do it once for the quests. Lorgus Jett's position varies. Thaelrid, by the Kelris shrine, gives the quest for Kelris' head. Step out of Aku'mai's poison clouds.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Blackfathom Deeps" @15.1,13.2 map 1440 live
+  complete 6563 "The Essence of Aku'Mai" @15.1,13.2 map 1440 live -- The sapphires are in the tunnels before the portal.
+  accept 6564 "Allegiance to the Old Gods" item 16790 optional
+  complete 6565 "Allegiance to the Old Gods" @15.1,13.2 map 1440 live
+  accept 6561 "Blackfathom Villainy" @15.1,13.2 map 1440 live npc 4787 optional
+  complete 6561 "Blackfathom Villainy" @15.1,13.2 map 1440 live optional -- Thaelrid lies near Kelris.
+  complete 6921 "Amongst the Ruins" @15.1,13.2 map 1440 live
+  accept 6922 "Baron Aquanis" item 16782 optional
+
+step Blackfathom Deeps: farm to level 26
+  tip Kill speed is poor here. Leave as soon as the quests are done unless you still need the level.
+  tip About 11,000 XP per full clear from kills at level 25 in a group of five (kill speed from logged runs, no rested XP). The quests should carry you to the target without extra clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 26
+
+step Je'neu Sancrea
+  zone map 1440
+  when complete 6563
+  tip In Ashenvale.
+  turnin 6563 "The Essence of Aku'Mai" npc 12736
+
+step Je'neu Sancrea
+  zone map 1440
+  when onquest 6564
+  tip In Ashenvale.
+  turnin 6564 "Allegiance to the Old Gods" npc 12736
+
+step Je'neu Sancrea
+  zone map 1440
+  when complete 6565
+  tip In Ashenvale.
+  turnin 6565 "Allegiance to the Old Gods" npc 12736
+
+step Je'neu Sancrea
+  zone map 1440
+  when complete 6921
+  tip In Ashenvale.
+  turnin 6921 "Amongst the Ruins" npc 12736
+
+step Je'neu Sancrea
+  zone map 1440
+  when onquest 6922
+  tip In Ashenvale.
+  turnin 6922 "Baron Aquanis" npc 12736
+
+step Bashana Runetotem
+  zone map 1456
+  when complete 6561
+  tip In Thunder Bluff.
+  turnin 6561 "Blackfathom Villainy" npc 9087
+
+step Level 26 check
+  tip If you are short of 26 after the hand-ins, do another clear of Blackfathom Deeps. Otherwise train, repair and go on.
+  level 26

@@ -1,0 +1,96 @@
+guide okamis-dungeon-leveling/a/09-scarlet-monastery
+title Scarlet Monastery (quests and farm)
+levels 34-39
+zone map 1420
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, scarlet monastery
+why 2 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 39.
+next okamis-dungeon-leveling/a/10-razorfen-downs
+version 1
+
+step Magus Tirth
+  zone map 1441
+  when available 1951
+  tip In Thousand Needles. Pick up the Scarlet Monastery quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 1951 "Rituals of Power" npc 6548 only Mage
+
+step Librarian Mae Paledust
+  zone map 1455
+  tip In Ironforge.
+  accept 1050 "Mythology of the Titans" npc 3979
+
+step Raleigh the Devout
+  zone map 1424
+  when available 1053
+  tip In Hillsbrad Foothills.
+  accept 1053 "In the Name of the Light" npc 3980
+
+step Magus Olvek
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96800 "Past Due" npc 264265
+
+step Scarlet Monastery: quest run
+  zone map 1420
+  tip Do the Library first: the Scarlet Key from Arcanist Doan's chest opens Armory and Cathedral. Leave line of sight before Doan's Detonation. Step out of Herod's Whirlwind. Clear the whole chapel before Mograine.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Scarlet Monastery" @85.2,31.3 map 1420 live
+  complete 1050 "Mythology of the Titans" @85.2,31.3 map 1420 live
+  complete 96800 "Past Due" @85.2,31.3 map 1420 live
+  complete 1053 "In the Name of the Light" @85.2,31.3 map 1420 live
+  complete 1951 "Rituals of Power" @85.2,31.3 map 1420 live only Mage
+
+step Scarlet Monastery: farm to level 39
+  tip The farm for these levels. Cathedral and Armory are packed with humanoids that pull in groups. Rotate the wings as you level: Graveyard and Library first, Armory and Cathedral from about 36.
+  tip About 21,500 XP per full clear from kills at level 36 in a group of five (kill speed from logged runs, no rested XP). Expect around 16 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 39
+
+step Magus Olvek
+  zone map 1416
+  when complete 96800
+  tip In Alterac Mountains. Some stops also give quests for the next dungeons.
+  turnin 96800 "Past Due" npc 264265
+
+step Ranath Nightstride
+  zone map 1416
+  when available 96771
+  tip In Alterac Mountains.
+  accept 96771 "Vengeance of the Highborne" npc 268425
+
+step Archmage Lan'dalock
+  zone map 1416
+  when available 96773
+  tip In Alterac Mountains.
+  accept 96773 "The Coldbringer's Eye" npc 20735
+
+step Archmage Timear
+  zone map 1416
+  when available 97130
+  tip In Alterac Mountains.
+  accept 97130 "Ancient Gurubashi Secrets" npc 31439
+
+step Raleigh the Devout
+  zone map 1424
+  when complete 1053
+  tip In Hillsbrad Foothills.
+  turnin 1053 "In the Name of the Light" npc 3980
+
+step Librarian Mae Paledust
+  zone map 1455
+  when complete 1050
+  tip In Ironforge.
+  turnin 1050 "Mythology of the Titans" npc 3979
+
+step Tabetha
+  zone map 1445
+  when complete 1951
+  tip In Dustwallow Marsh.
+  turnin 1951 "Rituals of Power" npc 6546 only Mage
+
+step Level 39 check
+  tip If you are short of 39 after the hand-ins, do another clear of Scarlet Monastery. Otherwise train, repair and go on.
+  level 39

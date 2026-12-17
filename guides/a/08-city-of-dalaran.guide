@@ -1,0 +1,78 @@
+guide okamis-dungeon-leveling/a/08-city-of-dalaran
+title City of Dalaran (quests and farm)
+levels 31-34
+zone map 1416
+faction Alliance
+category Leveling
+kind dungeon
+folder Dungeon leveling (Alliance)
+keywords dungeon, dungeon leveling, city of dalaran
+why 4 quests for the first run, then repeat clears to 34.
+next okamis-dungeon-leveling/a/09-scarlet-monastery
+version 1
+
+step High Sorcerer Andromath
+  zone map 1453
+  tip In Stormwind City. Pick up the City of Dalaran quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 92489 "Power Overwhelming" npc 5694
+
+step Shylamiir
+  zone map 1453
+  tip In Stormwind City.
+  accept 92456 "A Green Sample" npc 5502
+
+step Emissary Jacques
+  zone map 1424
+  tip In Hillsbrad Foothills.
+  accept 92432 "An Alarming Request" npc 247264
+
+step Image of Archmage Modera
+  zone map 1421
+  tip In Silverpine Forest.
+  turnin 92432 "An Alarming Request" npc 269127
+  accept 92457 "Starving Arcane" npc 269127
+  accept 92458 "Heart of Disruption" npc 269127
+
+step City of Dalaran: quest run
+  zone map 1416
+  tip One of the best quest dungeons in the game. Order: Atrexis in the sewers, Arcane Anomaly at Krasus' Landing, Mana Devourer (clear everything near him first), Fel Ancient, Arcanic Enigma, Unstable Sentinel, then talk to Archmage Modera for the Shade.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "City of Dalaran" @14.7,63 map 1416 live
+  complete 92456 "A Green Sample" @14.7,63 map 1416 live
+  complete 92457 "Starving Arcane" @14.7,63 map 1416 live
+  complete 92458 "Heart of Disruption" @14.7,63 map 1416 live
+  complete 92489 "Power Overwhelming" @14.7,63 map 1416 live
+
+step City of Dalaran: farm to level 34
+  tip The sewers and the streets around the Violet Hold have the tightest packs.
+  tip About 8,000 XP per full clear from kills at level 32 in a group of five (kill speed from logged runs, no rested XP). Expect around 15 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 34
+
+step Image of Archmage Modera
+  zone map 1421
+  when complete 92457
+  tip In Silverpine Forest.
+  turnin 92457 "Starving Arcane" npc 269127
+
+step Image of Archmage Modera
+  zone map 1421
+  when complete 92458
+  tip In Silverpine Forest.
+  turnin 92458 "Heart of Disruption" npc 269127
+
+step Shylamiir
+  zone map 1453
+  when complete 92456
+  tip In Stormwind City.
+  turnin 92456 "A Green Sample" npc 5502
+
+step High Sorcerer Andromath
+  zone map 1453
+  when complete 92489
+  tip In Stormwind City.
+  turnin 92489 "Power Overwhelming" npc 5694
+
+step Level 34 check
+  tip If you are short of 34 after the hand-ins, do another clear of City of Dalaran. Otherwise train, repair and go on.
+  level 34

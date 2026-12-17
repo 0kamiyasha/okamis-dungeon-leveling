@@ -1,0 +1,74 @@
+guide okamis-dungeon-leveling/h/13-kroldok-stronghold
+title Krol'dok Stronghold (quests and farm)
+levels 41-44
+zone map 2548
+faction Horde
+category Leveling
+kind dungeon
+folder Dungeon leveling (Horde)
+keywords dungeon, dungeon leveling, krol'dok stronghold
+why 1 quest for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 44.
+next okamis-dungeon-leveling/h/14-uldaman
+version 1
+
+step Tran'gul
+  zone map 2548
+  when available 94972
+  tip In Riverglades. Pick up the Krol'dok Stronghold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 94972 "Tome of Twilight" npc 256710
+
+step Krom'rosh
+  zone map 2548
+  when available 94968
+  tip In Riverglades.
+  accept 94968 "Eye of Mugg" npc 256418
+
+step Da'grosh
+  zone map 2548
+  when available 94975
+  tip In Riverglades.
+  accept 94975 "A Token of Vengeance" npc 258570
+
+step Krol'dok Stronghold: quest run
+  zone map 2548
+  tip Grox wanders near the first fork. Stand close together on Zarmok, he charges the farthest player. At Nar'gurk, interrupt the casters and damage mind-controlled players to half health to free them. Spread out for Mugg.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
+  enter "Krol'dok Stronghold" @37.5,38.2 map 2548 live
+  accept 94973 "Krol'dok Moulding" item 267137 optional
+  complete 94975 "A Token of Vengeance" @37.5,38.2 map 2548 live
+  complete 94972 "Tome of Twilight" @37.5,38.2 map 2548 live
+  complete 94968 "Eye of Mugg" @37.5,38.2 map 2548 live
+
+step Krol'dok Stronghold: farm to level 44
+  tip Tight orc camps with short walks between them: the best kill XP at 41 to 45 in our numbers. Ashka's yard and Toof's bridge are optional packs.
+  tip About 14,500 XP per full clear from kills at level 42 in a group of five (kill speed from logged runs, no rested XP). Expect around 20 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 44
+
+step Da'grosh
+  zone map 2548
+  when complete 94975
+  tip In Riverglades.
+  turnin 94975 "A Token of Vengeance" npc 258570
+
+step Kreza Darkthorn
+  zone map 2548
+  when onquest 94973
+  tip In Riverglades.
+  turnin 94973 "Krol'dok Moulding" npc 256657
+
+step Krom'rosh
+  zone map 2548
+  when complete 94968
+  tip In Riverglades.
+  turnin 94968 "Eye of Mugg" npc 256418
+
+step Tran'gul
+  zone map 2548
+  when complete 94972
+  tip In Riverglades.
+  turnin 94972 "Tome of Twilight" npc 256710
+
+step Level 44 check
+  tip If you are short of 44 after the hand-ins, do another clear of Krol'dok Stronghold. Otherwise train, repair and go on.
+  level 44

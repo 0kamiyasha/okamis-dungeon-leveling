@@ -13,137 +13,115 @@ version 1
 
 step Gryan Stoutmantle
   zone map 1436
-  tip Quest chains first: the Deadmines quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Westfall. Pick up the Deadmines quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 65 -- Gryan Stoutmantle
 
-step Wiley the Black
-  zone map 1433
-  turnin 65 -- Wiley the Black
-  accept 132 -- Wiley the Black
-
-step Gryan Stoutmantle
-  zone map 1436
-  turnin 132 -- Gryan Stoutmantle
-  accept 135 -- Gryan Stoutmantle
-
-step Master Mathias Shaw
-  zone map 1453
-  turnin 135 -- Master Mathias Shaw
-  accept 141 -- Master Mathias Shaw
-
-step Gryan Stoutmantle
-  zone map 1436
-  turnin 141 -- Gryan Stoutmantle
-  accept 142 -- Gryan Stoutmantle
-
-step The Defias Brotherhood: Loch Modan
-  zone Loch Modan
-  collect 1381 quest 142 -- A Mysterious Message: the Defias Messenger
-
-step Gryan Stoutmantle
-  zone map 1436
-  turnin 142 -- Gryan Stoutmantle
-
-step The Defias Traitor
-  zone map 1436
-  tip Chain for Deadmines: opens Red Silk Bandanas.
-  accept 155 -- The Defias Traitor
-
-step The Defias Brotherhood: Loch Modan
-  zone Loch Modan
-  complete 155 @55.7,47.5 -- The Defias Traitor, at the foot of the tower ramp
-
-step Gryan Stoutmantle
-  zone map 1436
-  turnin 155 -- Gryan Stoutmantle
-
 step Alba Fairmoon
   zone map 1436
+  tip In Westfall.
   accept 92744 -- Alba Fairmoon
-
-step Murloc Gills: Westfall
-  zone Westfall
-  collect 254548 quest 92744 -- Longshore Murloc Gills
-
-step Alba Fairmoon
-  zone map 1436
-  turnin 92744 -- Alba Fairmoon
   accept 92742 -- Alba Fairmoon
 
-step Testing the Wells: Westfall
-  zone Westfall
+step Testing the Wells
+  zone map 1436
+  tip In Westfall.
   use 254545 quest 92742.2 @46.1,38.2
   collect 254547 quest 92742.2 @46.1,38.2 -- Fill the vial at the farm's well
   use 254545 quest 92742.1 @56.6,18.6
   collect 254546 quest 92742.1 @56.6,18.6 -- Fill the vial at the well
 
+step Murloc Gills
+  zone map 1436
+  tip In Westfall.
+  collect 254548 quest 92744 -- Longshore Murloc Gills
+
+step Wiley the Black
+  zone map 1433
+  tip In Redridge Mountains.
+  turnin 65 -- Wiley the Black
+  accept 132 -- Wiley the Black
+
 step Alba Fairmoon
   zone map 1436
+  tip In Westfall.
   turnin 92742 -- Alba Fairmoon
+  turnin 92744 -- Alba Fairmoon
   accept 92745 -- Alba Fairmoon
 
-step The State of the Mines: Westfall
-  zone Westfall
+step Gryan Stoutmantle
+  zone map 1436
+  tip In Westfall.
+  turnin 132 -- Gryan Stoutmantle
+  accept 135 -- Gryan Stoutmantle
+
+step The State of the Mines
+  zone map 1436
+  tip In Westfall.
   kill 1236 quest 92745 -- Kobold Diggers
   kill 1426 quest 92745 -- Riverpaw Miners
 
+step Master Mathias Shaw
+  zone map 1453
+  tip In Stormwind City.
+  turnin 135 -- Master Mathias Shaw
+  accept 141 -- Master Mathias Shaw
+
 step Alba Fairmoon
   zone map 1436
+  tip In Westfall.
   turnin 92745 -- Alba Fairmoon
   accept 92747 -- Alba Fairmoon
 
-step Moonbrook Espionage: Loch Modan
-  zone Loch Modan
+step Gryan Stoutmantle
+  zone map 1436
+  tip In Westfall.
+  turnin 141 -- Gryan Stoutmantle
+  accept 142 -- Gryan Stoutmantle
+
+step The Defias Brotherhood
+  zone map 1432
+  tip In Loch Modan.
+  collect 1381 quest 142 -- A Mysterious Message: the Defias Messenger
   collect 254676 quest 92747.1 -- Suspicious Industrial Supplies, from the crates around Moonbrook
+
+step Gryan Stoutmantle
+  zone map 1436
+  tip In Westfall.
+  turnin 142 -- Gryan Stoutmantle
+
+step The Defias Traitor
+  zone map 1436
+  tip In Westfall. Opens Red Silk Bandanas for Deadmines.
+  accept 155 -- The Defias Traitor
 
 step Alba Fairmoon
   zone map 1436
+  tip In Westfall.
   turnin 92747 -- Alba Fairmoon
   accept 92748 -- Alba Fairmoon
 
 step Sprite Jumpsprocket
   zone map 1453
+  tip In Stormwind City.
   turnin 92748 -- Sprite Jumpsprocket
   accept 92749 -- Sprite Jumpsprocket
+  accept 92750 -- Sprite Jumpsprocket
+
+step Shoni the Shilent
+  zone map 1453
+  tip In Stormwind City.
+  accept 2040 "Underground Assault" npc 6579
 
 step A Dynamite Plan
   zone map 1453
+  tip In Stormwind City.
   collect 4358 @61.7,70.6 map 1453 live quest 92749.1 -- Rough Dynamite: it is made with Engineering
-
-step Sprite Jumpsprocket
-  zone map 1453
-  turnin 92749 -- Sprite Jumpsprocket
-  accept 92750 -- Sprite Jumpsprocket
 
 step Jasper Fel
   zone map 1453
+  tip In Stormwind City.
   turnin 92750 -- Jasper Fel
   accept 92751 -- Jasper Fel
-
-step Sprite Jumpsprocket
-  zone map 1453
-  tip Chain for Deadmines: opens Destruction in Deadmines.
-  turnin 92751 -- Sprite Jumpsprocket
-  accept 92752 -- Sprite Jumpsprocket
-
-step Alba Fairmoon
-  zone map 1436
-  turnin 92752 -- Alba Fairmoon
-
-step Alba Fairmoon
-  zone map 1436
-  tip In Westfall. Pick up the Deadmines quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 92753 "Destruction in Deadmines" npc 253092
-
-step Gryan Stoutmantle
-  zone map 1436
-  tip In Westfall.
-  accept 166 "The Defias Brotherhood" npc 234
-
-step Scout Riell
-  zone map 1436
-  tip In Westfall.
-  accept 214 "Red Silk Bandanas" npc 820
 
 step Wilder Thistlenettle
   zone map 1453
@@ -151,10 +129,34 @@ step Wilder Thistlenettle
   accept 168 "Collecting Memories" npc 656
   accept 167 "Oh Brother..." npc 656
 
-step Shoni the Shilent
+step Sprite Jumpsprocket
   zone map 1453
-  tip In Stormwind City.
-  accept 2040 "Underground Assault" npc 6579
+  tip In Stormwind City. Opens Destruction in Deadmines for Deadmines.
+  turnin 92749 -- Sprite Jumpsprocket
+  turnin 92751 -- Sprite Jumpsprocket
+  accept 92752 -- Sprite Jumpsprocket
+
+step The Defias Brotherhood
+  zone map 1432
+  tip In Loch Modan.
+  complete 155 @55.7,47.5 -- The Defias Traitor, at the foot of the tower ramp
+
+step Gryan Stoutmantle
+  zone map 1436
+  tip In Westfall.
+  turnin 155 -- Gryan Stoutmantle
+  accept 166 "The Defias Brotherhood" npc 234
+
+step Scout Riell
+  zone map 1436
+  tip In Westfall.
+  accept 214 "Red Silk Bandanas" npc 820
+
+step Alba Fairmoon
+  zone map 1436
+  tip In Westfall.
+  turnin 92752 -- Alba Fairmoon
+  accept 92753 "Destruction in Deadmines" npc 253092
 
 step Deadmines: quest run
   zone map 1436
@@ -193,23 +195,11 @@ step Scout Riell
   tip In Westfall.
   turnin 214 "Red Silk Bandanas" npc 820
 
-step Baros Alexston
+step Nikova Raskol
   zone map 1453
-  when onquest 373
+  when available 388
   tip In Stormwind City.
-  turnin 373 "The Unsent Letter" npc 1646
-
-step Shoni the Shilent
-  zone map 1453
-  when complete 2040
-  tip In Stormwind City.
-  turnin 2040 "Underground Assault" npc 6579
-
-step Wilder Thistlenettle
-  zone map 1453
-  when complete 168
-  tip In Stormwind City.
-  turnin 168 "Collecting Memories" npc 656
+  accept 388 "The Color of Blood" npc 1721
 
 step Wilder Thistlenettle
   zone map 1453
@@ -217,11 +207,23 @@ step Wilder Thistlenettle
   tip In Stormwind City.
   turnin 167 "Oh Brother..." npc 656
 
-step Nikova Raskol
+step Wilder Thistlenettle
   zone map 1453
-  when available 388
+  when complete 168
   tip In Stormwind City.
-  accept 388 "The Color of Blood" npc 1721
+  turnin 168 "Collecting Memories" npc 656
+
+step Shoni the Shilent
+  zone map 1453
+  when complete 2040
+  tip In Stormwind City.
+  turnin 2040 "Underground Assault" npc 6579
+
+step Baros Alexston
+  zone map 1453
+  when onquest 373
+  tip In Stormwind City.
+  turnin 373 "The Unsent Letter" npc 1646
 
 step Warden Thelwater
   zone map 1453

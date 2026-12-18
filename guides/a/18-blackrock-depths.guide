@@ -13,11 +13,12 @@ version 1
 
 step Helendis Riverhorn
   zone map 1428
-  tip Quest chains first: the Blackrock Depths quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Burning Steppes. Pick up the Blackrock Depths quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 4182 -- Helendis Riverhorn
 
-step Dragonkin Menace: Burning Steppes
-  zone Burning Steppes
+step Dragonkin Menace
+  zone map 1428
+  tip In Burning Steppes.
   kill 7047 x15 quest 4182 -- Black Broodling
   kill 7040 x10 quest 4182 -- Black Dragonspawn
   kill 7044 quest 4182 -- Black Drake
@@ -25,242 +26,20 @@ step Dragonkin Menace: Burning Steppes
 
 step Helendis Riverhorn
   zone map 1428
+  tip In Burning Steppes.
   turnin 4182 -- Helendis Riverhorn
   accept 4183 -- Helendis Riverhorn
 
-step Magistrate Solomon
-  zone map 1433
-  turnin 4183 -- Magistrate Solomon
-  accept 4184 -- Magistrate Solomon
-
-step Highlord Bolvar Fordragon
-  zone map 1453
-  turnin 4184 -- Highlord Bolvar Fordragon
-  accept 4185 -- Highlord Bolvar Fordragon
-
-step The True Masters: Stormwind City
-  zone Stormwind City
-  talk 1749 quest 4185 "Speak with Lady Katrana Prestor"
-
-step Highlord Bolvar Fordragon
-  zone map 1453
-  turnin 4185 -- Highlord Bolvar Fordragon
-  accept 4186 -- Highlord Bolvar Fordragon
-
-step Magistrate Solomon
-  zone map 1433
-  turnin 4186 -- Magistrate Solomon
-  accept 4223 -- Magistrate Solomon
-
-step Marshal Maxwell
-  zone map 1428
-  tip Chain for Blackrock Depths: opens Marshal Windsor.
-  turnin 4223 -- Marshal Maxwell
-  accept 4224 -- Marshal Maxwell
-
-step The True Masters
-  zone map 1428
-  talk 9563 quest 4224 -- Ragged John
-
-step Marshal Maxwell
-  zone map 1428
-  turnin 4224 -- Marshal Maxwell
-
 step Jalinda Sprig
   zone map 1428
-  tip Chain for Blackrock Depths: opens Incendius!.
+  tip In Burning Steppes. Opens Incendius! for Blackrock Depths.
   accept 4262 -- Jalinda Sprig
 
-step Overmaster Pyron: Searing Gorge
-  zone Searing Gorge
-  kill 9026 quest 4262 -- Overmaster Pyron
-
-step Jalinda Sprig
-  zone map 1428
-  turnin 4262 -- Jalinda Sprig
-
-step Velarok Windblade
-  zone map 1427
-  accept 3441 -- Velarok Windblade
-
-step Divine Retribution: Searing Gorge
-  zone map 1427
-  talk 8479 quest 3441 @39.1,39.0 map 1427
-
-step Velarok Windblade
-  zone map 1427
-  turnin 3441 -- Velarok Windblade
-  accept 3442 -- Velarok Windblade
-
-step The Flawless Flame: Searing Gorge
-  zone Searing Gorge
-  collect 10511 quest 3442 npc 5854 -- Golem Oil
-  collect 10509 quest 3442 -- Heart of Flame
-
-step Velarok Windblade
-  zone map 1427
-  turnin 3442 -- Velarok Windblade
-  accept 3443 -- Velarok Windblade
-
-step Forging the Shaft: Searing Gorge
-  zone Searing Gorge
-  collect 10551 quest 3443 npc 5840 -- Thorium Plated Dagger
-
-step Velarok Windblade
-  zone map 1427
-  turnin 3443 -- Velarok Windblade
-  accept 3452 -- Velarok Windblade
-
-step The Flame's Casing: Searing Gorge
-  zone map 1427
-  collect 10552 quest 3452.1 @23.5,36.5 map 1427 group 3
-
-step Velarok Windblade
-  zone map 1427
-  turnin 3452 -- Velarok Windblade
-  accept 3453 -- Velarok Windblade
-
-step The Torch of Retribution: Searing Gorge
-  zone map 1427
-  talk 8479 quest 3453 @39.1,39.0 map 1427
-
-step Velarok Windblade
-  zone map 1427
-  turnin 3453 -- Velarok Windblade
-  accept 3454 -- Velarok Windblade
-
-step The Torch of Retribution
-  zone map 1427
-  turnin 3454
-
-step Velarok Windblade
-  zone map 1427
-  accept 3462 -- Velarok Windblade
-
-step Squire Maltrake
-  zone map 1427
-  turnin 3462 -- Squire Maltrake
-  accept 3463 -- Squire Maltrake
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  use 10515 quest 3463.4 @33.3,54.5 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  interact 149032 quest 3463.4 @33.3,54.5 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  use 10515 quest 3463.1 @35.7,60.7 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  interact 149025 quest 3463.1 @35.7,60.7 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  use 10515 quest 3463.2 @44.0,60.9 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  interact 149030 quest 3463.2 @44.0,60.9 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  use 10515 quest 3463.3 @50.1,54.8 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
-  interact 149031 quest 3463.3 @50.1,54.8 map 1427
-
-step Squire Maltrake
-  zone map 1427
-  turnin 3463 -- Squire Maltrake
-
-step Trinkets...
-  zone map 1427
-  accept 3481
-
-step Trinkets...
-  zone map 1427
-  turnin 3481
-
-step Cyrus Therepentous
-  zone map 1428
-  tip Chain for Blackrock Depths: opens A Taste of Flame.
-  accept 4022 -- Cyrus Therepentous
-
-step A Taste of Flame: Burning Steppes
-  zone Burning Steppes
-  collect 10575 quest 4022.1 -- Black Dragonflight Molt, from the hoard
-  talk 9459 quest 4022 @95.1,31.6 map 1428
-
-step Cyrus Therepentous
-  zone map 1428
-  turnin 4022 -- Cyrus Therepentous
-
-step Royal Historian Archesonus
-  zone map 1455
-  accept 3702 -- Royal Historian Archesonus
-
-step The Smoldering Ruins of Thaurissan: Ironforge
-  zone Ironforge
-  talk 8879 quest 3702
-
-step Royal Historian Archesonus
-  zone map 1455
-  tip Chain for Blackrock Depths: opens Kharan Mighthammer.
-  turnin 3702 -- Royal Historian Archesonus
-  accept 3701 -- Royal Historian Archesonus
-
-step The Smoldering Ruins of Thaurissan: Burning Steppes
-  zone Burning Steppes
-  interact 153556 quest 3701.1 -- Thaurissan Relic
-
-step Royal Historian Archesonus
-  zone map 1455
-  turnin 3701 -- Royal Historian Archesonus
-
-step King Magni Bronzebeard
-  zone map 1455
-  tip In Ironforge. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 4341 "Kharan Mighthammer" npc 2784
-
-step Ragnar Thunderbrew
-  zone map 1426
-  tip In Dun Morogh.
-  accept 4126 "Hurley Blackbreath" npc 1267
-
-step Maxwort Uberglint
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4123 "The Heart of the Mountain" npc 9536
-
-step Yuka Screwspigot
-  zone map 1418
-  tip In Badlands.
-  accept 4136 "Ribbly Screwspigot" npc 9544
-
-step Cyrus Therepentous
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4024 "A Taste of Flame" npc 9459
-
-step Oralius
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4286 "The Good Stuff" npc 9177
-
-step Marshal Maxwell
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4241 "Marshal Windsor" npc 9560
-
-step Jalinda Sprig
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4263 "Incendius!" npc 9561
+step Magistrate Solomon
+  zone map 1433
+  tip In Redridge Mountains.
+  turnin 4183 -- Magistrate Solomon
+  accept 4184 -- Magistrate Solomon
 
 step Franclorn Forgewright
   zone map 1428
@@ -268,6 +47,225 @@ step Franclorn Forgewright
   accept 3801 "Dark Iron Legacy" npc 8888 -- Franclorn only talks to you while you are dead: die near Blackrock Mountain and speak to him as a ghost. His quests lead to the Shadowforge Key, which opens the short cuts. Skip this step if it is too much trouble.
   turnin 3801 "Dark Iron Legacy" npc 8888
   accept 3802 "Dark Iron Legacy" npc 8888
+
+step Overmaster Pyron
+  zone map 1427
+  tip In Searing Gorge.
+  kill 9026 quest 4262 -- Overmaster Pyron
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  accept 3441 -- Velarok Windblade
+
+step Divine Retribution
+  zone map 1427
+  tip In Searing Gorge.
+  talk 8479 quest 3441 @39.1,39.0 map 1427
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3441 -- Velarok Windblade
+  accept 3442 -- Velarok Windblade
+
+step The Flawless Flame
+  zone map 1427
+  tip In Searing Gorge.
+  collect 10511 quest 3442 npc 5854 -- Golem Oil
+  collect 10509 quest 3442 -- Heart of Flame
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3442 -- Velarok Windblade
+  accept 3443 -- Velarok Windblade
+
+step Forging the Shaft
+  zone map 1427
+  tip In Searing Gorge.
+  collect 10551 quest 3443 npc 5840 -- Thorium Plated Dagger
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3443 -- Velarok Windblade
+  accept 3452 -- Velarok Windblade
+
+step The Flame's Casing
+  zone map 1427
+  tip In Searing Gorge.
+  collect 10552 quest 3452.1 @23.5,36.5 map 1427 group 3
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3452 -- Velarok Windblade
+  accept 3453 -- Velarok Windblade
+
+step The Torch of Retribution
+  zone map 1427
+  tip In Searing Gorge.
+  talk 8479 quest 3453 @39.1,39.0 map 1427
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3453 -- Velarok Windblade
+  accept 3454 -- Velarok Windblade
+
+step The Torch of Retribution
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3454
+
+step Velarok Windblade
+  zone map 1427
+  tip In Searing Gorge.
+  accept 3462 -- Velarok Windblade
+
+step Squire Maltrake
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3462 -- Squire Maltrake
+  accept 3463 -- Squire Maltrake
+
+step Set Them Ablaze!
+  zone map 1427
+  tip In Searing Gorge.
+  use 10515 quest 3463.4 @33.3,54.5 map 1427
+  interact 149032 quest 3463.4 @33.3,54.5 map 1427
+  use 10515 quest 3463.1 @35.7,60.7 map 1427
+  interact 149025 quest 3463.1 @35.7,60.7 map 1427
+  use 10515 quest 3463.2 @44.0,60.9 map 1427
+  interact 149030 quest 3463.2 @44.0,60.9 map 1427
+  use 10515 quest 3463.3 @50.1,54.8 map 1427
+  interact 149031 quest 3463.3 @50.1,54.8 map 1427
+
+step Squire Maltrake
+  zone map 1427
+  tip In Searing Gorge.
+  turnin 3463 -- Squire Maltrake
+
+step Trinkets...
+  zone map 1427
+  tip In Searing Gorge.
+  accept 3481
+  turnin 3481
+
+step Royal Historian Archesonus
+  zone map 1455
+  tip In Ironforge.
+  accept 3702 -- Royal Historian Archesonus
+
+step The Smoldering Ruins of Thaurissan
+  zone map 1455
+  tip In Ironforge.
+  talk 8879 quest 3702
+
+step Royal Historian Archesonus
+  zone map 1455
+  tip In Ironforge. Opens Kharan Mighthammer for Blackrock Depths.
+  turnin 3702 -- Royal Historian Archesonus
+  accept 3701 -- Royal Historian Archesonus
+
+step Ragnar Thunderbrew
+  zone map 1426
+  tip In Dun Morogh.
+  accept 4126 "Hurley Blackbreath" npc 1267
+
+step Highlord Bolvar Fordragon
+  zone map 1453
+  tip In Stormwind City.
+  turnin 4184 -- Highlord Bolvar Fordragon
+  accept 4185 -- Highlord Bolvar Fordragon
+
+step The True Masters
+  zone map 1453
+  tip In Stormwind City.
+  talk 1749 quest 4185 "Speak with Lady Katrana Prestor"
+
+step Highlord Bolvar Fordragon
+  zone map 1453
+  tip In Stormwind City.
+  turnin 4185 -- Highlord Bolvar Fordragon
+  accept 4186 -- Highlord Bolvar Fordragon
+
+step Magistrate Solomon
+  zone map 1433
+  tip In Redridge Mountains.
+  turnin 4186 -- Magistrate Solomon
+  accept 4223 -- Magistrate Solomon
+
+step Marshal Maxwell
+  zone map 1428
+  tip In Burning Steppes. Opens Marshal Windsor for Blackrock Depths.
+  turnin 4223 -- Marshal Maxwell
+  accept 4224 -- Marshal Maxwell
+
+step Oralius
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4286 "The Good Stuff" npc 9177
+
+step Cyrus Therepentous
+  zone map 1428
+  tip In Burning Steppes. Opens A Taste of Flame for Blackrock Depths.
+  accept 4022 -- Cyrus Therepentous
+
+step A Taste of Flame
+  zone map 1428
+  tip In Burning Steppes.
+  collect 10575 quest 4022.1 -- Black Dragonflight Molt, from the hoard
+  talk 9459 quest 4022 @95.1,31.6 map 1428
+
+step Cyrus Therepentous
+  zone map 1428
+  tip In Burning Steppes.
+  turnin 4022 -- Cyrus Therepentous
+  accept 4024 "A Taste of Flame" npc 9459
+
+step Yuka Screwspigot
+  zone map 1418
+  tip In Badlands.
+  accept 4136 "Ribbly Screwspigot" npc 9544
+
+step The True Masters
+  zone map 1428
+  tip In Burning Steppes.
+  talk 9563 quest 4224 -- Ragged John
+
+step Maxwort Uberglint
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4123 "The Heart of the Mountain" npc 9536
+
+step The Smoldering Ruins of Thaurissan
+  zone map 1428
+  tip In Burning Steppes.
+  interact 153556 quest 3701.1 -- Thaurissan Relic
+
+step Marshal Maxwell
+  zone map 1428
+  tip In Burning Steppes.
+  turnin 4224 -- Marshal Maxwell
+  accept 4241 "Marshal Windsor" npc 9560
+
+step Jalinda Sprig
+  zone map 1428
+  tip In Burning Steppes.
+  turnin 4262 -- Jalinda Sprig
+  accept 4263 "Incendius!" npc 9561
+
+step Royal Historian Archesonus
+  zone map 1455
+  tip In Ironforge.
+  turnin 3701 -- Royal Historian Archesonus
+
+step King Magni Bronzebeard
+  zone map 1455
+  tip In Ironforge.
+  accept 4341 "Kharan Mighthammer" npc 2784
 
 step Blackrock Depths: quest run
   zone map 1427

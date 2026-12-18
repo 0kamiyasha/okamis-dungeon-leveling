@@ -11,27 +11,36 @@ why 7 quests for the first run, then repeat clears to 47.
 next okamis-dungeon-leveling/h/16-maraudon
 version 1
 
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh. Pick up the Zul'Farrak quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 2846 "Tiara of the Deep" npc 6546
+
 step Yeh'kinya
   zone map 1446
-  tip Quest chains first: the Zul'Farrak quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for Zul'Farrak: opens The Prophecy of Mosh'aru.
+  tip In Tanaris. Opens The Prophecy of Mosh'aru for Zul'Farrak.
   accept 3520 -- Yeh'kinya
 
-step Screecher Spirits: Feralas
-  zone map 1444
-  use 10699 "Yeh'kinya's Bramble" quest 3520.1 @46.3,46.7 map 1444
+step Wizzle Brassbolts
+  zone map 1441
+  tip In Thousand Needles.
+  accept 2770 "Gahz'rilla" npc 4453
 
-step Screecher Spirits: Feralas
-  zone Feralas
+step Mazu'kon
+  zone map 1412
+  tip In Mulgore.
+  accept 96775 "Zum'rah's Head" npc 264074
+
+step Screecher Spirits
+  zone map 1444
+  tip In Feralas.
+  use 10699 "Yeh'kinya's Bramble" quest 3520.1 @46.3,46.7 map 1444
   talk 8612 quest 3520
 
 step Yeh'kinya
   zone map 1446
+  tip In Tanaris.
   turnin 3520 -- Yeh'kinya
-
-step Yeh'kinya
-  zone map 1446
-  tip In Tanaris. Pick up the Zul'Farrak quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 3527 "The Prophecy of Mosh'aru" npc 8579
 
 step Chief Engineer Bilgewhizzle
@@ -48,21 +57,6 @@ step Tran'rek
   zone map 1446
   tip In Tanaris.
   accept 2865 "Scarab Shells" npc 7876
-
-step Wizzle Brassbolts
-  zone map 1441
-  tip In Thousand Needles.
-  accept 2770 "Gahz'rilla" npc 4453
-
-step Tabetha
-  zone map 1445
-  tip In Dustwallow Marsh.
-  accept 2846 "Tiara of the Deep" npc 6546
-
-step Mazu'kon
-  zone map 1412
-  tip In Mulgore.
-  accept 96775 "Zum'rah's Head" npc 264074
 
 step Zul'Farrak: quest run
   zone map 1446

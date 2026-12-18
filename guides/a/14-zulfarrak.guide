@@ -11,57 +11,77 @@ why 8 quests for the first run, then repeat clears to 47.
 next okamis-dungeon-leveling/a/15-maraudon
 version 1
 
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh. Pick up the Zul'Farrak quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 2846 "Tiara of the Deep" npc 6546
+
+step Yeh'kinya
+  zone map 1446
+  tip In Tanaris. Opens The Prophecy of Mosh'aru for Zul'Farrak.
+  accept 3520 -- Yeh'kinya
+
+step Archmage Lan'dalock
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96770 "The Witch Doctor's Head" npc 20735
+
 step Gryphon Master Talonaxe
   zone map 1424
-  tip Quest chains first: the Zul'Farrak quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Hillsbrad Foothills.
   accept 2988 -- Gryphon Master Talonaxe
 
-step Witherbark Cages: The Hinterlands
-  zone The Hinterlands
+step Witherbark Cages
+  zone map 1425
+  tip In The Hinterlands.
   interact 144066 quest 2988 -- First Witherbark Cage
   interact 144067 quest 2988 -- Second Witherbark Cage
   interact 144068 quest 2988 -- Third Witherbark Cage
 
 step Gryphon Master Talonaxe
   zone map 1424
+  tip In Hillsbrad Foothills.
   turnin 2988 -- Gryphon Master Talonaxe
   accept 2989 -- Gryphon Master Talonaxe
 
-step The Altar of Zul: The Hinterlands
-  zone The Hinterlands
+step The Altar of Zul
+  zone map 1425
+  tip In The Hinterlands.
   complete 2989 @49.0,68.7
 
 step Gryphon Master Talonaxe
   zone map 1424
-  tip Chain for Zul'Farrak: opens Nekrum's Medallion.
+  tip In Hillsbrad Foothills. Opens Nekrum's Medallion for Zul'Farrak.
   turnin 2989 -- Gryphon Master Talonaxe
   accept 2990 -- Gryphon Master Talonaxe
 
 step Thadius Grimshade
   zone map 1419
+  tip In Blasted Lands.
   turnin 2990 -- Thadius Grimshade
+  accept 2991 "Nekrum's Medallion" npc 8022
 
-step Yeh'kinya
-  zone map 1446
-  tip Chain for Zul'Farrak: opens The Prophecy of Mosh'aru.
-  accept 3520 -- Yeh'kinya
-
-step Screecher Spirits: Feralas
+step Screecher Spirits
   zone map 1444
+  tip In Feralas.
   use 10699 "Yeh'kinya's Bramble" quest 3520.1 @46.3,46.7 map 1444
-
-step Screecher Spirits: Feralas
-  zone Feralas
   talk 8612 quest 3520
 
 step Yeh'kinya
   zone map 1446
+  tip In Tanaris.
   turnin 3520 -- Yeh'kinya
-
-step Yeh'kinya
-  zone map 1446
-  tip In Tanaris. Pick up the Zul'Farrak quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 3527 "The Prophecy of Mosh'aru" npc 8579
+
+step Wizzle Brassbolts
+  zone map 1441
+  tip In Thousand Needles.
+  accept 2770 "Gahz'rilla" npc 4453
+
+step Tran'rek
+  zone map 1446
+  tip In Tanaris.
+  accept 2865 "Scarab Shells" npc 7876
 
 step Chief Engineer Bilgewhizzle
   zone map 1446
@@ -72,31 +92,6 @@ step Trenton Lighthammer
   zone map 1446
   tip In Tanaris.
   accept 3042 "Troll Temper" npc 7804
-
-step Tran'rek
-  zone map 1446
-  tip In Tanaris.
-  accept 2865 "Scarab Shells" npc 7876
-
-step Wizzle Brassbolts
-  zone map 1441
-  tip In Thousand Needles.
-  accept 2770 "Gahz'rilla" npc 4453
-
-step Tabetha
-  zone map 1445
-  tip In Dustwallow Marsh.
-  accept 2846 "Tiara of the Deep" npc 6546
-
-step Archmage Lan'dalock
-  zone map 1416
-  tip In Alterac Mountains.
-  accept 96770 "The Witch Doctor's Head" npc 20735
-
-step Thadius Grimshade
-  zone map 1419
-  tip In Blasted Lands.
-  accept 2991 "Nekrum's Medallion" npc 8022
 
 step Zul'Farrak: quest run
   zone map 1446

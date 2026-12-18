@@ -12,99 +12,102 @@ version 1
 
 step Tinkee Steamboil
   zone map 1428
-  tip Quest chains first: the Scholomance quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Burning Steppes. Pick up the Scholomance quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 4726 -- Tinkee Steamboil
 
-step Broodling Essence: Burning Steppes
-  zone Burning Steppes
+step Broodling Essence
+  zone map 1428
+  tip In Burning Steppes.
   collect 12283 quest 4726.1
   use 12284 quest 4726.1 @81.0,28.0 map 1428
 
 step Tinkee Steamboil
   zone map 1428
+  tip In Burning Steppes.
   turnin 4726 -- Tinkee Steamboil
   accept 4808 -- Tinkee Steamboil
 
-step Felnok Steelspring
-  zone map 1452
-  turnin 4808 -- Felnok Steelspring
-  accept 4809 -- Felnok Steelspring
-
-step Chillwind Horns: Winterspring
-  zone Winterspring
-  collect 12444 quest 4809.1 -- Uncracked Chillwind Horn
-
-step Felnok Steelspring
-  zone map 1452
-  turnin 4809 -- Felnok Steelspring
-  accept 4810 -- Felnok Steelspring
-
-step Tinkee Steamboil
-  zone map 1428
-  tip This part is a raid quest: it needs a raid group.
-  turnin 4810 -- Tinkee Steamboil
-  accept 4734 -- Tinkee Steamboil
-
-step Egg Freezing
-  complete 4734 -- Rookery Egg
-
-step Tinkee Steamboil
-  zone map 1428
-  tip This part is a raid quest: it needs a raid group.
-  turnin 4734 -- Tinkee Steamboil
-  accept 4735 -- Tinkee Steamboil
-
-step Egg Collection
-  complete 4735 -- Rookery Egg
-
-step Tinkee Steamboil
-  zone map 1428
-  tip Chain for Scholomance: opens Betina Bigglezink.
-  turnin 4735 -- Tinkee Steamboil
-  accept 5522 -- Tinkee Steamboil
-
-step Leonid Barthalomew the Revered
-  zone map 1423
-  turnin 5522 -- Leonid Barthalomew the Revered
-
-step Eldrun Stormbreaker
-  only Shaman
-  zone map 1455
-  tip Chain for Scholomance: opens The Darkreaver Menace.
-  accept 97168 -- Eldrun Stormbreaker
-
-step Material Assistance: Western Plaguelands
-  only Shaman
-  zone Western Plaguelands
-  collect 12800 quest 97168.1 only Alliance -- Azerothian Diamond
-  collect 18335 quest 97168.2 only Alliance -- Pristine Black Diamond
-
-step Eldrun Stormbreaker
-  only Shaman
-  zone map 1455
-  turnin 97168 -- Eldrun Stormbreaker
-
 step Eldrun Stormbreaker
   zone map 1455
-  tip In Ironforge. Pick up the Scholomance quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 97169 "The Darkreaver Menace" npc 258098 only Shaman
+  tip In Ironforge. Opens The Darkreaver Menace for Scholomance.
+  accept 97168 only Shaman -- Eldrun Stormbreaker
 
 step Weldon Barov
   zone map 1422
   tip In Western Plaguelands.
   accept 5343 "Barov Family Fortune" npc 11023
 
+step Material Assistance
+  zone map 1422
+  tip In Western Plaguelands.
+  collect 12800 quest 97168.1 only Alliance,Shaman -- Azerothian Diamond
+  collect 18335 quest 97168.2 only Alliance,Shaman -- Pristine Black Diamond
+
+step Felnok Steelspring
+  zone map 1452
+  tip In Winterspring.
+  turnin 4808 -- Felnok Steelspring
+  accept 4809 -- Felnok Steelspring
+
+step Chillwind Horns
+  zone map 1452
+  tip In Winterspring.
+  collect 12444 quest 4809.1 -- Uncracked Chillwind Horn
+
+step Felnok Steelspring
+  zone map 1452
+  tip In Winterspring.
+  turnin 4809 -- Felnok Steelspring
+  accept 4810 -- Felnok Steelspring
+
+step Tinkee Steamboil
+  zone map 1428
+  tip In Burning Steppes. This part is a raid quest: it needs a raid group.
+  turnin 4810 -- Tinkee Steamboil
+  accept 4734 -- Tinkee Steamboil
+
+step Egg Freezing
+  tip In Burning Steppes.
+  complete 4734 -- Rookery Egg
+
+step Tinkee Steamboil
+  zone map 1428
+  tip In Burning Steppes. This part is a raid quest: it needs a raid group.
+  turnin 4734 -- Tinkee Steamboil
+  accept 4735 -- Tinkee Steamboil
+
+step Egg Collection
+  tip In Burning Steppes.
+  complete 4735 -- Rookery Egg
+
+step Tinkee Steamboil
+  zone map 1428
+  tip In Burning Steppes. Opens Betina Bigglezink for Scholomance.
+  turnin 4735 -- Tinkee Steamboil
+  accept 5522 -- Tinkee Steamboil
+
+step Eldrun Stormbreaker
+  zone map 1455
+  tip In Ironforge.
+  turnin 97168 only Shaman -- Eldrun Stormbreaker
+
+step Eldrun Stormbreaker
+  zone map 1455
+  tip In Ironforge.
+  accept 97169 "The Darkreaver Menace" npc 258098 only Shaman
+
 step Leonid Barthalomew the Revered
   zone map 1423
   tip In Eastern Plaguelands.
+  turnin 5522 -- Leonid Barthalomew the Revered
   accept 5531 "Betina Bigglezink" npc 11036
 
 step Betina Bigglezink
   zone map 1423
   tip In Eastern Plaguelands.
   turnin 5531 "Betina Bigglezink" npc 11035
-  accept 5529 "Plagued Hatchlings" npc 11035
   accept 4771 "Dawn's Gambit" npc 11035
+  accept 5529 "Plagued Hatchlings" npc 11035
 
 step Eva Sarkhoff
   zone map 1422
@@ -185,47 +188,49 @@ step Scholomance: third run
 step Eva Sarkhoff
   zone map 1422
   when complete 5384
-  tip In Western Plaguelands.
+  tip In Western Plaguelands. This round also does the quest chains that open more Scholomance quests for the fourth run.
   turnin 5384 "Kirtonos the Herald" npc 11216
 
 step Magistrate Marduke
   zone map 1422
-  tip Quest chain for the fourth run: these open more Scholomance quests. Steps you have already done drop away by themselves.
+  tip In Western Plaguelands.
   accept 5461 -- Magistrate Marduke
 
 step The Human, Ras Frostwhisper
   zone map 1417
+  tip In Arathi Highlands.
   collect 13585 quest 5461.1 -- Keepsake of Remembrance
 
 step Magistrate Marduke
   zone map 1422
+  tip In Western Plaguelands.
   turnin 5461 -- Magistrate Marduke
   accept 5462 -- Magistrate Marduke
 
 step Leonid Barthalomew the Revered
   zone map 1423
+  tip In Eastern Plaguelands.
   turnin 5462 -- Leonid Barthalomew the Revered
   accept 5463 -- Leonid Barthalomew the Revered
 
-step Menethil's Gift: Stratholme
-  tip Inside Stratholme, on the Scourge side (service entrance).
+step Menethil's Gift
+  zone map 1423
+  tip In Eastern Plaguelands. Inside Stratholme, on the Scourge side (service entrance). Inside Stratholme.
   enter "Stratholme" @26.6,10.6 map 1423 live
   turnin 5463 @26.6,10.6 map 1423 live object 176631
+  enter "Stratholme" @26.6,10.6 map 1423 live
   accept 5464 @26.6,10.6 map 1423 live object 176631
 
 step Leonid Barthalomew the Revered
   zone map 1423
-  tip Chain for Scholomance: opens The Lich, Ras Frostwhisper.
+  tip In Eastern Plaguelands. Opens The Lich, Ras Frostwhisper for Scholomance.
   turnin 5464 -- Leonid Barthalomew the Revered
   accept 5465 -- Leonid Barthalomew the Revered
 
 step Magistrate Marduke
   zone map 1422
+  tip In Western Plaguelands.
   turnin 5465 -- Magistrate Marduke
-
-step Quests for the fourth run
-  zone map 1422
-  tip Take them before you go back in.
   accept 5466 "The Lich, Ras Frostwhisper" npc 11286
 
 step Scholomance: fourth run

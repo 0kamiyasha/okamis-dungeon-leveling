@@ -12,7 +12,7 @@ version 1
 
 step Smokey LaRue
   zone map 1423
-  tip In Eastern Plaguelands. Pick up the Stratholme quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Eastern Plaguelands. Pick up the Stratholme quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 5214 "The Great Ezra Grimm" npc 11033
 
 step Leonid Barthalomew the Revered

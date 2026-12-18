@@ -11,23 +11,9 @@ why Not on the main route. 4 quests for the first run, up to 1 more if you did t
 next okamis-dungeon-leveling/a/08-city-of-dalaran
 version 1
 
-step Lonebrow's Journal
-  tip Quest chains first: the Razorfen Kraul quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for Razorfen Kraul: opens The Crone of the Kraul.
-  accept 1100 item 5791 -- Henrig Lonebrow's Journal: right-click it
-
-step Falfindel Waywarder
-  zone map 1444
-  turnin 1100 -- Falfindel Waywarder
-
-step Falfindel Waywarder
-  zone map 1444
-  tip In Feralas. Pick up the Razorfen Kraul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 1101 "The Crone of the Kraul" npc 4048
-
 step Eldrun Stormbreaker
   zone map 1455
-  tip In Ironforge.
+  tip In Ironforge. Pick up the Razorfen Kraul quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 94789 "Call of Air" npc 258098 only Shaman
 
 step Veyric Thunderhame
@@ -40,6 +26,18 @@ step Mebok Mizzyrix
   zone map 1413
   tip In The Barrens.
   accept 1221 "Blueleaf Tubers" npc 3446 -- Also take the crate, the command stick and the manual beside Mebok.
+
+step Lonebrow's Journal
+  zone map 1441
+  tip In Thousand Needles. Opens The Crone of the Kraul for Razorfen Kraul.
+  collect 5791 optional -- Henrig Lonebrow's Journal
+  accept 1100 item 5791 -- Henrig Lonebrow's Journal: right-click it
+
+step Falfindel Waywarder
+  zone map 1444
+  tip In Feralas.
+  turnin 1100 -- Falfindel Waywarder
+  accept 1101 "The Crone of the Kraul" npc 4048
 
 step Razorfen Kraul: quest run
   zone map 1413

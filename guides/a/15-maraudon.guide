@@ -13,23 +13,23 @@ version 1
 
 step Archmage Tervosh
   zone map 1445
-  tip In Dustwallow Marsh. Pick up the Maraudon quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Dustwallow Marsh. Pick up the Maraudon quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 7070 "Shadowshard Fragments" npc 4967
 
-step Willow
+step Talendria
   zone map 1443
   tip In Desolace.
-  accept 7028 "Twisted Evils" npc 13656
+  accept 7041 "Vyletongue Corruption" npc 11715
 
 step Keeper Marandis
   zone map 1442
   tip In Stonetalon Mountains.
   accept 7065 "Corruption of Earth and Seed" npc 13698
 
-step Talendria
+step Willow
   zone map 1443
   tip In Desolace.
-  accept 7041 "Vyletongue Corruption" npc 11715
+  accept 7028 "Twisted Evils" npc 13656
 
 step Cavindra
   zone map 1443

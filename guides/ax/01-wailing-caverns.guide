@@ -11,30 +11,27 @@ why Not on the main route. 5 quests for the first run, then repeat clears to 21.
 next okamis-dungeon-leveling/a/03-deadmines
 version 1
 
+step Crane Operator Bigglefuzz
+  zone map 1413
+  tip In The Barrens. Pick up the Wailing Caverns quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 959 "Trouble at the Docks" npc 3665
+
 step Mebok Mizzyrix
   zone map 1413
-  tip Quest chains first: the Wailing Caverns quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for Wailing Caverns: opens Smart Drinks.
+  tip In The Barrens. Opens Smart Drinks for Wailing Caverns.
   accept 865 -- Mebok Mizzyrix
 
-step Raptor Horns: The Barrens
-  zone The Barrens
+step Raptor Horns
+  zone map 1413
+  tip In The Barrens.
   collect 5055 quest 865.1
   collect 5055 quest 865.1 @44.7,14.3 -- Raptor Horns, if still open: Sunscale Scytheclaws prowl among the lions below Vrang's camp
 
 step Mebok Mizzyrix
   zone map 1413
-  turnin 865 -- Mebok Mizzyrix
-
-step Mebok Mizzyrix
-  zone map 1413
-  tip In The Barrens. Pick up the Wailing Caverns quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 1491 "Smart Drinks" npc 3446
-
-step Crane Operator Bigglefuzz
-  zone map 1413
   tip In The Barrens.
-  accept 959 "Trouble at the Docks" npc 3665
+  turnin 865 -- Mebok Mizzyrix
+  accept 1491 "Smart Drinks" npc 3446
 
 step Nalpak
   zone map 1413

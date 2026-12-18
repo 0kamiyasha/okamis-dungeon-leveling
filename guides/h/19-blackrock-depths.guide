@@ -11,204 +11,125 @@ why 17 quests for the first run, up to 1 more if you did the earlier quests or p
 next okamis-dungeon-leveling/h/20-blackmaw-hold
 version 1
 
+step Alaana Stormwalker
+  zone map 1412
+  tip In Mulgore. Pick up the Blackrock Depths quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 97197 "Fragment of the Firelands" npc 259119
+
 step Thunderheart
   zone map 1418
-  tip Quest chains first: the Blackrock Depths quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for Blackrock Depths: opens Commander Gor'shak.
+  tip In Badlands. Opens Commander Gor'shak for Blackrock Depths.
   accept 3906 -- Thunderheart
 
-step Disharmony of Flame: Searing Gorge
-  zone map 1427
-  kill 9026 quest 3906 @25.4,80.1 map 1427
-
-step Thunderheart
+step Hierophant Theodora Mulvadania
   zone map 1418
-  turnin 3906 -- Thunderheart
+  tip In Badlands.
+  accept 4061 -- Hierophant Theodora Mulvadania
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   accept 3441 -- Velarok Windblade
 
-step Divine Retribution: Searing Gorge
+step Divine Retribution
   zone map 1427
+  tip In Searing Gorge.
   talk 8479 quest 3441 @39.1,39.0 map 1427
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   turnin 3441 -- Velarok Windblade
   accept 3442 -- Velarok Windblade
 
-step The Flawless Flame: Searing Gorge
-  zone Searing Gorge
+step The Flawless Flame
+  zone map 1427
+  tip In Searing Gorge.
   collect 10511 quest 3442 npc 5854 -- Golem Oil
   collect 10509 quest 3442 -- Heart of Flame
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   turnin 3442 -- Velarok Windblade
   accept 3443 -- Velarok Windblade
 
-step Forging the Shaft: Searing Gorge
-  zone Searing Gorge
+step Forging the Shaft
+  zone map 1427
+  tip In Searing Gorge.
   collect 10551 quest 3443 npc 5840 -- Thorium Plated Dagger
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   turnin 3443 -- Velarok Windblade
   accept 3452 -- Velarok Windblade
 
-step The Flame's Casing: Searing Gorge
+step The Flame's Casing
   zone map 1427
+  tip In Searing Gorge.
   collect 10552 quest 3452.1 @23.5,36.5 map 1427 group 3
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   turnin 3452 -- Velarok Windblade
   accept 3453 -- Velarok Windblade
 
-step The Torch of Retribution: Searing Gorge
+step The Torch of Retribution
   zone map 1427
+  tip In Searing Gorge.
   talk 8479 quest 3453 @39.1,39.0 map 1427
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   turnin 3453 -- Velarok Windblade
   accept 3454 -- Velarok Windblade
 
 step The Torch of Retribution
   zone map 1427
+  tip In Searing Gorge.
   turnin 3454
 
 step Velarok Windblade
   zone map 1427
+  tip In Searing Gorge.
   accept 3462 -- Velarok Windblade
 
 step Squire Maltrake
   zone map 1427
+  tip In Searing Gorge.
   turnin 3462 -- Squire Maltrake
   accept 3463 -- Squire Maltrake
 
-step Set Them Ablaze!: Searing Gorge
+step Set Them Ablaze!
   zone map 1427
+  tip In Searing Gorge.
   use 10515 quest 3463.4 @33.3,54.5 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   interact 149032 quest 3463.4 @33.3,54.5 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   use 10515 quest 3463.1 @35.7,60.7 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   interact 149025 quest 3463.1 @35.7,60.7 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   use 10515 quest 3463.2 @44.0,60.9 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   interact 149030 quest 3463.2 @44.0,60.9 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   use 10515 quest 3463.3 @50.1,54.8 map 1427
-
-step Set Them Ablaze!: Searing Gorge
-  zone map 1427
   interact 149031 quest 3463.3 @50.1,54.8 map 1427
 
 step Squire Maltrake
   zone map 1427
+  tip In Searing Gorge.
   turnin 3463 -- Squire Maltrake
 
 step Trinkets...
   zone map 1427
+  tip In Searing Gorge.
   accept 3481
-
-step Trinkets...
-  zone map 1427
   turnin 3481
 
-step Cyrus Therepentous
-  zone map 1428
-  tip Chain for Blackrock Depths: opens A Taste of Flame.
-  accept 4022 -- Cyrus Therepentous
-
-step A Taste of Flame: Burning Steppes
-  zone Burning Steppes
-  collect 10575 quest 4022.1 -- Black Dragonflight Molt, from the hoard
-  talk 9459 quest 4022 @95.1,31.6 map 1428
-
-step Cyrus Therepentous
-  zone map 1428
-  turnin 4022 -- Cyrus Therepentous
-
-step Hierophant Theodora Mulvadania
-  zone map 1418
-  accept 4061 -- Hierophant Theodora Mulvadania
-
-step The Rise of the Machines: Burning Steppes
-  zone Burning Steppes
-  collect 11266 quest 4061.1 npc 7039
-
-step Hierophant Theodora Mulvadania
-  zone map 1418
-  tip Chain for Blackrock Depths: opens The Rise of the Machines.
-  turnin 4061 -- Hierophant Theodora Mulvadania
-  accept 4062 -- Hierophant Theodora Mulvadania
-
-step Lotwil Veriatus
-  zone map 1418
-  turnin 4062 -- Lotwil Veriatus
-
-step Lotwil Veriatus
-  zone map 1418
-  tip In Badlands. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 4063 "The Rise of the Machines" npc 2921
-
-step Galamav the Marksman
-  zone map 1418
-  tip In Badlands.
-  accept 3981 "Commander Gor'shak" npc 9081
-
-step WANTED
-  zone map 1418
-  tip In Badlands.
-  accept 4081 "KILL ON SIGHT: Dark Iron Dwarves" object 164867
-
-step Shadowmage Vivian Lagrave
-  zone map 1418
-  tip In Badlands.
-  accept 7201 "The Last Element" npc 9078
-  accept 4134 "Lost Thunderbrew Recipe" npc 9078
-
-step Thunderheart
-  zone map 1418
-  tip In Badlands.
-  accept 3907 "Disharmony of Fire" npc 9084
-
-step Yuka Screwspigot
-  zone map 1418
-  tip In Badlands.
-  accept 4136 "Ribbly Screwspigot" npc 9544
-
-step Maxwort Uberglint
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4123 "The Heart of the Mountain" npc 9536
-
-step Cyrus Therepentous
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4024 "A Taste of Flame" npc 9459
-
-step Alaana Stormwalker
-  zone map 1412
-  tip In Mulgore.
-  accept 97197 "Fragment of the Firelands" npc 259119
+step Disharmony of Flame
+  zone map 1427
+  tip In Searing Gorge.
+  kill 9026 quest 3906 @25.4,80.1 map 1427
 
 step Franclorn Forgewright
   zone map 1428
@@ -216,6 +137,72 @@ step Franclorn Forgewright
   accept 3801 "Dark Iron Legacy" npc 8888 -- Franclorn only talks to you while you are dead: die near Blackrock Mountain and speak to him as a ghost. His quests lead to the Shadowforge Key, which opens the short cuts. Skip this step if it is too much trouble.
   turnin 3801 "Dark Iron Legacy" npc 8888
   accept 3802 "Dark Iron Legacy" npc 8888
+
+step Cyrus Therepentous
+  zone map 1428
+  tip In Burning Steppes. Opens A Taste of Flame for Blackrock Depths.
+  accept 4022 -- Cyrus Therepentous
+
+step A Taste of Flame
+  zone map 1428
+  tip In Burning Steppes.
+  collect 10575 quest 4022.1 -- Black Dragonflight Molt, from the hoard
+  talk 9459 quest 4022 @95.1,31.6 map 1428
+
+step Cyrus Therepentous
+  zone map 1428
+  tip In Burning Steppes.
+  turnin 4022 -- Cyrus Therepentous
+  accept 4024 "A Taste of Flame" npc 9459
+
+step Maxwort Uberglint
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4123 "The Heart of the Mountain" npc 9536
+
+step The Rise of the Machines
+  zone map 1428
+  tip In Burning Steppes.
+  collect 11266 quest 4061.1 npc 7039
+
+step Yuka Screwspigot
+  zone map 1418
+  tip In Badlands.
+  accept 4136 "Ribbly Screwspigot" npc 9544
+
+step Thunderheart
+  zone map 1418
+  tip In Badlands.
+  turnin 3906 -- Thunderheart
+  accept 3907 "Disharmony of Fire" npc 9084
+
+step Hierophant Theodora Mulvadania
+  zone map 1418
+  tip In Badlands. Opens The Rise of the Machines for Blackrock Depths.
+  turnin 4061 -- Hierophant Theodora Mulvadania
+  accept 4062 -- Hierophant Theodora Mulvadania
+
+step Shadowmage Vivian Lagrave
+  zone map 1418
+  tip In Badlands.
+  accept 4134 "Lost Thunderbrew Recipe" npc 9078
+  accept 7201 "The Last Element" npc 9078
+
+step WANTED
+  zone map 1418
+  tip In Badlands.
+  accept 4081 "KILL ON SIGHT: Dark Iron Dwarves" object 164867
+
+step Galamav the Marksman
+  zone map 1418
+  tip In Badlands.
+  accept 3981 "Commander Gor'shak" npc 9081
+
+step Lotwil Veriatus
+  zone map 1418
+  tip In Badlands.
+  turnin 4062 -- Lotwil Veriatus
+  accept 4063 "The Rise of the Machines" npc 2921
 
 step Blackrock Depths: quest run
   zone map 1427
@@ -240,23 +227,11 @@ step Blackrock Depths: quest run
   complete 4024 "A Taste of Flame" @26.8,72.6 map 1427 live
   complete 4063 "The Rise of the Machines" @26.8,72.6 map 1427 live
 
-step Cyrus Therepentous
-  zone map 1428
-  when complete 4024
-  tip In Burning Steppes.
-  turnin 4024 "A Taste of Flame" npc 9459
-
-step Maxwort Uberglint
-  zone map 1428
-  when complete 4123
-  tip In Burning Steppes.
-  turnin 4123 "The Heart of the Mountain" npc 9536
-
-step Yuka Screwspigot
+step Lotwil Veriatus
   zone map 1418
-  when complete 4136
+  when complete 4063
   tip In Badlands.
-  turnin 4136 "Ribbly Screwspigot" npc 9544
+  turnin 4063 "The Rise of the Machines" npc 2921
 
 step Warlord Goretooth
   zone map 1418
@@ -264,17 +239,11 @@ step Warlord Goretooth
   tip In Badlands.
   turnin 4081 "KILL ON SIGHT: Dark Iron Dwarves" npc 9077
 
-step Thunderheart
+step KILL ON SIGHT
   zone map 1418
-  when complete 3907
+  when available 4082
   tip In Badlands.
-  turnin 3907 "Disharmony of Fire" npc 9084
-
-step Shadowmage Vivian Lagrave
-  zone map 1418
-  when complete 7201
-  tip In Badlands.
-  turnin 7201 "The Last Element" npc 9078
+  accept 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials" object 164868
 
 step Shadowmage Vivian Lagrave
   zone map 1418
@@ -282,17 +251,35 @@ step Shadowmage Vivian Lagrave
   tip In Badlands.
   turnin 4134 "Lost Thunderbrew Recipe" npc 9078
 
-step KILL ON SIGHT
+step Shadowmage Vivian Lagrave
   zone map 1418
-  when available 4082
+  when complete 7201
   tip In Badlands.
-  accept 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials" object 164868
+  turnin 7201 "The Last Element" npc 9078
 
-step Lotwil Veriatus
+step Thunderheart
   zone map 1418
-  when complete 4063
+  when complete 3907
   tip In Badlands.
-  turnin 4063 "The Rise of the Machines" npc 2921
+  turnin 3907 "Disharmony of Fire" npc 9084
+
+step Yuka Screwspigot
+  zone map 1418
+  when complete 4136
+  tip In Badlands.
+  turnin 4136 "Ribbly Screwspigot" npc 9544
+
+step Maxwort Uberglint
+  zone map 1428
+  when complete 4123
+  tip In Burning Steppes.
+  turnin 4123 "The Heart of the Mountain" npc 9536
+
+step Cyrus Therepentous
+  zone map 1428
+  when complete 4024
+  tip In Burning Steppes.
+  turnin 4024 "A Taste of Flame" npc 9459
 
 step Alaana Stormwalker
   zone map 1412

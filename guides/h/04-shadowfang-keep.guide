@@ -13,7 +13,7 @@ version 1
 
 step Keeper Bel'dugur
   zone map 1458
-  tip In Undercity. Pick up the Shadowfang Keep quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Undercity. Pick up the Shadowfang Keep quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 1013 "The Book of Ur" npc 2934
 
 step Dalar Dawnweaver

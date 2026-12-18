@@ -11,33 +11,10 @@ why Starts at 13, the first level a dungeon pays. Below that, use a starting zon
 next okamis-dungeon-leveling/h/02-ruins-of-lordaeron
 version 1
 
-step Thrall
-  zone map 1454
-  tip Quest chains first: the Ragefire Chasm quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 5726 -- Thrall
-
-step Hidden Enemies: Durotar
-  zone Durotar
-  collect 14544 quest 5726.1 -- Lieutenant's Insignia, from the same cultists; below ground
-
-step Thrall
-  zone map 1454
-  tip Chain for Ragefire Chasm: opens Hidden Enemies.
-  turnin 5726 -- Thrall
-  accept 5727 -- Thrall
-
-step Hidden Enemies: Orgrimmar
-  zone Orgrimmar
-  talk 3216 quest 5727 -- Neeru Fireblade
-
-step Thrall
-  zone map 1454
-  turnin 5727 -- Thrall
-
-step Thrall
-  zone map 1454
-  tip In Orgrimmar. Pick up the Ragefire Chasm quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 5728 "Hidden Enemies" npc 4949
+step Varimathras
+  zone map 1458
+  tip In Undercity. Pick up the Ragefire Chasm quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 5725 "The Power to Destroy..." npc 2425
 
 step Rahauro
   zone map 1456
@@ -45,15 +22,37 @@ step Rahauro
   accept 5723 "Testing an Enemy's Strength" npc 11833
   accept 5722 "Searching for the Lost Satchel" npc 11833
 
-step Varimathras
-  zone map 1458
-  tip In Undercity.
-  accept 5725 "The Power to Destroy..." npc 2425
+step Thrall
+  zone map 1454
+  tip In Orgrimmar.
+  accept 5726 -- Thrall
+
+step Hidden Enemies
+  zone map 1411
+  tip In Durotar.
+  collect 14544 quest 5726.1 -- Lieutenant's Insignia, from the same cultists; below ground
+
+step Thrall
+  zone map 1454
+  tip In Orgrimmar. Opens Hidden Enemies for Ragefire Chasm.
+  turnin 5726 -- Thrall
+  accept 5727 -- Thrall
+
+step Hidden Enemies
+  zone map 1454
+  tip In Orgrimmar.
+  talk 3216 quest 5727 -- Neeru Fireblade
 
 step Neeru Fireblade
   zone map 1454
   tip In Orgrimmar.
   accept 5761 "Slaying the Beast" npc 3216
+
+step Thrall
+  zone map 1454
+  tip In Orgrimmar.
+  turnin 5727 -- Thrall
+  accept 5728 "Hidden Enemies" npc 4949
 
 step Ragefire Chasm: quest run
   zone map 1454

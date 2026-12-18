@@ -11,78 +11,87 @@ why 8 quests for the first run, then repeat clears to 20.
 next okamis-dungeon-leveling/h/03-wailing-caverns
 version 1
 
-step Deathguard Linnea
-  zone map 1420
-  tip Quest chains first: the Ruins of Lordaeron quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 356 -- Deathguard Linnea
-
-step Rear Guard Patrol: Tirisfal Glades
-  zone Tirisfal Glades
-  kill 1529 quest 356
-  kill 1532 quest 356
-
-step Deathguard Linnea
-  zone map 1420
-  tip Chain for Ruins of Lordaeron: opens The Wrath of Rath'mael.
-  turnin 356 -- Deathguard Linnea
-  accept 99156 -- Deathguard Linnea
-
-step Rear Guard Patrol
-  zone map 1420
-  collect 286326 quest 99156.1 -- Riptear's Heart
-
-step Deathguard Linnea
-  zone map 1420
-  turnin 99156 -- Deathguard Linnea
+step Morbin Lightbane
+  zone map 1458
+  tip In Undercity. Pick up the Ruins of Lordaeron quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 92421 "Light's Justice" npc 266484
 
 step Apothecary Renferrel
   zone map 1421
+  tip In Silverpine Forest.
   accept 447 -- Apothecary Renferrel
 
-step A Recipe For Death: Silverpine Forest
-  zone Silverpine Forest
+step A Recipe For Death
+  zone map 1421
+  tip In Silverpine Forest.
   collect 3254 quest 447.2 @35.0,15.5 -- Skittering Blood, from the Moss Stalkers and Mist Creepers
   collect 3253 quest 447.1 @36.0,18.5 -- Grizzled Bear Heart
 
 step Master Apothecary Faranell
   zone map 1458
+  tip In Undercity.
   turnin 447 -- Master Apothecary Faranell
   accept 450 -- Master Apothecary Faranell
 
+step Deathguard Linnea
+  zone map 1420
+  tip In Tirisfal Glades.
+  accept 356 -- Deathguard Linnea
+
+step Rear Guard Patrol
+  zone map 1420
+  tip In Tirisfal Glades.
+  kill 1529 quest 356
+  kill 1532 quest 356
+
+step Deathguard Linnea
+  zone map 1420
+  tip In Tirisfal Glades. Opens The Wrath of Rath'mael for Ruins of Lordaeron.
+  turnin 356 -- Deathguard Linnea
+  accept 99156 -- Deathguard Linnea
+
+step Rear Guard Patrol
+  zone map 1420
+  tip In Tirisfal Glades.
+  collect 286326 quest 99156.1 -- Riptear's Heart
+
 step A Recipe For Death
   zone map 1421
+  tip In Silverpine Forest.
   collect 3255 quest 450.1 -- Berard's Journal
+
+step Tabitha Heartweaver
+  zone map 1421
+  tip In Silverpine Forest.
+  accept 92401 "A Frightened Request" npc 250686
 
 step Apothecary Renferrel
   zone map 1421
-  tip Chain for Ruins of Lordaeron: opens The New Plague.
+  tip In Silverpine Forest. Opens The New Plague for Ruins of Lordaeron.
   turnin 450 -- Apothecary Renferrel
   accept 451 -- Apothecary Renferrel
 
 step A Recipe For Death
   zone map 1421
+  tip In Silverpine Forest.
   collect 3256 quest 451.1 -- Lake Skulker Moss
   collect 3257 quest 451.2 -- Lake Creeper Moss
   collect 3258 quest 451.3 -- Hardened Tumor
 
 step Master Apothecary Faranell
   zone map 1458
+  tip In Undercity.
   turnin 451 -- Master Apothecary Faranell
 
 step Theodore Griffs
   zone map 1458
-  tip In Undercity. Pick up the Ruins of Lordaeron quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Undercity.
   accept 95216 "The New Plague" npc 11835
 
-step Morbin Lightbane
-  zone map 1458
-  tip In Undercity.
-  accept 92421 "Light's Justice" npc 266484
-
-step Tabitha Heartweaver
-  zone map 1421
-  tip In Silverpine Forest.
-  accept 92401 "A Frightened Request" npc 250686
+step Deathguard Linnea
+  zone map 1420
+  tip In Tirisfal Glades.
+  turnin 99156 -- Deathguard Linnea
 
 step Deathguard Kristof
   zone map 1420

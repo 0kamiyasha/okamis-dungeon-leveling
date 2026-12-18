@@ -11,102 +11,107 @@ why 3 quests for the first run, up to 2 more if you did the earlier quests or pl
 next okamis-dungeon-leveling/h/11-razorfen-downs
 version 1
 
-step Dorn Plainstalker
-  zone map 1441
-  tip Quest chains first: the Scarlet Monastery quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 1149 -- Dorn Plainstalker
-
-step Test of Faith: Ashenvale
-  zone map 1441
-  complete 1149 @26.43,32.93 map 1441 era -- the end of the planks
-
-step Dorn Plainstalker
-  zone map 1441
-  turnin 1149 -- Dorn Plainstalker
-  accept 1150 -- Dorn Plainstalker
-
-step Test of Endurance: Thousand Needles
-  zone Thousand Needles
-  collect 5843 quest 1150 -- Grenka's Claw, from Grenka Bloodscreech
-
-step Dorn Plainstalker
-  zone map 1441
-  turnin 1150 -- Dorn Plainstalker
-  accept 1151 -- Dorn Plainstalker
-
-step Test of Strength
-  zone map 1441
-  collect 5844 quest 1151.1 -- Fragments of Rok'Alim
-
-step Dorn Plainstalker
-  zone map 1441
-  turnin 1151 -- Dorn Plainstalker
-  accept 1152 -- Dorn Plainstalker
-
-step Braug Dimspirit
-  zone map 1442
-  turnin 1152 -- Braug Dimspirit
-  accept 1154 -- Braug Dimspirit
-
-step Test of Lore
-  zone map 1440
-  collect 5860 quest 1154.1 -- Legacy of the Aspects
-
-step Braug Dimspirit
-  zone map 1442
-  turnin 1154 -- Braug Dimspirit
-  accept 6627 -- Braug Dimspirit
-
-step Test of Lore
-  talk 4489 quest 6627 -- Braug Dimspirit
-
-step Braug Dimspirit
-  zone map 1442
-  tip Chain for Scarlet Monastery: opens Test of Lore.
-  turnin 6627 -- Braug Dimspirit
-  accept 1159 -- Braug Dimspirit
-
-step Parqual Fintallas
-  zone map 1458
-  turnin 1159 -- Parqual Fintallas
-
 step Ursyn Ghull
-  only Mage
   zone map 1456
-  accept 1947 -- Ursyn Ghull
-
-step Tabetha
-  only Mage
-  zone map 1445
-  turnin 1947 -- Tabetha
-  accept 1949 -- Tabetha
-
-step Magus Tirth
-  only Mage
-  zone map 1441
-  tip Chain for Scarlet Monastery: opens Rituals of Power.
-  turnin 1949 -- Magus Tirth
-  accept 1950 -- Magus Tirth
-
-step Get the Scoop: Dustwallow Marsh
-  only Mage
-  zone Dustwallow Marsh
-  complete 1950 @79.6,75.6 -- "Plucky" Johnson
-
-step Magus Tirth
-  only Mage
-  zone map 1441
-  turnin 1950 -- Magus Tirth
-
-step Magus Tirth
-  zone map 1441
-  tip In Thousand Needles. Pick up the Scarlet Monastery quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 1951 "Rituals of Power" npc 6548 only Mage
+  tip In Thunder Bluff. Pick up the Scarlet Monastery quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 1947 only Mage -- Ursyn Ghull
 
 step Sage Truthseeker
   zone map 1456
   tip In Thunder Bluff.
   accept 1049 "Compendium of the Fallen" npc 3978 only Orc,Tauren,Troll,Skyborne
+
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh.
+  turnin 1947 only Mage -- Tabetha
+  accept 1949 only Mage -- Tabetha
+
+step Magus Tirth
+  zone map 1441
+  tip In Thousand Needles. Opens Rituals of Power for Scarlet Monastery.
+  turnin 1949 only Mage -- Magus Tirth
+  accept 1950 only Mage -- Magus Tirth
+
+step Get the Scoop
+  zone map 1445
+  tip In Dustwallow Marsh.
+  complete 1950 @79.6,75.6 only Mage -- "Plucky" Johnson
+
+step Magus Tirth
+  zone map 1441
+  tip In Thousand Needles.
+  turnin 1950 only Mage -- Magus Tirth
+
+step Magus Tirth
+  zone map 1441
+  tip In Thousand Needles.
+  accept 1951 "Rituals of Power" npc 6548 only Mage
+
+step Dorn Plainstalker
+  zone map 1441
+  tip In Thousand Needles.
+  accept 1149 -- Dorn Plainstalker
+
+step Test of Faith
+  zone map 1441
+  tip In Thousand Needles.
+  complete 1149 @26.43,32.93 map 1441 era -- the end of the planks
+
+step Dorn Plainstalker
+  zone map 1441
+  tip In Thousand Needles.
+  turnin 1149 -- Dorn Plainstalker
+  accept 1150 -- Dorn Plainstalker
+
+step Test of Endurance
+  zone map 1441
+  tip In Thousand Needles.
+  collect 5843 quest 1150 -- Grenka's Claw, from Grenka Bloodscreech
+
+step Dorn Plainstalker
+  zone map 1441
+  tip In Thousand Needles.
+  turnin 1150 -- Dorn Plainstalker
+  accept 1151 -- Dorn Plainstalker
+
+step Test of Strength
+  zone map 1441
+  tip In Thousand Needles.
+  collect 5844 quest 1151.1 -- Fragments of Rok'Alim
+
+step Dorn Plainstalker
+  zone map 1441
+  tip In Thousand Needles.
+  turnin 1151 -- Dorn Plainstalker
+  accept 1152 -- Dorn Plainstalker
+
+step Braug Dimspirit
+  zone map 1442
+  tip In Stonetalon Mountains.
+  turnin 1152 -- Braug Dimspirit
+  accept 1154 -- Braug Dimspirit
+
+step Test of Lore
+  zone map 1440
+  tip In Ashenvale.
+  collect 5860 quest 1154.1 -- Legacy of the Aspects
+
+step Braug Dimspirit
+  zone map 1442
+  tip In Stonetalon Mountains.
+  turnin 1154 -- Braug Dimspirit
+  accept 6627 -- Braug Dimspirit
+
+step Test of Lore
+  tip In Stonetalon Mountains.
+  talk 4489 quest 6627 -- Braug Dimspirit
+
+step Braug Dimspirit
+  zone map 1442
+  tip In Stonetalon Mountains. Opens Test of Lore for Scarlet Monastery.
+  turnin 6627 -- Braug Dimspirit
+  accept 1159 -- Braug Dimspirit
 
 step Varimathras
   zone map 1458
@@ -121,6 +126,7 @@ step Master Apothecary Faranell
 step Parqual Fintallas
   zone map 1458
   tip In Undercity.
+  turnin 1159 -- Parqual Fintallas
   accept 1160 "Test of Lore" npc 4488
 
 step Scarlet Monastery: quest run

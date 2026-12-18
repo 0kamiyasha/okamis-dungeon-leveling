@@ -13,7 +13,7 @@ version 1
 
 step Olana Brighthoof
   zone map 1412
-  tip In Mulgore. Pick up the Maraudon quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Mulgore. Pick up the Maraudon quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 96776 "An'she's Radiance" npc 268557
 
 step Uthel'nay

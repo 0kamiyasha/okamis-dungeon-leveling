@@ -11,104 +11,83 @@ why 5 quests for the first run, then repeat clears to 44.
 next okamis-dungeon-leveling/a/13-uldaman
 version 1
 
+step Ranath Nightstride
+  zone map 1416
+  tip In Alterac Mountains. Pick up the Krol'dok Stronghold quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 96771 "Vengeance of the Highborne" npc 268425
+
 step Ashe Amberhall
   zone map 2548
-  tip Quest chains first: the Krol'dok Stronghold quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Riverglades.
   accept 94879 -- Ashe Amberhall
+  accept 94881 -- Ashe Amberhall
 
-step Scraps of Knowledge: Riverglades
-  zone Riverglades
+step Curious Trinkets
+  zone map 2548
+  tip In Riverglades.
+  collect 266425 x25 quest 94881.1 -- Twilight Charm
   collect 266424 x5 quest 94879.1 -- Twilight Page
 
 step Ashe Amberhall
   zone map 2548
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 94879 -- Ashe Amberhall
+  turnin 94881 -- Ashe Amberhall
+  accept 94907 -- Ashe Amberhall
 
 step Demar Brant
   zone map 2548
+  tip In Riverglades.
   accept 94886 -- Demar Brant
 
 step Sergeant Riftan
   zone map 2548
+  tip In Riverglades.
   turnin 94886 -- Sergeant Riftan
   accept 94888 -- Sergeant Riftan
-
-step No Soldier Left Behind: Riverglades
-  zone Riverglades
-  complete 94888 @27.2,46.7 -- free five captive Farholde Scouts in the southern camp
-
-step Sergeant Riftan
-  zone map 2548
-  turnin 94888 -- Sergeant Riftan
   accept 94889 -- Sergeant Riftan
 
-step Carving a Path: Riverglades
+step Carving a Path
   zone map 2548
+  tip In Riverglades.
   kill 256795 x8 quest 94889 @32.2,49.7 map 2548 -- Twilight Fanatic
-
-step Carving a Path: Riverglades
-  zone map 2548
   kill 256797 x8 quest 94889 @32.7,46.6 map 2548 -- Twilight Corrupter
-
-step Carving a Path: Riverglades
-  zone map 2548
   kill 256799 x8 quest 94889 @33.4,46.5 map 2548 -- Twilight Champion
+
+step No Soldier Left Behind
+  zone map 2548
+  tip In Riverglades.
+  complete 94888 @27.2,46.7 -- free five captive Farholde Scouts in the southern camp
+  complete 94907 @27.6,48.0 -- kill a Twilight Thrall
 
 step Sergeant Riftan
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Twilight Mementos.
+  tip In Riverglades. Opens Twilight Mementos for Krol'dok Stronghold.
   turnin 94889 -- Sergeant Riftan
+  turnin 94888 -- Sergeant Riftan
   accept 94890 -- Sergeant Riftan
 
-step Bring Me His Head: Riverglades
-  zone Riverglades
+step Bring Me His Head
+  zone map 2548
+  tip In Riverglades.
   collect 265837 quest 94890.1 @26.7,44.9 -- Kilgar's Head
 
 step Sergeant Riftan
   zone map 2548
+  tip In Riverglades.
   turnin 94890 -- Sergeant Riftan
-
-step Ashe Amberhall
-  zone map 2548
-  accept 94881 -- Ashe Amberhall
-
-step Curious Trinkets: Riverglades
-  zone Riverglades
-  collect 266425 x25 quest 94881.1 -- Twilight Charm
-
-step Ashe Amberhall
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
-  turnin 94881 -- Ashe Amberhall
-  accept 94907 -- Ashe Amberhall
-
-step A Small Favor: Riverglades
-  zone Riverglades
-  complete 94907 @27.6,48.0 -- kill a Twilight Thrall
-
-step Ashe Amberhall
-  zone map 2548
-  turnin 94907 -- Ashe Amberhall
-
-step Ashe Amberhall
-  zone map 2548
-  tip In Riverglades. Pick up the Krol'dok Stronghold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 94984 "Tome of Twilight" npc 257591
+  accept 94983 "Twilight Mementos" npc 258023
 
 step Demar Brant
   zone map 2548
   tip In Riverglades.
   accept 94982 "Eye of Mugg" npc 257558
 
-step Ranath Nightstride
-  zone map 1416
-  tip In Alterac Mountains.
-  accept 96771 "Vengeance of the Highborne" npc 268425
-
-step Sergeant Riftan
+step Ashe Amberhall
   zone map 2548
   tip In Riverglades.
-  accept 94983 "Twilight Mementos" npc 258023
+  turnin 94907 -- Ashe Amberhall
+  accept 94984 "Tome of Twilight" npc 257591
 
 step Krol'dok Stronghold: quest run
   zone map 2548

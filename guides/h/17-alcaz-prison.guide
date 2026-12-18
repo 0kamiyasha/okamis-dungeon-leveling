@@ -13,26 +13,24 @@ version 1
 
 step Nazeer Bloodpike
   zone map 1413
-  tip Quest chains first: the Alcaz Prison quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In The Barrens. Pick up the Alcaz Prison quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 95284 -- Nazeer Bloodpike
 
 step Sergeant Ulka
   zone map 1445
-  tip Chain for Alcaz Prison: opens No Orc Left Behind.
+  tip In Dustwallow Marsh. Opens No Orc Left Behind for Alcaz Prison.
   turnin 95284 -- Sergeant Ulka
   accept 95285 -- Sergeant Ulka
 
 step Right Place, Wrong Time
   zone map 1445
+  tip In Dustwallow Marsh.
   talk 260383 quest 95285 -- Speak with Sergeant Ulka
 
 step Sergeant Ulka
   zone map 1445
+  tip In Dustwallow Marsh.
   turnin 95285 -- Sergeant Ulka
-
-step Sergeant Ulka
-  zone map 1445
-  tip In Dustwallow Marsh. Pick up the Alcaz Prison quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 95309 "No Orc Left Behind" npc 260383
   accept 96332 "A Little Payback" npc 260383
   accept 96334 "Blood Red Bandanas" npc 260383
@@ -54,8 +52,14 @@ step Alcaz Prison: quest run
 step Sergeant Ulka
   zone map 1445
   when complete 96332
-  tip In Dustwallow Marsh.
+  tip In Dustwallow Marsh. This round also does the quest chains that open more Alcaz Prison quests for the second run.
   turnin 96332 "A Little Payback" npc 260383
+
+step More Valuable Than Gold
+  zone map 1436
+  tip In Westfall.
+  complete 96337 @43.4,67.9 map 1436 live -- Find Mason Connery's Treasure
+  turnin 96337
 
 step Eitrigg
   zone map 1454
@@ -63,18 +67,9 @@ step Eitrigg
   tip In Orgrimmar.
   turnin 96334 "Blood Red Bandanas" npc 3144
 
-step More Valuable Than Gold
-  zone map 1436
-  tip Quest chain for the second run: these open more Alcaz Prison quests. Steps you have already done drop away by themselves.
-  complete 96337 @43.4,67.9 map 1436 live -- Find Mason Connery's Treasure
-
-step More Valuable Than Gold
-  zone map 1436
-  turnin 96337
-
-step Quests for the second run
+step Nazgrel
   zone map 1454
-  tip Take them before you go back in.
+  tip In Orgrimmar.
   accept 96376 "State Secrets" npc 3230
 
 step Alcaz Prison: second run

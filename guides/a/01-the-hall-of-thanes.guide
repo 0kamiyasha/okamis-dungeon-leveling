@@ -12,17 +12,15 @@ next okamis-dungeon-leveling/a/02-ruins-of-lordaeron
 version 1
 
 step Underground Map
-  tip Quest chains first: the The Hall of Thanes quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for The Hall of Thanes: opens Old Ironforge Incursion.
+  zone map 1426
+  tip In Dun Morogh. Opens Old Ironforge Incursion for The Hall of Thanes. Pick up the The Hall of Thanes quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  collect 274268 optional -- Dark Iron Map: drops from Dark Iron Spy, Captain Beld
   accept 96391 item 274268 -- Dark Iron Map: right-click it
 
 step Earthseer Farsen
   zone map 1426
+  tip In Dun Morogh.
   turnin 96391 -- Earthseer Farsen
-
-step Earthseer Farsen
-  zone map 1426
-  tip In Dun Morogh. Pick up the The Hall of Thanes quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 96393 "Old Ironforge Incursion" npc 264936
 
 step Afadra Dunwall

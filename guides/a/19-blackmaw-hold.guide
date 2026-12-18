@@ -11,106 +11,72 @@ why 8 quests for the first run, then repeat clears to 57.
 next okamis-dungeon-leveling/a/20-blackrock-spire
 version 1
 
-step Ekkal
-  zone map 1447
-  tip Quest chains first: the Blackmaw Hold quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 86746 -- Ekkal
-
-step The Legashi Threat: Azshara
-  zone map 1447
-  kill 6200 quest 86746 @52.1,18.7 map 1447
-
-step The Legashi Threat: Azshara
-  zone map 1447
-  kill 6201 quest 86746 @52.1,19.1 map 1447
-
-step The Legashi Threat: Azshara
-  zone map 1447
-  kill 6202 quest 86746 @51.3,17.5 map 1447
-
-step Ekkal
-  zone map 1447
-  turnin 86746 -- Ekkal
-  accept 86752 -- Ekkal
-
-step Gatekeeper Rageroar
-  zone map 1447
-  turnin 86752 -- Gatekeeper Rageroar
-  accept 86791 -- Gatekeeper Rageroar
-
-step Korsa
-  zone map 1447
-  turnin 86791 -- Korsa
-  accept 86777 -- Korsa
-
-step Master Feardred: Azshara
-  zone Azshara
-  collect 235334 quest 86777.1 -- Feardred's Amulet
-
-step Korsa
-  zone map 1447
-  turnin 86777 -- Korsa
-  accept 86792 -- Korsa
-
-step Thinning Their Forces: Azshara
-  zone Azshara
-  kill 236874 quest 86792 -- Legashi Hellraiser
-  kill 236867 quest 86792 -- Legashi Soulstealer
-  kill 236876 quest 86792 -- Legashi Blackguard
-
-step Korsa
-  zone map 1447
-  turnin 86792 -- Korsa
-  accept 86797 -- Korsa
-
-step Gatekeeper Rageroar
-  zone map 1447
-  turnin 86797 -- Gatekeeper Rageroar
-  accept 86798 -- Gatekeeper Rageroar
-
-step Gorn One Eye
-  zone map 1448
-  turnin 86798 -- Gorn One Eye
-  accept 87346 -- Gorn One Eye
-
-step Chieftain Bloodmaw: Felwood
-  zone map 1448
-  collect 236631 quest 87346.1 @62.75,7.74 map 1448 -- Bloodmaw's Basher
-
-step Gorn One Eye
-  zone map 1448
-  tip Chain for Blackmaw Hold: opens Blackmaw Reclamation.
-  turnin 87346 -- Gorn One Eye
-  accept 86814 -- Gorn One Eye
-
-step Blackmaw Counter-Offensive: Azshara
-  zone Azshara
-  use 235518 quest 86814.1 @66.58,18.6 -- Timbermaw War Banner: where players' recordings saw the objective done
-  kill 235892 quest 86814 -- Prince Halanox
-
-step Gatekeeper Rageroar
-  zone map 1447
-  turnin 86814 -- Gatekeeper Rageroar
-
-step Gatekeeper Rageroar
-  zone map 1447
-  tip In Azshara. Pick up the Blackmaw Hold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 92065 "Blackmaw Reclamation" npc 236573
-
-step Lorekeeper Nok
-  zone map 1447
-  tip In Azshara.
-  accept 92066 "The Twin Bears" npc 249853
-
-step Ekkal
-  zone map 1447
-  tip In Azshara.
-  accept 97327 "Blackmaw Pouches" npc 235903
+step Archmage Timear
+  zone map 1416
+  tip In Alterac Mountains. Pick up the Blackmaw Hold quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 97173 "Blackmaw Magic" npc 31439
 
 step Ogtinc
   zone map 1447
   tip In Azshara.
   accept 92069 "Claws That Rend, Tusks that Gore" npc 8405
+
+step Ekkal
+  zone map 1447
+  tip In Azshara.
+  accept 97327 "Blackmaw Pouches" npc 235903
+  accept 86746 -- Ekkal
+
+step The Legashi Threat
+  zone map 1447
+  tip In Azshara.
+  kill 6200 quest 86746 @52.1,18.7 map 1447
+  kill 6201 quest 86746 @52.1,19.1 map 1447
+  kill 6202 quest 86746 @51.3,17.5 map 1447
+
+step Ekkal
+  zone map 1447
+  tip In Azshara.
+  turnin 86746 -- Ekkal
+  accept 86752 -- Ekkal
+
+step Gatekeeper Rageroar
+  zone map 1447
+  tip In Azshara.
+  turnin 86752 -- Gatekeeper Rageroar
+  accept 86791 -- Gatekeeper Rageroar
+
+step Korsa
+  zone map 1447
+  tip In Azshara.
+  turnin 86791 -- Korsa
+  accept 86777 -- Korsa
+  accept 86792 -- Korsa
+
+step Thinning Their Forces
+  zone map 1447
+  tip In Azshara.
+  kill 236874 quest 86792 -- Legashi Hellraiser
+  kill 236867 quest 86792 -- Legashi Soulstealer
+  kill 236876 quest 86792 -- Legashi Blackguard
+
+step Master Feardred
+  zone map 1447
+  tip In Azshara.
+  collect 235334 quest 86777.1 -- Feardred's Amulet
+
+step Korsa
+  zone map 1447
+  tip In Azshara.
+  turnin 86792 -- Korsa
+  turnin 86777 -- Korsa
+  accept 86797 -- Korsa
+
+step Gatekeeper Rageroar
+  zone map 1447
+  tip In Azshara.
+  turnin 86797 -- Gatekeeper Rageroar
+  accept 86798 -- Gatekeeper Rageroar
 
 step Commander Truesong
   zone map 1447
@@ -123,10 +89,39 @@ step Mathrengyl Bearwalker
   turnin 92345 "Beneath Nordrassil" npc 4217
   accept 92344 "Get to the Roots of It" npc 4217
 
-step Archmage Timear
-  zone map 1416
-  tip In Alterac Mountains.
-  accept 97173 "Blackmaw Magic" npc 31439
+step Gorn One Eye
+  zone map 1448
+  tip In Felwood.
+  turnin 86798 -- Gorn One Eye
+  accept 87346 -- Gorn One Eye
+
+step Chieftain Bloodmaw
+  zone map 1448
+  tip In Felwood.
+  collect 236631 quest 87346.1 @62.75,7.74 map 1448 -- Bloodmaw's Basher
+
+step Gorn One Eye
+  zone map 1448
+  tip In Felwood. Opens Blackmaw Reclamation for Blackmaw Hold.
+  turnin 87346 -- Gorn One Eye
+  accept 86814 -- Gorn One Eye
+
+step Blackmaw Counter-Offensive
+  zone map 1447
+  tip In Azshara.
+  use 235518 quest 86814.1 @66.58,18.6 -- Timbermaw War Banner: where players' recordings saw the objective done
+  kill 235892 quest 86814 -- Prince Halanox
+
+step Gatekeeper Rageroar
+  zone map 1447
+  tip In Azshara.
+  turnin 86814 -- Gatekeeper Rageroar
+  accept 92065 "Blackmaw Reclamation" npc 236573
+
+step Lorekeeper Nok
+  zone map 1447
+  tip In Azshara.
+  accept 92066 "The Twin Bears" npc 249853
 
 step Blackmaw Hold: quest run
   zone map 1447

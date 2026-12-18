@@ -12,68 +12,58 @@ next okamis-dungeon-leveling/a/14-zulfarrak
 version 1
 
 step Tabetha
-  only Mage
   zone map 1445
-  tip Quest chains first: the Uldaman quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 1954 -- Tabetha
+  tip In Dustwallow Marsh. Pick up the Uldaman quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 1954 only Mage -- Tabetha
 
-step The Infernal Orb: Desolace
-  only Mage
-  zone Desolace
-  collect 7291 quest 1954.1 -- Infernal Orb: Burning Blade Summoner
+step The Infernal Orb
+  zone map 1443
+  tip In Desolace.
+  collect 7291 quest 1954.1 only Mage -- Infernal Orb: Burning Blade Summoner
 
 step Tabetha
-  only Mage
   zone map 1445
-  tip Chain for Uldaman: opens Power in Uldaman.
-  turnin 1954 -- Tabetha
-  accept 1955 -- Tabetha
+  tip In Dustwallow Marsh. Opens Power in Uldaman for Uldaman.
+  turnin 1954 only Mage -- Tabetha
+  accept 1955 only Mage -- Tabetha
 
-step The Exorcism: Dustwallow Marsh
-  only Mage
-  zone Dustwallow Marsh
-  kill 6549 quest 1955 -- Demon of the Orb (elite, 40)
+step The Exorcism
+  zone map 1445
+  tip In Dustwallow Marsh.
+  kill 6549 quest 1955 only Mage -- Demon of the Orb (elite, 40)
 
 step Tabetha
-  only Mage
   zone map 1445
-  turnin 1955 -- Tabetha
+  tip In Dustwallow Marsh.
+  turnin 1955 only Mage -- Tabetha
 
-step Ghak Healtouch
-  zone map 1432
-  tip Chain for Uldaman: opens Uldaman Reagent Run.
-  accept 2500 -- Ghak Healtouch
-
-step Badlands Reagent Run: Badlands
-  zone Badlands
-  collect 7846 quest 2500 -- Crag Coyote Fang
-  collect 7847 quest 2500 @57.5,28.6 map 1418 -- Buzzard Gizzard: the Starving Buzzards (35-37) circling the hills north of the digsite drop it most often; leave the Giant Buzzards (39-41) of the far west
-  collect 7847 quest 2500 @50.0,60.0 map 1418 -- Buzzard Gizzard, if you still need one: the Buzzards east of Agmond's End drop it only rarely
-  collect 7848 quest 2500 -- Rock Elemental Shard
-
-step Ghak Healtouch
-  zone map 1432
-  turnin 2500 -- Ghak Healtouch
-
-step Ghak Healtouch
-  zone map 1432
-  tip In Loch Modan. Pick up the Uldaman quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 17 "Uldaman Reagent Run" npc 1470
-
-step Prospector Stormpike
-  zone map 1455
-  tip In Ironforge.
-  accept 2398 "The Lost Dwarves" npc 1356
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh.
+  accept 1956 "Power in Uldaman" npc 6546 only Mage
 
 step Krom Stoutarm
   zone map 1455
   tip In Ironforge.
   accept 1360 "Reclaimed Treasures" npc 6294
 
-step Tabetha
-  zone map 1445
-  tip In Dustwallow Marsh.
-  accept 1956 "Power in Uldaman" npc 6546 only Mage
+step Prospector Stormpike
+  zone map 1455
+  tip In Ironforge.
+  accept 2398 "The Lost Dwarves" npc 1356
+
+step Ghak Healtouch
+  zone map 1432
+  tip In Loch Modan. Opens Uldaman Reagent Run for Uldaman.
+  accept 2500 -- Ghak Healtouch
+
+step Badlands Reagent Run
+  zone map 1418
+  tip In Badlands.
+  collect 7846 quest 2500 -- Crag Coyote Fang
+  collect 7847 quest 2500 @57.5,28.6 map 1418 -- Buzzard Gizzard: the Starving Buzzards (35-37) circling the hills north of the digsite drop it most often; leave the Giant Buzzards (39-41) of the far west
+  collect 7847 quest 2500 @50.0,60.0 map 1418 -- Buzzard Gizzard, if you still need one: the Buzzards east of Agmond's End drop it only rarely
+  collect 7848 quest 2500 -- Rock Elemental Shard
 
 step Crumpled Map
   zone map 1418
@@ -90,6 +80,16 @@ step Hammertoe Grez
   zone map 1418
   tip In Badlands.
   turnin 721 "A Sign of Hope" npc 2909
+
+step Ghak Healtouch
+  zone map 1432
+  tip In Loch Modan.
+  turnin 2500 -- Ghak Healtouch
+  accept 17 "Uldaman Reagent Run" npc 1470
+
+step Hammertoe Grez
+  zone map 1418
+  tip In Badlands.
   accept 722 "Amulet of Secrets" npc 2909
 
 step Rigglefuzz
@@ -125,7 +125,7 @@ step Uldaman: quest run
 step Theldurin the Lost
   zone map 1418
   when complete 709
-  tip In Badlands.
+  tip In Badlands. This round also does the quest chains that open more Uldaman quests for the second run.
   turnin 709 "Solution to Doom" npc 2785
 
 step Rigglefuzz
@@ -145,6 +145,46 @@ step Ghak Healtouch
   when complete 17
   tip In Loch Modan.
   turnin 17 "Uldaman Reagent Run" npc 1470
+
+step Hammertoe Grez
+  zone map 1418
+  tip In Badlands.
+  accept 723 -- Hammertoe Grez
+
+step Prospector Ryedol
+  zone map 1418
+  tip In Badlands.
+  turnin 723 -- Prospector Ryedol
+  accept 724 -- Prospector Ryedol
+
+step Historian Karnik
+  zone map 1455
+  tip In Ironforge.
+  turnin 724 -- Historian Karnik
+  accept 725 -- Historian Karnik
+
+step Advisor Belgrum
+  zone map 1455
+  tip In Ironforge.
+  turnin 725 -- Advisor Belgrum
+  accept 726 -- Advisor Belgrum
+
+step Historian Karnik
+  zone map 1455
+  tip In Ironforge. Opens The Lost Tablets of Will for Uldaman.
+  turnin 726 -- Historian Karnik
+  accept 762 -- Historian Karnik
+
+step An Ambassador of Evil
+  zone map 1418
+  tip In Badlands.
+  collect 4621 quest 762.1 -- Ambassador Infernus' Bracer
+
+step Advisor Belgrum
+  zone map 1455
+  tip In Ironforge.
+  turnin 762 -- Advisor Belgrum
+  accept 1139 "The Lost Tablets of Will" npc 2918
 
 step Krom Stoutarm
   zone map 1455
@@ -170,64 +210,27 @@ step Talvash del Kissel
   tip In Ironforge.
   turnin 2198 "The Shattered Necklace" npc 6826
 
+step Talvash del Kissel
+  zone map 1455
+  tip In Ironforge. Opens Back to Uldaman for Uldaman.
+  accept 2199 -- Talvash del Kissel
+
+step Lore for a Price
+  zone map 1455
+  tip In Ironforge.
+  collect 2842 @32.8,64.9 map 1455 live quest 2199.1 -- Silver Bar: it is made with Engineering
+
+step Talvash del Kissel
+  zone map 1455
+  tip In Ironforge.
+  turnin 2199 -- Talvash del Kissel
+  accept 2200 "Back to Uldaman" npc 6826
+
 step Tabetha
   zone map 1445
   when complete 1956
   tip In Dustwallow Marsh.
   turnin 1956 "Power in Uldaman" npc 6546 only Mage
-
-step Talvash del Kissel
-  zone map 1455
-  tip Quest chain for the second run: these open more Uldaman quests. Steps you have already done drop away by themselves.
-  tip Chain for Uldaman: opens Back to Uldaman.
-  accept 2199 -- Talvash del Kissel
-
-step Lore for a Price
-  zone map 1455
-  collect 2842 @32.8,64.9 map 1455 live quest 2199.1 -- Silver Bar: it is made with Engineering
-
-step Talvash del Kissel
-  zone map 1455
-  turnin 2199 -- Talvash del Kissel
-
-step Hammertoe Grez
-  zone map 1418
-  accept 723 -- Hammertoe Grez
-
-step Prospector Ryedol
-  zone map 1418
-  turnin 723 -- Prospector Ryedol
-  accept 724 -- Prospector Ryedol
-
-step Historian Karnik
-  zone map 1455
-  turnin 724 -- Historian Karnik
-  accept 725 -- Historian Karnik
-
-step Advisor Belgrum
-  zone map 1455
-  turnin 725 -- Advisor Belgrum
-  accept 726 -- Advisor Belgrum
-
-step Historian Karnik
-  zone map 1455
-  tip Chain for Uldaman: opens The Lost Tablets of Will.
-  turnin 726 -- Historian Karnik
-  accept 762 -- Historian Karnik
-
-step An Ambassador of Evil
-  zone map 1418
-  collect 4621 quest 762.1 -- Ambassador Infernus' Bracer
-
-step Advisor Belgrum
-  zone map 1455
-  turnin 762 -- Advisor Belgrum
-
-step Quests for the second run
-  zone map 1455
-  tip Take them before you go back in.
-  accept 2200 "Back to Uldaman" npc 6826
-  accept 1139 "The Lost Tablets of Will" npc 2918
 
 step Uldaman: second run
   zone map 1418

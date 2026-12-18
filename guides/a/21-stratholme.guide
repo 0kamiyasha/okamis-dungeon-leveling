@@ -11,37 +11,20 @@ why 7 quests for the first run, up to 2 more if you did the earlier quests or pl
 version 1
 
 step Orthas
-  only Paladin
   zone map 1423
-  tip Quest chains first: the Stratholme quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 84318 -- Orthas
+  tip In Eastern Plaguelands. Pick up the Stratholme quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 84318 only Paladin -- Orthas
 
 step Oi!
-  only Paladin
   zone map 1423
-  collect 227686 quest 84318.1 -- Ornate Warhammer
-
-step Orthas
-  only Paladin
-  zone map 1423
-  tip Chain for Stratholme: opens A Wee Bit O' Necromancy.
-  turnin 84318 -- Orthas
-  accept 84319 -- Orthas
-
-step Oh No Ye Don't!
-  only Paladin
-  zone map 1423
-  collect 227689 quest 84319.1 -- Partially-Digested Plate Armor
-
-step Orthas
-  only Paladin
-  zone map 1423
-  turnin 84319 -- Orthas
+  tip In Eastern Plaguelands.
+  collect 227686 quest 84318.1 only Paladin -- Ornate Warhammer
 
 step Orthas
   zone map 1423
-  tip In Eastern Plaguelands. Pick up the Stratholme quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 84330 "A Wee Bit O' Necromancy" npc 228619 only Paladin
+  tip In Eastern Plaguelands. Opens A Wee Bit O' Necromancy for Stratholme.
+  turnin 84318 only Paladin -- Orthas
+  accept 84319 only Paladin -- Orthas
 
 step Smokey LaRue
   zone map 1423
@@ -73,6 +56,21 @@ step Egan
   tip In Eastern Plaguelands.
   turnin 5281 "The Restless Souls" npc 11140
   accept 5282 "The Restless Souls" npc 11140
+
+step Oh No Ye Don't!
+  zone map 1423
+  tip In Eastern Plaguelands.
+  collect 227689 quest 84319.1 only Paladin -- Partially-Digested Plate Armor
+
+step Orthas
+  zone map 1423
+  tip In Eastern Plaguelands.
+  turnin 84319 only Paladin -- Orthas
+
+step Orthas
+  zone map 1423
+  tip In Eastern Plaguelands.
+  accept 84330 "A Wee Bit O' Necromancy" npc 228619 only Paladin
 
 step Stratholme: quest run
   zone map 1423

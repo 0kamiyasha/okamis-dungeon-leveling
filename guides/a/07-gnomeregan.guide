@@ -13,7 +13,7 @@ version 1
 
 step Shoni the Shilent
   zone map 1453
-  tip In Stormwind City. Pick up the Gnomeregan quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Stormwind City. Pick up the Gnomeregan quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 2928 "Gyrodrillmatic Excavationators" npc 6579
 
 step Brother Sarno
@@ -27,20 +27,20 @@ step Tinkmaster Overspark
   turnin 2923 "Tinkmaster Overspark" npc 7944
   accept 2922 "Save Techbot's Brain!" npc 7944
 
-step Master Mechanic Castpipe
+step High Tinker Mekkatorque
   zone map 1455
   tip In Ironforge.
-  accept 2930 "Data Rescue" npc 7950
+  accept 2929 "The Grand Betrayal" npc 7937
 
 step Klockmort Spannerspan
   zone map 1455
   tip In Ironforge.
   accept 2924 "Essential Artificials" npc 6169
 
-step High Tinker Mekkatorque
+step Master Mechanic Castpipe
   zone map 1455
   tip In Ironforge.
-  accept 2929 "The Grand Betrayal" npc 7937
+  accept 2930 "Data Rescue" npc 7950
 
 step Gnoarn
   zone map 1455
@@ -87,46 +87,10 @@ step Gnomeregan: farm to level 31
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 31
 
-step Talvash del Kissel
-  zone map 1455
-  when onquest 2947
-  tip In Ironforge. Some stops also give quests for the next dungeons.
-  turnin 2947 "Return of the Ring" npc 6826
-
-step Klockmort Spannerspan
-  zone map 1455
-  when complete 2924
-  tip In Ironforge.
-  turnin 2924 "Essential Artificials" npc 6169
-
-step Master Mechanic Castpipe
-  zone map 1455
-  when complete 2930
-  tip In Ironforge.
-  turnin 2930 "Data Rescue" npc 7950
-
-step High Tinker Mekkatorque
-  zone map 1455
-  when complete 2929
-  tip In Ironforge.
-  turnin 2929 "The Grand Betrayal" npc 7937
-
-step Tinkmaster Overspark
-  zone map 1455
-  when complete 2922
-  tip In Ironforge.
-  turnin 2922 "Save Techbot's Brain!" npc 7944
-
-step Ozzie Togglevolt
-  zone map 1426
-  when complete 2962
-  tip In Dun Morogh.
-  turnin 2962 "The Only Cure is More Green Glow" npc 1268
-
 step Shoni the Shilent
   zone map 1453
   when complete 2928
-  tip In Stormwind City.
+  tip In Stormwind City. Some stops also give quests for the next dungeons.
   turnin 2928 "Gyrodrillmatic Excavationators" npc 6579
 
 step Shylamiir
@@ -146,6 +110,42 @@ step Scooty
   when complete 2904
   tip In Stranglethorn Vale.
   turnin 2904 "A Fine Mess" npc 7853
+
+step Ozzie Togglevolt
+  zone map 1426
+  when complete 2962
+  tip In Dun Morogh.
+  turnin 2962 "The Only Cure is More Green Glow" npc 1268
+
+step Tinkmaster Overspark
+  zone map 1455
+  when complete 2922
+  tip In Ironforge.
+  turnin 2922 "Save Techbot's Brain!" npc 7944
+
+step High Tinker Mekkatorque
+  zone map 1455
+  when complete 2929
+  tip In Ironforge.
+  turnin 2929 "The Grand Betrayal" npc 7937
+
+step Master Mechanic Castpipe
+  zone map 1455
+  when complete 2930
+  tip In Ironforge.
+  turnin 2930 "Data Rescue" npc 7950
+
+step Klockmort Spannerspan
+  zone map 1455
+  when complete 2924
+  tip In Ironforge.
+  turnin 2924 "Essential Artificials" npc 6169
+
+step Talvash del Kissel
+  zone map 1455
+  when onquest 2947
+  tip In Ironforge.
+  turnin 2947 "Return of the Ring" npc 6826
 
 step Level 31 check
   tip If you are short of 31 after the hand-ins, do another clear of Gnomeregan. Otherwise train, repair and go on.

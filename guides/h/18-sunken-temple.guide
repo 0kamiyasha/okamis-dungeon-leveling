@@ -11,54 +11,62 @@ why 7 quests for the first run, up to 8 more if you did the earlier quests or pl
 next okamis-dungeon-leveling/h/19-blackrock-depths
 version 1
 
-step Fel'zerul
-  zone map 1435
-  tip Quest chains first: the Sunken Temple quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  accept 1424 -- Fel'zerul
+step Beram Skychaser
+  zone map 1456
+  tip In Thunder Bluff. Pick up the Sunken Temple quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
+  accept 8410 only Shaman -- Beram Skychaser
 
-step Pool of Tears: Swamp of Sorrows
-  zone Swamp of Sorrows
-  collect 6175 quest 1424.1
-
-step Fel'zerul
-  zone map 1435
-  turnin 1424 -- Fel'zerul
-  accept 1429 -- Fel'zerul
-
-step Atal'ai Exile
-  zone map 1425
-  tip Chain for Sunken Temple: opens The Temple of Atal'Hakkar.
-  turnin 1429 -- Atal'ai Exile
-  accept 1444 -- Atal'ai Exile
-
-step Fel'zerul
-  zone map 1435
-  turnin 1444 -- Fel'zerul
+step Holt Thunderhorn
+  zone map 1456
+  tip In Thunder Bluff.
+  accept 8151 only Hunter -- Holt Thunderhorn
 
 step Witch Doctor Uzer'i
   zone map 1444
+  tip In Feralas.
   accept 3380 -- Witch Doctor Uzer'i
+
+step Yeh'kinya
+  zone map 1446
+  tip In Tanaris. Opens The God Hakkar for Sunken Temple.
+  accept 4787 -- Yeh'kinya
 
 step Marvon Rivetseeker
   zone map 1446
-  tip Chain for Sunken Temple: opens Into the Depths.
+  tip In Tanaris. Opens Into the Depths for Sunken Temple.
   turnin 3380 -- Marvon Rivetseeker
   accept 3444 -- Marvon Rivetseeker
 
-step The Stone Circle: Winterspring
-  zone map 1413
-  collect 10556 quest 3444.1 @62.5,38.5 map 1413 -- Stone Circle
-
-step Marvon Rivetseeker
+step Torwa Pathfinder
   zone map 1446
-  turnin 3444 -- Marvon Rivetseeker
+  tip In Tanaris.
+  accept 9052 only Druid -- Torwa Pathfinder
+
+step Bloodpetal Poison
+  zone map 1449
+  tip In Un'Goro Crater.
+  collect 22435 x8 quest 9052.1 only Druid -- Gorishi Sting
+  collect 22434 x8 quest 9052.2 only Druid -- Bloodcap
+
+step Torwa Pathfinder
+  zone map 1446
+  tip In Tanaris. Opens A Better Ingredient for Sunken Temple.
+  turnin 9052 only Druid -- Torwa Pathfinder
+  accept 9051 only Druid -- Torwa Pathfinder
+
+step Toxic Test
+  zone map 1449
+  tip In Un'Goro Crater.
+  kill 6498 quest 9051 "Stab a Devilsaur with the Devilsaur Barb" only Druid -- Devilsaur: stab it with the Devilsaur Barb
 
 step Larion
   zone map 1449
+  tip In Un'Goro Crater.
   accept 4145 -- Larion
 
-step Larion and Muigin: Un'Goro Crater
-  zone Un'Goro Crater
+step Larion and Muigin
+  zone map 1449
+  tip In Un'Goro Crater.
   kill 6511 quest 4145
   kill 6509 quest 4145
   kill 6510 quest 4145
@@ -66,306 +74,233 @@ step Larion and Muigin: Un'Goro Crater
 
 step Larion
   zone map 1449
-  tip Chain for Sunken Temple: opens Zapper Fuel.
+  tip In Un'Goro Crater. Opens Zapper Fuel for Sunken Temple.
   turnin 4145 -- Larion
   accept 4147 -- Larion
 
 step Liv Rizzlefix
   zone map 1413
+  tip In The Barrens.
   turnin 4147 -- Liv Rizzlefix
+  accept 4146 "Zapper Fuel" npc 8496
 
-step Holt Thunderhorn
-  only Hunter
-  zone map 1456
-  accept 8151 -- Holt Thunderhorn
+step The Stone Circle
+  zone map 1413
+  tip In The Barrens.
+  collect 10556 quest 3444.1 @62.5,38.5 map 1413 -- Stone Circle
 
-step Ogtinc
-  only Hunter
-  zone map 1447
-  turnin 8151 -- Ogtinc
-  accept 8153 -- Ogtinc
+step Fel'zerul
+  zone map 1435
+  tip In Swamp of Sorrows.
+  accept 1424 -- Fel'zerul
 
-step Courser Antlers: Azshara
-  only Hunter
-  zone Azshara
-  collect 20017 x2 quest 8153.1 -- Perfect Courser Antler, from Mosshoof Coursers
+step Pool of Tears
+  zone map 1435
+  tip In Swamp of Sorrows.
+  collect 6175 quest 1424.1
 
-step Ogtinc
-  only Hunter
-  zone map 1447
-  tip Chain for Sunken Temple: opens The Green Drake.
-  turnin 8153 -- Ogtinc
-  accept 8231 -- Ogtinc
+step Fel'zerul
+  zone map 1435
+  tip In Swamp of Sorrows.
+  turnin 1424 -- Fel'zerul
+  accept 1429 -- Fel'zerul
 
-step Wavethrashing: Azshara
-  only Hunter
-  zone Azshara
-  collect 20087 x6 quest 8231.1 -- Wavethrasher Scales
+step Fallen Hero of the Horde
+  zone map 1435
+  tip In Swamp of Sorrows.
+  accept 8423 only Warrior -- Fallen Hero of the Horde
 
-step Ogtinc
-  only Hunter
-  zone map 1447
-  turnin 8231 -- Ogtinc
-
-step Lord Jorach Ravenholdt
-  only Rogue
-  zone map 1416
-  accept 8234 -- Lord Jorach Ravenholdt
-
-step Sealed Azure Bag: Azshara
-  only Rogue
-  zone Azshara
-  collect 19775 quest 8234.1 -- Sealed Azure Bag: Timbermaw Shaman
-
-step Archmage Xylem
-  only Rogue
-  zone map 1447
-  tip Chain for Sunken Temple: opens The Azure Key.
-  turnin 8234 -- Archmage Xylem
-  accept 8235 -- Archmage Xylem
-
-step Encoded Fragments: Alterac Mountains
-  only Rogue
-  zone Alterac Mountains
-  collect 20023 x10 quest 8235.1 -- Encoded Fragment: Forest Ooze
-
-step Archmage Xylem
-  only Rogue
-  zone map 1447
-  turnin 8235 -- Archmage Xylem
+step Warrior Kinship
+  zone map 1419
+  tip In Blasted Lands.
+  kill 5993 x7 quest 8423 only Warrior -- Helboar
 
 step Maginor Dumas
-  only Mage
   zone map 1453
-  accept 8250 -- Maginor Dumas
-
-step Sanath Lim-yo
-  only Mage
-  zone map 1447
-  turnin 8250 -- Sanath Lim-yo
-
-step Archmage Xylem
-  only Mage
-  zone map 1447
-  accept 8251 -- Archmage Xylem
-
-step Magic Dust: Azshara
-  only Mage
-  zone Azshara
-  collect 20028 quest 8251.1 only Mage -- Glittering Dust, from the blood elf surveyors and reclaimers
-
-step Archmage Xylem
-  only Mage
-  zone map 1447
-  tip Chain for Sunken Temple: opens Destroy Morphaz.
-  turnin 8251 -- Archmage Xylem
-  accept 8252 -- Archmage Xylem
-
-step The Siren's Coral: Azshara
-  only Mage
-  zone Azshara
-  collect 20029 quest 8252.1 -- Enchanted Coral
-
-step Archmage Xylem
-  only Mage
-  zone map 1447
-  turnin 8252 -- Archmage Xylem
-
-step Brother Joshua
-  only Priest
-  zone map 1453
-  accept 8254 -- Brother Joshua
-
-step Ogtinc
-  only Priest
-  zone map 1447
-  turnin 8254 -- Ogtinc
-  accept 8255 -- Ogtinc
-
-step Of Coursers We Know: Azshara
-  only Priest
-  zone Azshara
-  collect 20027 quest 8255.1 -- Healthy Courser Gland
-
-step Ogtinc
-  only Priest
-  zone map 1447
-  tip Chain for Sunken Temple: opens Blood of Morphaz.
-  turnin 8255 -- Ogtinc
-  accept 8256 -- Ogtinc
-
-step The Ichor of Undeath: Azshara
-  only Priest
-  zone Azshara
-  collect 7972 quest 8256.1 only Priest -- Ichor of Undeath: the Lingering Highborne, about 10%
-
-step Ogtinc
-  only Priest
-  zone map 1447
-  turnin 8256 -- Ogtinc
-
-step Beram Skychaser
-  only Shaman
-  zone map 1456
-  accept 8410 -- Beram Skychaser
-
-step Elemental Mastery: Arathi Highlands
-  only Shaman
-  zone Arathi Highlands
-  collect 7069 quest 8410.1 -- Elemental Air: Thundering Exiles
-  collect 7068 quest 8410.2 -- Elemental Fire: Burning Exiles
-  collect 7067 quest 8410.3 -- Elemental Earth: Rumbling Exiles
-  collect 7070 quest 8410.4 @65.0,30.0 -- Elemental Water: Cresting Exiles, or Azshara's water patches
-
-step Bath'rah the Windwatcher
-  only Shaman
-  zone map 1416
-  tip Chain for Sunken Temple: opens Da Voodoo.
-  turnin 8410 -- Bath'rah the Windwatcher
-  accept 8412 -- Bath'rah the Windwatcher
-
-step Spirit Totem: Western Plaguelands
-  only Shaman
-  zone Western Plaguelands
-  collect 20610 x8 quest 8412.1 -- Bloodshot Spider Eye
-  collect 20611 x8 quest 8412.2 -- Thick Black Claw
-
-step Bath'rah the Windwatcher
-  only Shaman
-  zone map 1416
-  turnin 8412 -- Bath'rah the Windwatcher
+  tip In Stormwind City.
+  accept 8250 only Mage -- Maginor Dumas
 
 step Demisette Cloyce
-  only Warlock
   zone map 1453
-  accept 8419 -- Demisette Cloyce
+  tip In Stormwind City.
+  accept 8419 only Warlock -- Demisette Cloyce
 
-step An Imp's Request
-  only Warlock
-  zone map 1448
-  collect 14256 quest 8419.1 -- Felcloth
+step Brother Joshua
+  zone map 1453
+  tip In Stormwind City.
+  accept 8254 only Priest -- Brother Joshua
 
-step Impsy
-  only Warlock
-  zone map 1448
-  tip Chain for Sunken Temple: opens Trolls of a Feather.
-  turnin 8419 -- Impsy
-  accept 8421 -- Impsy
+step Elemental Mastery
+  zone map 1417
+  tip In Arathi Highlands.
+  collect 7069 quest 8410.1 only Shaman -- Elemental Air: Thundering Exiles
+  collect 7068 quest 8410.2 only Shaman -- Elemental Fire: Burning Exiles
+  collect 7067 quest 8410.3 only Shaman -- Elemental Earth: Rumbling Exiles
+  collect 7070 quest 8410.4 @65.0,30.0 only Shaman -- Elemental Water: Cresting Exiles, or Azshara's water patches
 
-step The Wrong Stuff: Felwood
-  only Warlock
-  zone Felwood
-  collect 20613 x10 quest 8421.1 -- Rotting Wood
-  collect 20614 x4 quest 8421.2 -- Bloodvenom Essence
-
-step Impsy
-  only Warlock
-  zone map 1448
-  turnin 8421 -- Impsy
-
-step Fallen Hero of the Horde
-  only Warrior
-  zone map 1435
-  accept 8423 -- Fallen Hero of the Horde
-
-step Warrior Kinship: Blasted Lands
-  only Warrior
-  zone Blasted Lands
-  kill 5993 x7 quest 8423 -- Helboar
-
-step Fallen Hero of the Horde
-  only Warrior
-  zone map 1435
-  tip Chain for Sunken Temple: opens Voodoo Feathers.
-  turnin 8423 -- Fallen Hero of the Horde
-  accept 8424 -- Fallen Hero of the Horde
-
-step War on the Shadowsworn: Blasted Lands
-  only Warrior
-  zone Blasted Lands
-  kill 6006 x20 quest 8424 -- Shadowsworn Adept
-  kill 6004 x10 quest 8424 -- Shadowsworn Cultist
-  kill 6005 x20 quest 8424 -- Shadowsworn Thug
-
-step Fallen Hero of the Horde
-  only Warrior
-  zone map 1435
-  turnin 8424 -- Fallen Hero of the Horde
-
-step Torwa Pathfinder
-  only Druid
-  zone map 1446
-  accept 9052 -- Torwa Pathfinder
-
-step Bloodpetal Poison: Un'Goro Crater
-  only Druid
-  zone Un'Goro Crater
-  collect 22435 x8 quest 9052.1 -- Gorishi Sting
-  collect 22434 x8 quest 9052.2 -- Bloodcap
-
-step Torwa Pathfinder
-  only Druid
-  zone map 1446
-  tip Chain for Sunken Temple: opens A Better Ingredient.
-  turnin 9052 -- Torwa Pathfinder
-  accept 9051 -- Torwa Pathfinder
-
-step Toxic Test: Un'Goro Crater
-  only Druid
-  zone Un'Goro Crater
-  kill 6498 quest 9051 "Stab a Devilsaur with the Devilsaur Barb" -- Devilsaur: stab it with the Devilsaur Barb
-
-step Torwa Pathfinder
-  only Druid
-  zone map 1446
-  turnin 9051 -- Torwa Pathfinder
-
-step Yeh'kinya
-  zone map 1446
-  tip Chain for Sunken Temple: opens The God Hakkar.
-  accept 4787 -- Yeh'kinya
+step Atal'ai Exile
+  zone map 1425
+  tip In The Hinterlands. Opens The Temple of Atal'Hakkar for Sunken Temple.
+  turnin 1429 -- Atal'ai Exile
+  accept 1444 -- Atal'ai Exile
+  accept 1446 "Jammal'an the Prophet" npc 5598
 
 step The Ancient Egg
   zone map 1425
+  tip In The Hinterlands.
   collect 12402 quest 4787.1 -- Ancient Egg
 
-step Yeh'kinya
-  zone map 1446
-  turnin 4787 -- Yeh'kinya
+step Lord Jorach Ravenholdt
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 8234 only Rogue -- Lord Jorach Ravenholdt
 
-step Yeh'kinya
-  zone map 1446
-  tip In Tanaris. Pick up the Sunken Temple quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 3528 "The God Hakkar" npc 8579
-  turnin 3528 "The God Hakkar" npc 8579
+step Bath'rah the Windwatcher
+  zone map 1416
+  tip In Alterac Mountains. Opens Da Voodoo for Sunken Temple.
+  turnin 8410 only Shaman -- Bath'rah the Windwatcher
+  accept 8412 only Shaman -- Bath'rah the Windwatcher
 
-step Marvon Rivetseeker
+step Spirit Totem
+  zone map 1422
+  tip In Western Plaguelands.
+  collect 20610 x8 quest 8412.1 only Shaman -- Bloodshot Spider Eye
+  collect 20611 x8 quest 8412.2 only Shaman -- Thick Black Claw
+
+step Torwa Pathfinder
   zone map 1446
   tip In Tanaris.
-  accept 3446 "Into the Depths" npc 7771
-  accept 3447 "Secret of the Circle" npc 7771
+  turnin 9051 only Druid -- Torwa Pathfinder
 
 step Torwa Pathfinder
   zone map 1446
   tip In Tanaris.
   accept 9053 "A Better Ingredient" npc 9619 only Druid
 
-step Liv Rizzlefix
-  zone map 1413
-  tip In The Barrens.
-  accept 4146 "Zapper Fuel" npc 8496
+step Marvon Rivetseeker
+  zone map 1446
+  tip In Tanaris.
+  turnin 3444 -- Marvon Rivetseeker
+  accept 3446 "Into the Depths" npc 7771
+  accept 3447 "Secret of the Circle" npc 7771
+
+step Yeh'kinya
+  zone map 1446
+  tip In Tanaris.
+  turnin 4787 -- Yeh'kinya
+  accept 3528 "The God Hakkar" npc 8579
+  turnin 3528 "The God Hakkar" npc 8579
+
+step Sanath Lim-yo
+  zone map 1447
+  tip In Azshara.
+  turnin 8250 only Mage -- Sanath Lim-yo
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara.
+  accept 8251 only Mage -- Archmage Xylem
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  turnin 8254 only Priest -- Ogtinc
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  turnin 8151 only Hunter -- Ogtinc
+  accept 8153 only Hunter -- Ogtinc
+
+step Sealed Azure Bag
+  zone map 1447
+  tip In Azshara.
+  collect 19775 quest 8234.1 only Rogue -- Sealed Azure Bag: Timbermaw Shaman
+
+step Courser Antlers
+  zone map 1447
+  tip In Azshara.
+  collect 20017 x2 quest 8153.1 only Hunter -- Perfect Courser Antler, from Mosshoof Coursers
+
+step Magic Dust
+  zone map 1447
+  tip In Azshara.
+  collect 20028 quest 8251.1 only Mage -- Glittering Dust, from the blood elf surveyors and reclaimers
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara. Opens The Green Drake for Sunken Temple.
+  turnin 8153 only Hunter -- Ogtinc
+  accept 8231 only Hunter -- Ogtinc
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  accept 8255 only Priest -- Ogtinc
+
+step Wavethrashing
+  zone map 1447
+  tip In Azshara.
+  collect 20087 x6 quest 8231.1 only Hunter -- Wavethrasher Scales
+
+step Of Coursers We Know
+  zone map 1447
+  tip In Azshara.
+  collect 20027 quest 8255.1 only Priest -- Healthy Courser Gland
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  turnin 8231 only Hunter -- Ogtinc
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  turnin 8255 only Priest -- Ogtinc
 
 step Ogtinc
   zone map 1447
   tip In Azshara.
   accept 8232 "The Green Drake" npc 8405 only Hunter
-  accept 8257 "Blood of Morphaz" npc 8405 only Priest
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara. Opens Blood of Morphaz for Sunken Temple.
+  accept 8256 only Priest -- Ogtinc
 
 step Archmage Xylem
   zone map 1447
-  tip In Azshara.
-  accept 8236 "The Azure Key" npc 8379 only Rogue
-  accept 8253 "Destroy Morphaz" npc 8379 only Mage
+  tip In Azshara. Opens Destroy Morphaz for Sunken Temple.
+  turnin 8251 only Mage -- Archmage Xylem
+  accept 8252 only Mage -- Archmage Xylem
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara. Opens The Azure Key for Sunken Temple.
+  turnin 8234 only Rogue -- Archmage Xylem
+  accept 8235 only Rogue -- Archmage Xylem
+
+step An Imp's Request
+  zone map 1448
+  tip In Felwood.
+  collect 14256 quest 8419.1 only Warlock -- Felcloth
+
+step Impsy
+  zone map 1448
+  tip In Felwood. Opens Trolls of a Feather for Sunken Temple.
+  turnin 8419 only Warlock -- Impsy
+  accept 8421 only Warlock -- Impsy
+
+step The Wrong Stuff
+  zone map 1448
+  tip In Felwood.
+  collect 20613 x10 quest 8421.1 only Warlock -- Rotting Wood
+  collect 20614 x4 quest 8421.2 only Warlock -- Bloodvenom Essence
+
+step Impsy
+  zone map 1448
+  tip In Felwood.
+  turnin 8421 only Warlock -- Impsy
 
 step Impsy
   zone map 1448
@@ -375,12 +310,75 @@ step Impsy
 step Bath'rah the Windwatcher
   zone map 1416
   tip In Alterac Mountains.
+  turnin 8412 only Shaman -- Bath'rah the Windwatcher
+
+step Bath'rah the Windwatcher
+  zone map 1416
+  tip In Alterac Mountains.
   accept 8413 "Da Voodoo" npc 6176 only Shaman
 
-step Atal'ai Exile
-  zone map 1425
-  tip In The Hinterlands.
-  accept 1446 "Jammal'an the Prophet" npc 5598
+step Encoded Fragments
+  zone map 1416
+  tip In Alterac Mountains.
+  collect 20023 x10 quest 8235.1 only Rogue -- Encoded Fragment: Forest Ooze
+
+step The Ichor of Undeath
+  zone map 1447
+  tip In Azshara.
+  collect 7972 quest 8256.1 only Priest -- Ichor of Undeath: the Lingering Highborne, about 10%
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  turnin 8256 only Priest -- Ogtinc
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  accept 8257 "Blood of Morphaz" npc 8405 only Priest
+
+step The Siren's Coral
+  zone map 1447
+  tip In Azshara.
+  collect 20029 quest 8252.1 only Mage -- Enchanted Coral
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara.
+  turnin 8252 only Mage -- Archmage Xylem
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara.
+  accept 8253 "Destroy Morphaz" npc 8379 only Mage
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara.
+  turnin 8235 only Rogue -- Archmage Xylem
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara.
+  accept 8236 "The Azure Key" npc 8379 only Rogue
+
+step Fallen Hero of the Horde
+  zone map 1435
+  tip In Swamp of Sorrows. Opens Voodoo Feathers for Sunken Temple.
+  turnin 8423 only Warrior -- Fallen Hero of the Horde
+  accept 8424 only Warrior -- Fallen Hero of the Horde
+
+step War on the Shadowsworn
+  zone map 1419
+  tip In Blasted Lands.
+  kill 6006 x20 quest 8424 only Warrior -- Shadowsworn Adept
+  kill 6004 x10 quest 8424 only Warrior -- Shadowsworn Cultist
+  kill 6005 x20 quest 8424 only Warrior -- Shadowsworn Thug
+
+step Fallen Hero of the Horde
+  zone map 1435
+  tip In Swamp of Sorrows.
+  turnin 8424 only Warrior -- Fallen Hero of the Horde
 
 step Fallen Hero of the Horde
   zone map 1435
@@ -390,6 +388,7 @@ step Fallen Hero of the Horde
 step Fel'zerul
   zone map 1435
   tip In Swamp of Sorrows.
+  turnin 1444 -- Fel'zerul
   accept 1445 "The Temple of Atal'Hakkar" npc 1443
 
 step Sunken Temple: quest run
@@ -431,29 +430,11 @@ step Fallen Hero of the Horde
   tip In Swamp of Sorrows.
   turnin 8425 "Voodoo Feathers" npc 7572 only Warrior
 
-step Impsy
-  zone map 1448
-  when complete 8422
-  tip In Felwood.
-  turnin 8422 "Trolls of a Feather" npc 14470 only Warlock
-
-step Greta Mosshoof
-  zone map 1448
-  when complete 8257
-  tip In Felwood.
-  turnin 8257 "Blood of Morphaz" npc 10922 only Priest
-
-step Archmage Xylem
-  zone map 1447
-  when complete 8253
-  tip In Azshara.
-  turnin 8253 "Destroy Morphaz" npc 8379 only Mage
-
-step Ogtinc
-  zone map 1447
-  when complete 8232
-  tip In Azshara.
-  turnin 8232 "The Green Drake" npc 8405 only Hunter
+step Torwa Pathfinder
+  zone map 1446
+  when complete 9053
+  tip In Tanaris.
+  turnin 9053 "A Better Ingredient" npc 9619 only Druid
 
 step Larion
   zone map 1449
@@ -461,11 +442,29 @@ step Larion
   tip In Un'Goro Crater.
   turnin 4146 "Zapper Fuel" npc 9118
 
-step Torwa Pathfinder
-  zone map 1446
-  when complete 9053
-  tip In Tanaris.
-  turnin 9053 "A Better Ingredient" npc 9619 only Druid
+step Ogtinc
+  zone map 1447
+  when complete 8232
+  tip In Azshara.
+  turnin 8232 "The Green Drake" npc 8405 only Hunter
+
+step Archmage Xylem
+  zone map 1447
+  when complete 8253
+  tip In Azshara.
+  turnin 8253 "Destroy Morphaz" npc 8379 only Mage
+
+step Greta Mosshoof
+  zone map 1448
+  when complete 8257
+  tip In Felwood.
+  turnin 8257 "Blood of Morphaz" npc 10922 only Priest
+
+step Impsy
+  zone map 1448
+  when complete 8422
+  tip In Felwood.
+  turnin 8422 "Trolls of a Feather" npc 14470 only Warlock
 
 step Bath'rah the Windwatcher
   zone map 1416

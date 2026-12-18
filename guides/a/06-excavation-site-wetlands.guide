@@ -11,71 +11,66 @@ why 8 quests for the first run, then repeat clears to 29.
 next okamis-dungeon-leveling/a/07-gnomeregan
 version 1
 
-step James Halloran
-  zone map 1437
-  tip Quest chains first: the Excavation Site: Wetlands quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for Excavation Site: Wetlands: opens Highland Hides.
-  accept 484 -- James Halloran
-
-step Young Crocolisk Skins: Ashenvale
-  zone Ashenvale
-  collect 3397 quest 484 -- Young Crocolisk Skin
-
-step James Halloran
-  zone map 1437
-  turnin 484 -- James Halloran
-
-step Rethiel the Greenwarden
-  zone map 1437
-  accept 276 -- Rethiel the Greenwarden
-
-step Tramping Paws: Ashenvale
-  zone Ashenvale
-  kill 1007 quest 276 -- Mosshide Gnoll
-  kill 1008 quest 276 -- Mosshide Mongrel
-
-step Rethiel the Greenwarden
-  zone map 1437
-  turnin 276 -- Rethiel the Greenwarden
-  accept 277 -- Rethiel the Greenwarden
-
-step Fire Taboo: Wetlands
-  zone Wetlands
-  collect 2611 quest 277 -- Crude Flint: the Mosshide Fenrunners and Trappers by the river
-
-step Rethiel the Greenwarden
-  zone map 1437
-  tip Chain for Excavation Site: Wetlands: opens Horrors in the Highland.
-  turnin 277 -- Rethiel the Greenwarden
-  accept 275 -- Rethiel the Greenwarden
-
-step Blisters on the Land: Wetlands
-  zone Wetlands
-  kill 1040 quest 275 -- Fen Creeper
-
-step Rethiel the Greenwarden
-  zone map 1437
-  turnin 275 -- Rethiel the Greenwarden
-
-step Rethiel the Greenwarden
-  zone map 1437
-  tip In Wetlands. Pick up the Excavation Site: Wetlands quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 95646 "Horrors in the Highland" npc 1244
-
 step Caitlin Grassman
   zone map 1437
-  tip In Wetlands.
+  tip In Wetlands. Pick up the Excavation Site: Wetlands quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 95647 "Lost in the Thicket Things" npc 1480
 
 step James Halloran
   zone map 1437
+  tip In Wetlands. Opens Highland Hides for Excavation Site: Wetlands.
+  accept 484 -- James Halloran
+
+step Rethiel the Greenwarden
+  zone map 1437
   tip In Wetlands.
-  accept 98815 "Highland Hides" npc 2094
+  accept 276 -- Rethiel the Greenwarden
+
+step Tramping Paws
+  zone map 1440
+  tip In Ashenvale.
+  kill 1007 quest 276 -- Mosshide Gnoll
+  kill 1008 quest 276 -- Mosshide Mongrel
+  collect 3397 quest 484 -- Young Crocolisk Skin
 
 step Dorin Songblade
   zone map 1433
   tip In Redridge Mountains.
   accept 95772 "Songblade Search" npc 956
+
+step Rethiel the Greenwarden
+  zone map 1437
+  tip In Wetlands.
+  turnin 276 -- Rethiel the Greenwarden
+  accept 277 -- Rethiel the Greenwarden
+
+step Fire Taboo
+  zone map 1437
+  tip In Wetlands.
+  collect 2611 quest 277 -- Crude Flint: the Mosshide Fenrunners and Trappers by the river
+
+step Rethiel the Greenwarden
+  zone map 1437
+  tip In Wetlands. Opens Horrors in the Highland for Excavation Site: Wetlands.
+  turnin 277 -- Rethiel the Greenwarden
+  accept 275 -- Rethiel the Greenwarden
+
+step James Halloran
+  zone map 1437
+  tip In Wetlands.
+  turnin 484 -- James Halloran
+  accept 98815 "Highland Hides" npc 2094
+
+step Blisters on the Land
+  zone map 1437
+  tip In Wetlands.
+  kill 1040 quest 275 -- Fen Creeper
+
+step Rethiel the Greenwarden
+  zone map 1437
+  tip In Wetlands.
+  turnin 275 -- Rethiel the Greenwarden
+  accept 95646 "Horrors in the Highland" npc 1244
 
 step Excavation Site: Wetlands: quest run
   zone map 1437

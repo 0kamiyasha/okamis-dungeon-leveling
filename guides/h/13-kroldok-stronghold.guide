@@ -13,226 +13,192 @@ version 1
 
 step Krom'rosh
   zone map 2548
-  tip Quest chains first: the Krol'dok Stronghold quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Riverglades. Pick up the Krol'dok Stronghold quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 93786 -- Krom'rosh
-
-step A Message in Blood: Riverglades
-  zone Riverglades
-  kill 256383 x12 quest 93786 -- Meadowsbrook Farmhand
-
-step Krom'rosh
-  zone map 2548
-  turnin 93786 -- Krom'rosh
   accept 93787 -- Krom'rosh
 
-step Food for the Taking: Riverglades
-  zone Riverglades
+step A Message in Blood
+  zone map 2548
+  tip In Riverglades.
+  kill 256383 x12 quest 93786 -- Meadowsbrook Farmhand
   collect 262640 x6 quest 93787.1 -- Feed Satchel
 
 step Krom'rosh
   zone map 2548
+  tip In Riverglades.
+  turnin 93786 -- Krom'rosh
   turnin 93787 -- Krom'rosh
   accept 94483 -- Krom'rosh
 
-step Show Them How It's Done: Riverglades
-  zone Riverglades
+step Show Them How It's Done
+  zone map 2548
+  tip In Riverglades.
   kill 270667 x8 quest 94483 -- Farholde Priest
   kill 257926 x12 quest 94483 -- Farholde Scout
 
 step Krom'rosh
   zone map 2548
+  tip In Riverglades.
   turnin 94483 -- Krom'rosh
 
 step Tran'gul
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   accept 94672 -- Tran'gul
+  accept 94680 -- Tran'gul
 
-step Encroaching Twilight: Riverglades
-  zone Riverglades
+step Encroaching Twilight
+  zone map 2548
+  tip In Riverglades.
   kill 256952 x8 quest 94672 -- Twilight Raider
   kill 254560 x8 quest 94672 -- Twilight Shadowmancer
   kill 256798 x8 quest 94672 -- Twilight Neophyte
-
-step Tran'gul
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
-  turnin 94672 -- Tran'gul
-  accept 94680 -- Tran'gul
-
-step Twilight Missives: Riverglades
-  zone Riverglades
   collect 265745 x3 quest 94680.1 -- Twilight Missive
 
 step Tran'gul
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
+  turnin 94672 -- Tran'gul
   turnin 94680 -- Tran'gul
   accept 94727 -- Tran'gul
 
-step Digging for Answers: Riverglades
-  zone Riverglades
+step Digging for Answers
+  zone map 2548
+  tip In Riverglades.
   complete 94727 @49.9,46.9 -- talk Clubtoe round
 
 step Clubtoe
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 94727 -- Clubtoe
   accept 95417 -- Clubtoe
+  accept 95602 -- Clubtoe
 
 step Twilight Brute
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95417 -- Twilight Brute
   accept 95601 -- Twilight Brute
 
-step The Purple Ones: Riverglades
-  zone Riverglades
+step Sickening Lights
+  zone map 2548
+  tip In Riverglades.
+  complete 95602 @47.7,49.9 -- destroy 5 Twilight Ritual Circles
   kill 261711 x5 quest 95601 -- Empowered Brute
   kill 262169 x10 quest 95601 -- Twilight Ritualist
 
 step Clubtoe
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95601 -- Clubtoe
-  accept 95602 -- Clubtoe
-
-step Sickening Lights: Riverglades
-  zone Riverglades
-  complete 95602 @47.7,49.9 -- destroy 5 Twilight Ritual Circles
-
-step Clubtoe
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
   turnin 95602 -- Clubtoe
   accept 95427 -- Clubtoe
 
-step Twilight No More!: Riverglades
-  zone Riverglades
+step Twilight No More!
+  zone map 2548
+  tip In Riverglades.
   collect 265750 quest 95427.2 @44.9,51.0 -- Chogg's Head
   collect 265751 quest 95427.1 @44.9,51.0 -- Zac's Head
 
 step Clubtoe
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95427 -- Clubtoe
   accept 95418 -- Clubtoe
 
 step Tran'gul
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95418 -- Tran'gul
   accept 95420 -- Tran'gul
 
 step Clugfist
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95420 -- Clugfist
   accept 95424 -- Clugfist
+  accept 95425 -- Clugfist
 
-step Might Makes Right: Riverglades
-  zone Riverglades
+step Unworthy Champion
+  zone map 2548
+  tip In Riverglades.
+  collect 269257 quest 95425.1 -- Skullbasher, from Klunk
   kill 260968 x7 quest 95424 -- Twilight Mauler
   kill 261497 x7 quest 95424 @75.7,26.9 -- Twilight Firecaller
 
 step Clugfist
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95424 -- Clugfist
-  accept 95425 -- Clugfist
-
-step Unworthy Champion: Riverglades
-  zone Riverglades
-  collect 269257 quest 95425.1 -- Skullbasher, from Klunk
-
-step Clugfist
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
   turnin 95425 -- Clugfist
   accept 95428 -- Clugfist
 
 step Krom'rosh
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95428 -- Krom'rosh
   accept 94744 -- Krom'rosh
 
 step Da'grosh
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 94744 -- Da'grosh
   accept 94745 -- Da'grosh
-
-step Carving a Path: Riverglades
-  zone map 2548
-  kill 256795 x8 quest 94745 @28.2,37.6 map 2548 -- Twilight Fanatic
-
-step Carving a Path: Riverglades
-  zone map 2548
-  kill 256797 x8 quest 94745 @27.7,37.1 map 2548 -- Twilight Corrupter
-
-step Carving a Path: Riverglades
-  zone map 2548
-  kill 256799 x8 quest 94745 @27.4,36.1 map 2548 -- Twilight Champion
-
-step Da'grosh
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
-  turnin 94745 -- Da'grosh
   accept 94748 -- Da'grosh
-
-step Break Their Chains: Riverglades
-  zone Riverglades
-  complete 94748 @29.4,40.5 -- free five captive Rog'mar Scouts
-
-step Da'grosh
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens A Token of Vengeance.
-  turnin 94748 -- Da'grosh
-  accept 94768 -- Da'grosh
-
-step Bring Me His Head: Riverglades
-  zone Riverglades
-  collect 265837 quest 94768.1 @26.1,43.9 -- Kilgar's Head
-
-step Da'grosh
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
-  turnin 94768 -- Da'grosh
-  accept 95278 -- Da'grosh
-
-step Krom'rosh
-  zone map 2548
-  turnin 95278 -- Krom'rosh
-
-step Da'grosh
-  zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
   accept 95431 -- Da'grosh
+
+step Carving a Path
+  zone map 2548
+  tip In Riverglades.
+  kill 256795 x8 quest 94745 @28.2,37.6 map 2548 -- Twilight Fanatic
+  kill 256797 x8 quest 94745 @27.7,37.1 map 2548 -- Twilight Corrupter
+  kill 256799 x8 quest 94745 @27.4,36.1 map 2548 -- Twilight Champion
 
 step Crag'rog
   zone map 2548
-  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
   turnin 95431 -- Crag'rog
   accept 95432 -- Crag'rog
 
-step Rise Up!: Riverglades
-  zone Riverglades
+step Rise Up!
+  zone map 2548
+  tip In Riverglades.
   talk 260995 quest 95432
   complete 95432 @26.9,34.9 -- recruit five Ogre Miners
 
 step Crag'rog
   zone map 2548
+  tip In Riverglades.
   turnin 95432 -- Crag'rog
+
+step Break Their Chains
+  zone map 2548
+  tip In Riverglades.
+  complete 94748 @29.4,40.5 -- free five captive Rog'mar Scouts
 
 step Da'grosh
   zone map 2548
-  tip In Riverglades. Pick up the Krol'dok Stronghold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Riverglades. Opens A Token of Vengeance for Krol'dok Stronghold.
+  turnin 94745 -- Da'grosh
+  turnin 94748 -- Da'grosh
+  accept 94768 -- Da'grosh
+
+step Bring Me His Head
+  zone map 2548
+  tip In Riverglades.
+  collect 265837 quest 94768.1 @26.1,43.9 -- Kilgar's Head
+
+step Da'grosh
+  zone map 2548
+  tip In Riverglades. Opens Tome of Twilight for Krol'dok Stronghold.
+  turnin 94768 -- Da'grosh
+  accept 95278 -- Da'grosh
   accept 94975 "A Token of Vengeance" npc 258570
 
 step Krom'rosh
   zone map 2548
   tip In Riverglades.
+  turnin 95278 -- Krom'rosh
   accept 94968 "Eye of Mugg" npc 256418
 
 step Tran'gul

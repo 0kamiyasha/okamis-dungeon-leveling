@@ -12,28 +12,18 @@ version 1
 
 step Rabine Saturna
   zone map 1450
-  tip Quest chains first: the Dire Maul quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
-  tip Chain for Dire Maul: opens Shards of the Felvine.
+  tip In Moonglade. Opens Shards of the Felvine for Dire Maul. Pick up the Dire Maul quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 5527 -- Rabine Saturna
-
-step A Reliquary of Purity: Silithus
-  zone Silithus
-  collect 22201 quest 5527.1 -- Inside
-
-step Rabine Saturna
-  zone map 1450
-  turnin 5527 -- Rabine Saturna
-
-step Rabine Saturna
-  zone map 1450
-  tip In Moonglade. Pick up the Dire Maul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 5526 "Shards of the Felvine" npc 11801
-  turnin 5526 "Shards of the Felvine" npc 11801
 
 step Azj'Tordin
   zone map 1444
   tip In Feralas.
   accept 7441 "Pusillin and the Elder Azj'Tordin" npc 14355
+
+step A Reliquary of Purity
+  zone map 1451
+  tip In Silithus.
+  collect 22201 quest 5527.1 -- Inside
 
 step Latronicus Moonspear
   zone map 1444
@@ -44,6 +34,13 @@ step Scholar Runethorn
   zone map 1444
   tip In Feralas.
   accept 7482 "Elven Legends" npc 14374
+
+step Rabine Saturna
+  zone map 1450
+  tip In Moonglade.
+  turnin 5527 -- Rabine Saturna
+  accept 5526 "Shards of the Felvine" npc 11801
+  turnin 5526 "Shards of the Felvine" npc 11801
 
 step Dire Maul: quest run
   zone map 1444

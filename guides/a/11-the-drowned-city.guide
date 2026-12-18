@@ -13,36 +13,31 @@ version 1
 
 step Sergeant Yohwa
   zone map 1434
-  tip Quest chains first: the The Drowned City quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Stranglethorn Vale. Pick up the The Drowned City quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 204 -- Sergeant Yohwa
-
-step Bad Medicine: Stranglethorn Vale
-  zone map 1434
-  collect 2633 quest 204.1 @44.1,9.4 map 1434 era -- Jungle Remedy, from Kurzen Medicine Men on the west edge
-
-step Bad Medicine: Stranglethorn Vale
-  zone Stranglethorn Vale
-  collect 2634 quest 204.2 -- Venom Fern Extract, from a Kurzen Supplies crate
-
-step Sergeant Yohwa
-  zone map 1434
-  turnin 204 -- Sergeant Yohwa
   accept 203 -- Sergeant Yohwa
 
-step The Second Rebellion: Stranglethorn Vale
-  zone Stranglethorn Vale
+step Bad Medicine
+  zone map 1434
+  tip In Stranglethorn Vale.
+  collect 2633 quest 204.1 @44.1,9.4 map 1434 era -- Jungle Remedy, from Kurzen Medicine Men on the west edge
+  collect 2634 quest 204.2 -- Venom Fern Extract, from a Kurzen Supplies crate
   kill 937 quest 203 -- Kurzen Jungle Fighter
 
 step Sergeant Yohwa
   zone map 1434
+  tip In Stranglethorn Vale.
+  turnin 204 -- Sergeant Yohwa
   turnin 203 -- Sergeant Yohwa
 
 step Brother Nimetz
   zone map 1434
+  tip In Stranglethorn Vale.
   accept 207 -- Brother Nimetz
 
-step Kurzen's Mystery: Stranglethorn Vale
-  zone Stranglethorn Vale
+step Kurzen's Mystery
+  zone map 1434
+  tip In Stranglethorn Vale.
   collect 2005 quest 207.1 -- The First Troll Legend: Moon Over the Vale
   collect 2006 quest 207.2 -- The Second Troll Legend: Gri'lek the Wanderer; underwater
   collect 2007 quest 207.3 -- The Third Troll Legend: Fall of Gurubashi
@@ -50,26 +45,31 @@ step Kurzen's Mystery: Stranglethorn Vale
 
 step Brother Nimetz
   zone map 1434
+  tip In Stranglethorn Vale.
   turnin 207 -- Brother Nimetz
   accept 205 -- Brother Nimetz
 
-step Troll Witchery: Stranglethorn Vale
+step Krazek
   zone map 1434
+  tip In Stranglethorn Vale.
+  accept 95789 "Shady Saltseers" npc 773
+  accept 95791 "The Saltseer Captain" npc 773
+
+step Troll Witchery
+  zone map 1434
+  tip In Stranglethorn Vale.
   collect 2466 quest 205 @45.5,36.5 map 1434 -- Skullsplitter Fetish, from the Skullsplitter Mystics
 
 step Brother Nimetz
   zone map 1434
-  tip Chain for The Drowned City: opens Take Two With Water.
+  tip In Stranglethorn Vale. Opens Take Two With Water for The Drowned City.
   turnin 205 -- Brother Nimetz
   accept 95786 -- Brother Nimetz
 
 step Loremaster Dibbs
   zone map 1424
+  tip In Hillsbrad Foothills.
   turnin 95786 -- Loremaster Dibbs
-
-step Loremaster Dibbs
-  zone map 1424
-  tip In Hillsbrad Foothills. Pick up the The Drowned City quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 95787 "Take Two With Water" npc 2277
   accept 95788 "Magics of the Drowned City" npc 2277
 
@@ -77,12 +77,6 @@ step Archmage Timear
   zone map 1416
   tip In Alterac Mountains.
   accept 97130 "Ancient Gurubashi Secrets" npc 31439
-
-step Krazek
-  zone map 1434
-  tip In Stranglethorn Vale.
-  accept 95789 "Shady Saltseers" npc 773
-  accept 95791 "The Saltseer Captain" npc 773
 
 step The Drowned City: quest run
   zone map 1434

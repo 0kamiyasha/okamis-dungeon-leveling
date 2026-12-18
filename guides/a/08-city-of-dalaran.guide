@@ -13,7 +13,7 @@ version 1
 
 step High Sorcerer Andromath
   zone map 1453
-  tip In Stormwind City. Pick up the City of Dalaran quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Stormwind City. Pick up the City of Dalaran quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 92489 "Power Overwhelming" npc 5694
 
 step Shylamiir

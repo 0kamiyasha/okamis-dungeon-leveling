@@ -13,54 +13,50 @@ version 1
 
 step Brother Anton
   zone map 1442
-  tip Quest chains first: the Scarlet Monastery quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip In Stonetalon Mountains. Pick up the Scarlet Monastery quests before you go in, and do the quest chains that open more of them: some of that work is outside. Steps you have done or cannot take yet are left out by themselves.
   accept 261 -- Brother Anton
 
-step Down the Scarlet Path: Desolace
+step Down the Scarlet Path
   zone map 1443
+  tip In Desolace.
   kill 11561 quest 261 @58.3,90.2 map 1443 -- Undead Ravager
 
 step Brother Anton
   zone map 1442
-  tip Chain for Scarlet Monastery: opens In the Name of the Light.
+  tip In Stonetalon Mountains. Opens In the Name of the Light for Scarlet Monastery.
   turnin 261 -- Brother Anton
   accept 1052 -- Brother Anton
 
-step Raleigh the Devout
-  zone map 1424
-  turnin 1052 -- Raleigh the Devout
-
 step Ursyn Ghull
-  only Mage
   zone map 1456
-  accept 1947 -- Ursyn Ghull
+  tip In Thunder Bluff.
+  accept 1947 only Mage -- Ursyn Ghull
 
 step Tabetha
-  only Mage
   zone map 1445
-  turnin 1947 -- Tabetha
-  accept 1949 -- Tabetha
-
-step Magus Tirth
-  only Mage
-  zone map 1441
-  tip Chain for Scarlet Monastery: opens Rituals of Power.
-  turnin 1949 -- Magus Tirth
-  accept 1950 -- Magus Tirth
-
-step Get the Scoop: Dustwallow Marsh
-  only Mage
-  zone Dustwallow Marsh
-  complete 1950 @79.6,75.6 -- "Plucky" Johnson
-
-step Magus Tirth
-  only Mage
-  zone map 1441
-  turnin 1950 -- Magus Tirth
+  tip In Dustwallow Marsh.
+  turnin 1947 only Mage -- Tabetha
+  accept 1949 only Mage -- Tabetha
 
 step Magus Tirth
   zone map 1441
-  tip In Thousand Needles. Pick up the Scarlet Monastery quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Thousand Needles. Opens Rituals of Power for Scarlet Monastery.
+  turnin 1949 only Mage -- Magus Tirth
+  accept 1950 only Mage -- Magus Tirth
+
+step Get the Scoop
+  zone map 1445
+  tip In Dustwallow Marsh.
+  complete 1950 @79.6,75.6 only Mage -- "Plucky" Johnson
+
+step Magus Tirth
+  zone map 1441
+  tip In Thousand Needles.
+  turnin 1950 only Mage -- Magus Tirth
+
+step Magus Tirth
+  zone map 1441
+  tip In Thousand Needles.
   accept 1951 "Rituals of Power" npc 6548 only Mage
 
 step Librarian Mae Paledust
@@ -71,6 +67,7 @@ step Librarian Mae Paledust
 step Raleigh the Devout
   zone map 1424
   tip In Hillsbrad Foothills.
+  turnin 1052 -- Raleigh the Devout
   accept 1053 "In the Name of the Light" npc 3980
 
 step Magus Olvek

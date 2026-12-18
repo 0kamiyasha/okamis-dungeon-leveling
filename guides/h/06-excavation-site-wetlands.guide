@@ -13,7 +13,7 @@ version 1
 
 step Borstan
   zone map 1454
-  tip In Orgrimmar. Pick up the Excavation Site: Wetlands quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Orgrimmar. Pick up the Excavation Site: Wetlands quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 95697 "Changing Tastes" npc 3368
 
 step Zaruk

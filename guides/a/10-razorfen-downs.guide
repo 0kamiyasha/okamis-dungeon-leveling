@@ -13,7 +13,7 @@ version 1
 
 step Archmage Lan'dalock
   zone map 1416
-  tip In Alterac Mountains. Pick up the Razorfen Downs quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Alterac Mountains. Pick up the Razorfen Downs quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 96773 "The Coldbringer's Eye" npc 20735
 
 step Archbishop Benedictus

@@ -13,7 +13,7 @@ version 1
 
 step Gerrig Bonegrip
   zone map 1455
-  tip In Ironforge. Pick up the Blackfathom Deeps quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Ironforge. Pick up the Blackfathom Deeps quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 971 "Knowledge in the Deeps" npc 2786
 
 step Argent Guard Manados

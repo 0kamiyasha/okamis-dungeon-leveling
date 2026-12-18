@@ -22,7 +22,7 @@ step Razorfen Kraul: farm to level 30
 
 step Auld Stonespire
   zone map 1456
-  tip In Thunder Bluff. Pick up the Razorfen Kraul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Thunder Bluff. Pick up the Razorfen Kraul quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 1102 "A Vengeful Fate" npc 4451
 
 step Master Apothecary Faranell

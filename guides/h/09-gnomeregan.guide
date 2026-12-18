@@ -13,7 +13,7 @@ version 1
 
 step Nogg
   zone map 1454
-  tip In Orgrimmar. Pick up the Gnomeregan quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Orgrimmar. Pick up the Gnomeregan quests before you go in. Steps you have done or cannot take yet are left out by themselves.
   accept 2841 "Rig Wars" npc 3412
 
 step Sovik

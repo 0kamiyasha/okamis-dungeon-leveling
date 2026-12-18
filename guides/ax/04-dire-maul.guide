@@ -7,19 +7,27 @@ category Leveling
 kind dungeon
 folder Extra dungeons (Alliance)
 keywords dungeon, dungeon leveling, dire maul
-why Not on the main route. 6 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 60.
+why Not on the main route. 7 quests for the first run, then repeat clears to 60.
 version 1
 
 step Rabine Saturna
   zone map 1450
-  when available 5526
-  tip In Moonglade. Pick up the Dire Maul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 5526 "Shards of the Felvine" npc 11801
+  tip Quest chains first: the Dire Maul quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for Dire Maul: opens Shards of the Felvine.
+  accept 5527 -- Rabine Saturna
+
+step A Reliquary of Purity: Silithus
+  zone Silithus
+  collect 22201 quest 5527.1 -- Inside
 
 step Rabine Saturna
   zone map 1450
-  when onquest 5526
-  tip In Moonglade.
+  turnin 5527 -- Rabine Saturna
+
+step Rabine Saturna
+  zone map 1450
+  tip In Moonglade. Pick up the Dire Maul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 5526 "Shards of the Felvine" npc 11801
   turnin 5526 "Shards of the Felvine" npc 11801
 
 step Azj'Tordin
@@ -57,7 +65,7 @@ step Dire Maul: quest run
 
 step Dire Maul: farm to level 60
   tip East wing satyrs and the lasher garden are the easiest XP: lashers are non-elite and come in large groups.
-  tip About 15,500 XP per hour from kills at level 58 in a group of five (estimated from spawn counts, no rested XP). Expect around 45 hours of it.
+  tip About 15,500 XP per hour from kills at level 58 in a group of five (estimated from spawn counts, no rested XP). Expect around 44 hours of it.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 60
 

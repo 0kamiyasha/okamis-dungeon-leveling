@@ -7,7 +7,7 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Horde)
 keywords dungeon, dungeon leveling, stratholme
-why 6 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 60.
+why 7 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 60.
 version 1
 
 step Smokey LaRue
@@ -30,12 +30,6 @@ step Duke Nicholas Zverenhoff
   tip In Eastern Plaguelands.
   accept 5251 "The Archivist" npc 11039
 
-step Duke Nicholas Zverenhoff
-  zone map 1423
-  when available 5263
-  tip In Eastern Plaguelands.
-  accept 5263 "Above and Beyond" npc 11039
-
 step Caretaker Alen
   zone map 1423
   tip In Eastern Plaguelands.
@@ -56,7 +50,6 @@ step Stratholme: quest run
   complete 5214 "The Great Ezra Grimm" @26.6,10.6 map 1423 live
   complete 5243 "Houses of the Holy" @26.6,10.6 map 1423 live
   complete 5251 "The Archivist" @26.6,10.6 map 1423 live
-  complete 5263 "Above and Beyond" @26.6,10.6 map 1423 live
   complete 5282 "The Restless Souls" @26.6,10.6 map 1423 live
 
 step Egan
@@ -95,29 +88,48 @@ step Duke Nicholas Zverenhoff
   tip In Eastern Plaguelands.
   turnin 5251 "The Archivist" npc 11039
 
-step Duke Nicholas Zverenhoff
-  zone map 1423
-  when complete 5263
-  tip In Eastern Plaguelands.
-  turnin 5263 "Above and Beyond" npc 11039
-
 step Stratholme: second run
   zone map 1423
   tip The follow-up quests send you back in.
   enter "Stratholme" @26.6,10.6 map 1423 live
   complete 5213 "The Active Agent" @26.6,10.6 map 1423 live
+  accept 5262 "The Truth Comes Crashing Down" item 13250 optional
 
-step Stratholme: farm to level 60
-  tip The undead side streets come in large, weak packs: gather them and AoE. A fast group resets after Baron Rivendare.
-  tip About 18,000 XP per hour from kills at level 59 in a group of five (estimated from spawn counts, no rested XP). Expect around 7 hours of it.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
-  level 60
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  when onquest 5262
+  tip In Eastern Plaguelands.
+  turnin 5262 "The Truth Comes Crashing Down" npc 11039
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  when available 5263
+  tip In Eastern Plaguelands.
+  accept 5263 "Above and Beyond" npc 11039
 
 step Betina Bigglezink
   zone map 1423
   when complete 5213
   tip In Eastern Plaguelands.
   turnin 5213 "The Active Agent" npc 11035
+
+step Stratholme: third run
+  zone map 1423
+  tip The follow-up quests send you back in. Skip it if you did not get the quests that open it.
+  enter "Stratholme" @26.6,10.6 map 1423 live
+  complete 5263 "Above and Beyond" @26.6,10.6 map 1423 live
+
+step Stratholme: farm to level 60
+  tip The undead side streets come in large, weak packs: gather them and AoE. A fast group resets after Baron Rivendare.
+  tip About 18,000 XP per hour from kills at level 59 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 60
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  when complete 5263
+  tip In Eastern Plaguelands.
+  turnin 5263 "Above and Beyond" npc 11039
 
 step Level 60 check
   tip Keep clearing Stratholme until 60.

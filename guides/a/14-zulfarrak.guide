@@ -7,41 +7,61 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, zul'farrak
-why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 47.
+why 8 quests for the first run, then repeat clears to 47.
 next okamis-dungeon-leveling/a/15-maraudon
 version 1
 
-step Tabetha
-  zone map 1445
-  tip In Dustwallow Marsh. Pick up the Zul'Farrak quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 2846 "Tiara of the Deep" npc 6546
+step Gryphon Master Talonaxe
+  zone map 1424
+  tip Quest chains first: the Zul'Farrak quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 2988 -- Gryphon Master Talonaxe
 
-step Archmage Lan'dalock
-  zone map 1416
-  tip In Alterac Mountains.
-  accept 96770 "The Witch Doctor's Head" npc 20735
+step Witherbark Cages: The Hinterlands
+  zone The Hinterlands
+  interact 144066 quest 2988 -- First Witherbark Cage
+  interact 144067 quest 2988 -- Second Witherbark Cage
+  interact 144068 quest 2988 -- Third Witherbark Cage
+
+step Gryphon Master Talonaxe
+  zone map 1424
+  turnin 2988 -- Gryphon Master Talonaxe
+  accept 2989 -- Gryphon Master Talonaxe
+
+step The Altar of Zul: The Hinterlands
+  zone The Hinterlands
+  complete 2989 @49.0,68.7
+
+step Gryphon Master Talonaxe
+  zone map 1424
+  tip Chain for Zul'Farrak: opens Nekrum's Medallion.
+  turnin 2989 -- Gryphon Master Talonaxe
+  accept 2990 -- Gryphon Master Talonaxe
 
 step Thadius Grimshade
   zone map 1419
-  when available 2991
-  tip In Blasted Lands.
-  accept 2991 "Nekrum's Medallion" npc 8022
+  turnin 2990 -- Thadius Grimshade
 
 step Yeh'kinya
   zone map 1446
-  when available 3527
-  tip In Tanaris.
-  accept 3527 "The Prophecy of Mosh'aru" npc 8579
+  tip Chain for Zul'Farrak: opens The Prophecy of Mosh'aru.
+  accept 3520 -- Yeh'kinya
 
-step Wizzle Brassbolts
-  zone map 1441
-  tip In Thousand Needles.
-  accept 2770 "Gahz'rilla" npc 4453
+step Screecher Spirits: Feralas
+  zone map 1444
+  use 10699 "Yeh'kinya's Bramble" quest 3520.1 @46.3,46.7 map 1444
 
-step Tran'rek
+step Screecher Spirits: Feralas
+  zone Feralas
+  talk 8612 quest 3520
+
+step Yeh'kinya
   zone map 1446
-  tip In Tanaris.
-  accept 2865 "Scarab Shells" npc 7876
+  turnin 3520 -- Yeh'kinya
+
+step Yeh'kinya
+  zone map 1446
+  tip In Tanaris. Pick up the Zul'Farrak quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 3527 "The Prophecy of Mosh'aru" npc 8579
 
 step Chief Engineer Bilgewhizzle
   zone map 1446
@@ -52,6 +72,31 @@ step Trenton Lighthammer
   zone map 1446
   tip In Tanaris.
   accept 3042 "Troll Temper" npc 7804
+
+step Tran'rek
+  zone map 1446
+  tip In Tanaris.
+  accept 2865 "Scarab Shells" npc 7876
+
+step Wizzle Brassbolts
+  zone map 1441
+  tip In Thousand Needles.
+  accept 2770 "Gahz'rilla" npc 4453
+
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh.
+  accept 2846 "Tiara of the Deep" npc 6546
+
+step Archmage Lan'dalock
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96770 "The Witch Doctor's Head" npc 20735
+
+step Thadius Grimshade
+  zone map 1419
+  tip In Blasted Lands.
+  accept 2991 "Nekrum's Medallion" npc 8022
 
 step Zul'Farrak: quest run
   zone map 1446
@@ -69,7 +114,7 @@ step Zul'Farrak: quest run
 
 step Zul'Farrak: farm to level 47
   tip The stairs event and the graveyard are the fastest XP: both bring large groups of weak trolls to you. Scarabs around Antu'sul also count.
-  tip About 19,500 XP per full clear from kills at level 46 in a group of five (estimated from spawn counts, no rested XP). Expect around 8 more clears.
+  tip About 19,500 XP per full clear from kills at level 46 in a group of five (estimated from spawn counts, no rested XP). Expect around 7 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 47
 

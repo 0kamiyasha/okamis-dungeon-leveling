@@ -7,13 +7,59 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, scarlet monastery
-why 2 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 39.
+why 3 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 39.
 next okamis-dungeon-leveling/a/10-razorfen-downs
 version 1
 
+step Brother Anton
+  zone map 1442
+  tip Quest chains first: the Scarlet Monastery quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 261 -- Brother Anton
+
+step Down the Scarlet Path: Desolace
+  zone map 1443
+  kill 11561 quest 261 @58.3,90.2 map 1443 -- Undead Ravager
+
+step Brother Anton
+  zone map 1442
+  tip Chain for Scarlet Monastery: opens In the Name of the Light.
+  turnin 261 -- Brother Anton
+  accept 1052 -- Brother Anton
+
+step Raleigh the Devout
+  zone map 1424
+  turnin 1052 -- Raleigh the Devout
+
+step Ursyn Ghull
+  only Mage
+  zone map 1456
+  accept 1947 -- Ursyn Ghull
+
+step Tabetha
+  only Mage
+  zone map 1445
+  turnin 1947 -- Tabetha
+  accept 1949 -- Tabetha
+
+step Magus Tirth
+  only Mage
+  zone map 1441
+  tip Chain for Scarlet Monastery: opens Rituals of Power.
+  turnin 1949 -- Magus Tirth
+  accept 1950 -- Magus Tirth
+
+step Get the Scoop: Dustwallow Marsh
+  only Mage
+  zone Dustwallow Marsh
+  complete 1950 @79.6,75.6 -- "Plucky" Johnson
+
+step Magus Tirth
+  only Mage
+  zone map 1441
+  turnin 1950 -- Magus Tirth
+
 step Magus Tirth
   zone map 1441
-  when available 1951
   tip In Thousand Needles. Pick up the Scarlet Monastery quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 1951 "Rituals of Power" npc 6548 only Mage
 
@@ -24,7 +70,6 @@ step Librarian Mae Paledust
 
 step Raleigh the Devout
   zone map 1424
-  when available 1053
   tip In Hillsbrad Foothills.
   accept 1053 "In the Name of the Light" npc 3980
 
@@ -45,7 +90,7 @@ step Scarlet Monastery: quest run
 
 step Scarlet Monastery: farm to level 39
   tip The farm for these levels. Cathedral and Armory are packed with humanoids that pull in groups. Rotate the wings as you level: Graveyard and Library first, Armory and Cathedral from about 36.
-  tip About 21,500 XP per full clear from kills at level 36 in a group of five (kill speed from logged runs, no rested XP). Expect around 16 more clears.
+  tip About 21,500 XP per full clear from kills at level 36 in a group of five (kill speed from logged runs, no rested XP). Expect around 15 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 39
 

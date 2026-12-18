@@ -7,14 +7,37 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Horde)
 keywords dungeon, dungeon leveling, ragefire chasm
-why Starts at 13, the first level a dungeon pays. Below that, use a starting zone guide. 5 quests for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 17.
+why Starts at 13, the first level a dungeon pays. Below that, use a starting zone guide. 8 quests for the first run, then repeat clears to 17.
 next okamis-dungeon-leveling/h/02-ruins-of-lordaeron
 version 1
 
-step Varimathras
-  zone map 1458
-  tip In Undercity. Pick up the Ragefire Chasm quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 5725 "The Power to Destroy..." npc 2425
+step Thrall
+  zone map 1454
+  tip Quest chains first: the Ragefire Chasm quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 5726 -- Thrall
+
+step Hidden Enemies: Durotar
+  zone Durotar
+  collect 14544 quest 5726.1 -- Lieutenant's Insignia, from the same cultists; below ground
+
+step Thrall
+  zone map 1454
+  tip Chain for Ragefire Chasm: opens Hidden Enemies.
+  turnin 5726 -- Thrall
+  accept 5727 -- Thrall
+
+step Hidden Enemies: Orgrimmar
+  zone Orgrimmar
+  talk 3216 quest 5727 -- Neeru Fireblade
+
+step Thrall
+  zone map 1454
+  turnin 5727 -- Thrall
+
+step Thrall
+  zone map 1454
+  tip In Orgrimmar. Pick up the Ragefire Chasm quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 5728 "Hidden Enemies" npc 4949
 
 step Rahauro
   zone map 1456
@@ -22,11 +45,10 @@ step Rahauro
   accept 5723 "Testing an Enemy's Strength" npc 11833
   accept 5722 "Searching for the Lost Satchel" npc 11833
 
-step Thrall
-  zone map 1454
-  when available 5728
-  tip In Orgrimmar.
-  accept 5728 "Hidden Enemies" npc 4949
+step Varimathras
+  zone map 1458
+  tip In Undercity.
+  accept 5725 "The Power to Destroy..." npc 2425
 
 step Neeru Fireblade
   zone map 1454
@@ -47,7 +69,7 @@ step Ragefire Chasm: quest run
 
 step Ragefire Chasm: farm to level 17
   tip Troggs up to the first bridge, then the cultist caves, are the densest packs. Skip Bazzalan and Jergosh on repeat clears if your group is slow on them.
-  tip About 4,500 XP per full clear from kills at level 15 in a group of five (kill speed from logged runs, no rested XP). Expect around 9 more clears.
+  tip About 4,500 XP per full clear from kills at level 15 in a group of five (kill speed from logged runs, no rested XP). Expect around 8 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 17
 
@@ -59,7 +81,6 @@ step Thrall
 
 step Thrall
   zone map 1454
-  when available 5729
   tip In Orgrimmar.
   accept 5729 "Hidden Enemies" npc 4949
 
@@ -77,7 +98,6 @@ step Neeru Fireblade
 
 step Neeru Fireblade
   zone map 1454
-  when available 5730
   tip In Orgrimmar.
   accept 5730 "Hidden Enemies" npc 3216
 

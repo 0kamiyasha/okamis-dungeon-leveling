@@ -7,14 +7,57 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, blackrock spire
-why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 59.
+why 8 quests for the first run, then repeat clears to 59.
 next okamis-dungeon-leveling/a/21-stratholme
 version 1
 
 step Prospector Ironboot
   zone map 1446
-  when available 4788
-  tip In Tanaris. Pick up the Blackrock Spire quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip Quest chains first: the Blackrock Spire quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for Blackrock Spire: opens The Final Tablets.
+  accept 5065 -- Prospector Ironboot
+
+step The Lost Tablets of Mosh'aru
+  zone map 1423
+  collect 12411 quest 5065.1 -- Third Mosh'aru Tablet
+  collect 12412 quest 5065.2 -- Fourth Mosh'aru Tablet
+
+step Prospector Ironboot
+  zone map 1446
+  turnin 5065 -- Prospector Ironboot
+
+step Mayara Brightwing
+  zone map 1428
+  tip Chain for Blackrock Spire: opens Delivery to Ridgewell.
+  tip This part is a raid quest: it needs a raid group.
+  accept 4764 -- Mayara Brightwing
+
+step Doomrigger's Clasp
+  zone map 1427
+  collect 12352 @34.8,85.3 map 1427 live quest 4764.1 -- Doomrigger's Clasp, inside
+
+step Mayara Brightwing
+  zone map 1428
+  turnin 4764 -- Mayara Brightwing
+
+step Helendis Riverhorn
+  zone map 1428
+  tip In Burning Steppes. Pick up the Blackrock Spire quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 4701 "Put Her Down" npc 9562
+
+step Mayara Brightwing
+  zone map 1428
+  tip In Burning Steppes.
+  accept 4765 "Delivery to Ridgewell" npc 9565
+
+step Count Remington Ridgewell
+  zone map 1453
+  tip In Stormwind City.
+  turnin 4765 "Delivery to Ridgewell" npc 2285
+
+step Prospector Ironboot
+  zone map 1446
+  tip In Tanaris.
   accept 4788 "The Final Tablets" npc 10460
 
 step Kibler
@@ -23,23 +66,6 @@ step Kibler
   accept 4729 "Kibler's Exotic Pets" npc 10260
   turnin 4729 "Kibler's Exotic Pets" npc 10260
   accept 4862 "En-Ay-Es-Tee-Why" npc 10260
-
-step Helendis Riverhorn
-  zone map 1428
-  tip In Burning Steppes.
-  accept 4701 "Put Her Down" npc 9562
-
-step Mayara Brightwing
-  zone map 1428
-  when available 4765
-  tip In Burning Steppes.
-  accept 4765 "Delivery to Ridgewell" npc 9565
-
-step Count Remington Ridgewell
-  zone map 1453
-  when onquest 4765
-  tip In Stormwind City.
-  turnin 4765 "Delivery to Ridgewell" npc 2285
 
 step Blackrock Spire: quest run
   zone map 1427
@@ -59,7 +85,7 @@ step Blackrock Spire: quest run
 
 step Blackrock Spire: farm to level 59
   tip Ogre, troll and orc floors are packed back to back. The spider and worg wings die fastest.
-  tip About 18,000 XP per hour from kills at level 58 in a group of five (estimated from spawn counts, no rested XP). Expect around 16 hours of it.
+  tip About 18,000 XP per hour from kills at level 58 in a group of five (estimated from spawn counts, no rested XP). Expect around 15 hours of it.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 59
 

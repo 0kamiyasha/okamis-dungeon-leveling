@@ -7,24 +7,170 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Horde)
 keywords dungeon, dungeon leveling, blackrock depths
-why 8 quests for the first run, up to 9 more if you did the earlier quests or play the right class, then repeat clears to 56.
+why 17 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 56.
 next okamis-dungeon-leveling/h/20-blackmaw-hold
 version 1
 
-step Alaana Stormwalker
-  zone map 1412
-  tip In Mulgore. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 97197 "Fragment of the Firelands" npc 259119
+step Thunderheart
+  zone map 1418
+  tip Quest chains first: the Blackrock Depths quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for Blackrock Depths: opens Commander Gor'shak.
+  accept 3906 -- Thunderheart
+
+step Disharmony of Flame: Searing Gorge
+  zone map 1427
+  kill 9026 quest 3906 @25.4,80.1 map 1427
+
+step Thunderheart
+  zone map 1418
+  turnin 3906 -- Thunderheart
+
+step Velarok Windblade
+  zone map 1427
+  accept 3441 -- Velarok Windblade
+
+step Divine Retribution: Searing Gorge
+  zone map 1427
+  talk 8479 quest 3441 @39.1,39.0 map 1427
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3441 -- Velarok Windblade
+  accept 3442 -- Velarok Windblade
+
+step The Flawless Flame: Searing Gorge
+  zone Searing Gorge
+  collect 10511 quest 3442 npc 5854 -- Golem Oil
+  collect 10509 quest 3442 -- Heart of Flame
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3442 -- Velarok Windblade
+  accept 3443 -- Velarok Windblade
+
+step Forging the Shaft: Searing Gorge
+  zone Searing Gorge
+  collect 10551 quest 3443 npc 5840 -- Thorium Plated Dagger
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3443 -- Velarok Windblade
+  accept 3452 -- Velarok Windblade
+
+step The Flame's Casing: Searing Gorge
+  zone map 1427
+  collect 10552 quest 3452.1 @23.5,36.5 map 1427 group 3
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3452 -- Velarok Windblade
+  accept 3453 -- Velarok Windblade
+
+step The Torch of Retribution: Searing Gorge
+  zone map 1427
+  talk 8479 quest 3453 @39.1,39.0 map 1427
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3453 -- Velarok Windblade
+  accept 3454 -- Velarok Windblade
+
+step The Torch of Retribution
+  zone map 1427
+  turnin 3454
+
+step Velarok Windblade
+  zone map 1427
+  accept 3462 -- Velarok Windblade
+
+step Squire Maltrake
+  zone map 1427
+  turnin 3462 -- Squire Maltrake
+  accept 3463 -- Squire Maltrake
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.4 @33.3,54.5 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149032 quest 3463.4 @33.3,54.5 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.1 @35.7,60.7 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149025 quest 3463.1 @35.7,60.7 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.2 @44.0,60.9 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149030 quest 3463.2 @44.0,60.9 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.3 @50.1,54.8 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149031 quest 3463.3 @50.1,54.8 map 1427
+
+step Squire Maltrake
+  zone map 1427
+  turnin 3463 -- Squire Maltrake
+
+step Trinkets...
+  zone map 1427
+  accept 3481
+
+step Trinkets...
+  zone map 1427
+  turnin 3481
+
+step Cyrus Therepentous
+  zone map 1428
+  tip Chain for Blackrock Depths: opens A Taste of Flame.
+  accept 4022 -- Cyrus Therepentous
+
+step A Taste of Flame: Burning Steppes
+  zone Burning Steppes
+  collect 10575 quest 4022.1 -- Black Dragonflight Molt, from the hoard
+  talk 9459 quest 4022 @95.1,31.6 map 1428
+
+step Cyrus Therepentous
+  zone map 1428
+  turnin 4022 -- Cyrus Therepentous
+
+step Hierophant Theodora Mulvadania
+  zone map 1418
+  accept 4061 -- Hierophant Theodora Mulvadania
+
+step The Rise of the Machines: Burning Steppes
+  zone Burning Steppes
+  collect 11266 quest 4061.1 npc 7039
+
+step Hierophant Theodora Mulvadania
+  zone map 1418
+  tip Chain for Blackrock Depths: opens The Rise of the Machines.
+  turnin 4061 -- Hierophant Theodora Mulvadania
+  accept 4062 -- Hierophant Theodora Mulvadania
 
 step Lotwil Veriatus
   zone map 1418
-  when available 4063
-  tip In Badlands.
+  turnin 4062 -- Lotwil Veriatus
+
+step Lotwil Veriatus
+  zone map 1418
+  tip In Badlands. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 4063 "The Rise of the Machines" npc 2921
 
 step Galamav the Marksman
   zone map 1418
-  when available 3981
   tip In Badlands.
   accept 3981 "Commander Gor'shak" npc 9081
 
@@ -35,18 +181,12 @@ step WANTED
 
 step Shadowmage Vivian Lagrave
   zone map 1418
-  when available 7201
   tip In Badlands.
   accept 7201 "The Last Element" npc 9078
-
-step Shadowmage Vivian Lagrave
-  zone map 1418
-  tip In Badlands.
   accept 4134 "Lost Thunderbrew Recipe" npc 9078
 
 step Thunderheart
   zone map 1418
-  when available 3907
   tip In Badlands.
   accept 3907 "Disharmony of Fire" npc 9084
 
@@ -62,9 +202,13 @@ step Maxwort Uberglint
 
 step Cyrus Therepentous
   zone map 1428
-  when available 4024
   tip In Burning Steppes.
   accept 4024 "A Taste of Flame" npc 9459
+
+step Alaana Stormwalker
+  zone map 1412
+  tip In Mulgore.
+  accept 97197 "Fragment of the Firelands" npc 259119
 
 step Franclorn Forgewright
   zone map 1428
@@ -187,10 +331,11 @@ step Blackrock Depths: second run
   complete 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials" @26.8,72.6 map 1427 live
   complete 4003 "The Royal Rescue" @26.8,72.6 map 1427 live
   turnin 4003 "The Royal Rescue" @26.8,72.6 map 1427 live npc 8929
+  accept 4004 "The Princess Saved?" @26.8,72.6 map 1427 live npc 8929 optional
 
 step Blackrock Depths: farm to level 56
   tip The largest dungeon in the game, so you never run out of mobs. Farm the prison wing and the Ring of Law, then the Manufactory and Shadowforge City. Leave and reset when you reach the bar.
-  tip About 14,000 XP per hour from kills at level 54 in a group of five (estimated from spawn counts, no rested XP). Expect around 27 hours of it.
+  tip About 14,000 XP per hour from kills at level 54 in a group of five (estimated from spawn counts, no rested XP). Expect around 20 hours of it.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 56
 
@@ -223,6 +368,12 @@ step Muln Earthfury
   when available 97198
   tip In Mulgore.
   accept 97198 "Blackmaw Magic" npc 259118
+
+step Thrall
+  zone map 1454
+  when onquest 4004
+  tip In Orgrimmar.
+  turnin 4004 "The Princess Saved?" npc 4949
 
 step Level 56 check
   tip If you are short of 56 after the hand-ins, do another clear of Blackrock Depths. Otherwise train, repair and go on.

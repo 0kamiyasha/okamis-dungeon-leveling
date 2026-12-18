@@ -7,21 +7,225 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, blackrock depths
-why 6 quests for the first run, up to 8 more if you did the earlier quests or play the right class, then repeat clears to 56.
+why 14 quests for the first run, up to 4 more if you did the earlier quests or play the right class, then repeat clears to 56.
 next okamis-dungeon-leveling/a/19-blackmaw-hold
 version 1
 
-step King Magni Bronzebeard
+step Helendis Riverhorn
+  zone map 1428
+  tip Quest chains first: the Blackrock Depths quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 4182 -- Helendis Riverhorn
+
+step Dragonkin Menace: Burning Steppes
+  zone Burning Steppes
+  kill 7047 x15 quest 4182 -- Black Broodling
+  kill 7040 x10 quest 4182 -- Black Dragonspawn
+  kill 7044 quest 4182 -- Black Drake
+  kill 7041 x4 quest 4182 -- Black Wyrmkin
+
+step Helendis Riverhorn
+  zone map 1428
+  turnin 4182 -- Helendis Riverhorn
+  accept 4183 -- Helendis Riverhorn
+
+step Magistrate Solomon
+  zone map 1433
+  turnin 4183 -- Magistrate Solomon
+  accept 4184 -- Magistrate Solomon
+
+step Highlord Bolvar Fordragon
+  zone map 1453
+  turnin 4184 -- Highlord Bolvar Fordragon
+  accept 4185 -- Highlord Bolvar Fordragon
+
+step The True Masters: Stormwind City
+  zone Stormwind City
+  talk 1749 quest 4185 "Speak with Lady Katrana Prestor"
+
+step Highlord Bolvar Fordragon
+  zone map 1453
+  turnin 4185 -- Highlord Bolvar Fordragon
+  accept 4186 -- Highlord Bolvar Fordragon
+
+step Magistrate Solomon
+  zone map 1433
+  turnin 4186 -- Magistrate Solomon
+  accept 4223 -- Magistrate Solomon
+
+step Marshal Maxwell
+  zone map 1428
+  tip Chain for Blackrock Depths: opens Marshal Windsor.
+  turnin 4223 -- Marshal Maxwell
+  accept 4224 -- Marshal Maxwell
+
+step The True Masters
+  zone map 1428
+  talk 9563 quest 4224 -- Ragged John
+
+step Marshal Maxwell
+  zone map 1428
+  turnin 4224 -- Marshal Maxwell
+
+step Jalinda Sprig
+  zone map 1428
+  tip Chain for Blackrock Depths: opens Incendius!.
+  accept 4262 -- Jalinda Sprig
+
+step Overmaster Pyron: Searing Gorge
+  zone Searing Gorge
+  kill 9026 quest 4262 -- Overmaster Pyron
+
+step Jalinda Sprig
+  zone map 1428
+  turnin 4262 -- Jalinda Sprig
+
+step Velarok Windblade
+  zone map 1427
+  accept 3441 -- Velarok Windblade
+
+step Divine Retribution: Searing Gorge
+  zone map 1427
+  talk 8479 quest 3441 @39.1,39.0 map 1427
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3441 -- Velarok Windblade
+  accept 3442 -- Velarok Windblade
+
+step The Flawless Flame: Searing Gorge
+  zone Searing Gorge
+  collect 10511 quest 3442 npc 5854 -- Golem Oil
+  collect 10509 quest 3442 -- Heart of Flame
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3442 -- Velarok Windblade
+  accept 3443 -- Velarok Windblade
+
+step Forging the Shaft: Searing Gorge
+  zone Searing Gorge
+  collect 10551 quest 3443 npc 5840 -- Thorium Plated Dagger
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3443 -- Velarok Windblade
+  accept 3452 -- Velarok Windblade
+
+step The Flame's Casing: Searing Gorge
+  zone map 1427
+  collect 10552 quest 3452.1 @23.5,36.5 map 1427 group 3
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3452 -- Velarok Windblade
+  accept 3453 -- Velarok Windblade
+
+step The Torch of Retribution: Searing Gorge
+  zone map 1427
+  talk 8479 quest 3453 @39.1,39.0 map 1427
+
+step Velarok Windblade
+  zone map 1427
+  turnin 3453 -- Velarok Windblade
+  accept 3454 -- Velarok Windblade
+
+step The Torch of Retribution
+  zone map 1427
+  turnin 3454
+
+step Velarok Windblade
+  zone map 1427
+  accept 3462 -- Velarok Windblade
+
+step Squire Maltrake
+  zone map 1427
+  turnin 3462 -- Squire Maltrake
+  accept 3463 -- Squire Maltrake
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.4 @33.3,54.5 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149032 quest 3463.4 @33.3,54.5 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.1 @35.7,60.7 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149025 quest 3463.1 @35.7,60.7 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.2 @44.0,60.9 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149030 quest 3463.2 @44.0,60.9 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  use 10515 quest 3463.3 @50.1,54.8 map 1427
+
+step Set Them Ablaze!: Searing Gorge
+  zone map 1427
+  interact 149031 quest 3463.3 @50.1,54.8 map 1427
+
+step Squire Maltrake
+  zone map 1427
+  turnin 3463 -- Squire Maltrake
+
+step Trinkets...
+  zone map 1427
+  accept 3481
+
+step Trinkets...
+  zone map 1427
+  turnin 3481
+
+step Cyrus Therepentous
+  zone map 1428
+  tip Chain for Blackrock Depths: opens A Taste of Flame.
+  accept 4022 -- Cyrus Therepentous
+
+step A Taste of Flame: Burning Steppes
+  zone Burning Steppes
+  collect 10575 quest 4022.1 -- Black Dragonflight Molt, from the hoard
+  talk 9459 quest 4022 @95.1,31.6 map 1428
+
+step Cyrus Therepentous
+  zone map 1428
+  turnin 4022 -- Cyrus Therepentous
+
+step Royal Historian Archesonus
   zone map 1455
-  when available 4341
-  tip In Ironforge. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 4341 "Kharan Mighthammer" npc 2784
+  accept 3702 -- Royal Historian Archesonus
+
+step The Smoldering Ruins of Thaurissan: Ironforge
+  zone Ironforge
+  talk 8879 quest 3702
+
+step Royal Historian Archesonus
+  zone map 1455
+  tip Chain for Blackrock Depths: opens Kharan Mighthammer.
+  turnin 3702 -- Royal Historian Archesonus
+  accept 3701 -- Royal Historian Archesonus
+
+step The Smoldering Ruins of Thaurissan: Burning Steppes
+  zone Burning Steppes
+  interact 153556 quest 3701.1 -- Thaurissan Relic
+
+step Royal Historian Archesonus
+  zone map 1455
+  turnin 3701 -- Royal Historian Archesonus
 
 step King Magni Bronzebeard
   zone map 1455
-  when available 4362
-  tip In Ironforge.
-  accept 4362 "The Fate of the Kingdom" npc 2784
+  tip In Ironforge. Pick up the Blackrock Depths quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 4341 "Kharan Mighthammer" npc 2784
 
 step Ragnar Thunderbrew
   zone map 1426
@@ -40,7 +244,6 @@ step Yuka Screwspigot
 
 step Cyrus Therepentous
   zone map 1428
-  when available 4024
   tip In Burning Steppes.
   accept 4024 "A Taste of Flame" npc 9459
 
@@ -51,13 +254,11 @@ step Oralius
 
 step Marshal Maxwell
   zone map 1428
-  when available 4241
   tip In Burning Steppes.
   accept 4241 "Marshal Windsor" npc 9560
 
 step Jalinda Sprig
   zone map 1428
-  when available 4263
   tip In Burning Steppes.
   accept 4263 "Incendius!" npc 9561
 
@@ -88,19 +289,11 @@ step Blackrock Depths: quest run
   complete 4342 "Kharan's Tale" @26.8,72.6 map 1427 live optional
   turnin 4342 "Kharan's Tale" @26.8,72.6 map 1427 live npc 9021 optional
   accept 4361 "The Bearer of Bad News" @26.8,72.6 map 1427 live npc 9021 optional
-  complete 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live
-  turnin 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live npc 8929
-
-step Blackrock Depths: farm to level 56
-  tip The largest dungeon in the game, so you never run out of mobs. Farm the prison wing and the Ring of Law, then the Manufactory and Shadowforge City. Leave and reset when you reach the bar.
-  tip About 14,000 XP per hour from kills at level 54 in a group of five (estimated from spawn counts, no rested XP). Expect around 29 hours of it.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
-  level 56
 
 step Ragnar Thunderbrew
   zone map 1426
   when complete 4126
-  tip In Dun Morogh. Some stops also give quests for the next dungeons.
+  tip In Dun Morogh.
   turnin 4126 "Hurley Blackbreath" npc 1267
 
 step King Magni Bronzebeard
@@ -109,17 +302,17 @@ step King Magni Bronzebeard
   tip In Ironforge.
   turnin 4361 "The Bearer of Bad News" npc 2784
 
+step King Magni Bronzebeard
+  zone map 1455
+  when available 4362
+  tip In Ironforge.
+  accept 4362 "The Fate of the Kingdom" npc 2784
+
 step Maxwort Uberglint
   zone map 1428
   when complete 4123
   tip In Burning Steppes.
   turnin 4123 "The Heart of the Mountain" npc 9536
-
-step Kibler
-  zone map 1418
-  when available 4862
-  tip In Badlands.
-  accept 4862 "En-Ay-Es-Tee-Why" npc 10260
 
 step Yuka Screwspigot
   zone map 1418
@@ -133,17 +326,11 @@ step Cyrus Therepentous
   tip In Burning Steppes.
   turnin 4024 "A Taste of Flame" npc 9459
 
-step Helendis Riverhorn
+step Oralius
   zone map 1428
-  when available 4701
+  when complete 4286
   tip In Burning Steppes.
-  accept 4701 "Put Her Down" npc 9562
-
-step Jalinda Sprig
-  zone map 1428
-  when complete 4263
-  tip In Burning Steppes.
-  turnin 4263 "Incendius!" npc 9561
+  turnin 4286 "The Good Stuff" npc 9177
 
 step Marshal Maxwell
   zone map 1428
@@ -151,11 +338,56 @@ step Marshal Maxwell
   tip In Burning Steppes.
   turnin 4242 "Abandoned Hope" npc 9560
 
-step Oralius
+step Jalinda Sprig
   zone map 1428
-  when complete 4286
+  when complete 4263
   tip In Burning Steppes.
-  turnin 4286 "The Good Stuff" npc 9177
+  turnin 4263 "Incendius!" npc 9561
+
+step Blackrock Depths: second run
+  zone map 1427
+  tip The follow-up quests send you back in.
+  enter "Blackrock Depths" @26.8,72.6 map 1427 live
+  accept 4264 "A Crumpled Up Note" item 11446 optional
+  turnin 4264 "A Crumpled Up Note" @26.8,72.6 map 1427 live npc 9023
+  accept 4282 "A Shred of Hope" @26.8,72.6 map 1427 live npc 9023 optional
+  complete 4282 "A Shred of Hope" @26.8,72.6 map 1427 live
+  turnin 4282 "A Shred of Hope" @26.8,72.6 map 1427 live npc 9023
+  accept 4322 "Jail Break!" @26.8,72.6 map 1427 live npc 9023 optional
+  complete 4322 "Jail Break!" @26.8,72.6 map 1427 live
+  complete 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live
+  turnin 4362 "The Fate of the Kingdom" @26.8,72.6 map 1427 live npc 8929
+  accept 4363 "The Princess's Surprise" @26.8,72.6 map 1427 live npc 8929 optional
+
+step Blackrock Depths: farm to level 56
+  tip The largest dungeon in the game, so you never run out of mobs. Farm the prison wing and the Ring of Law, then the Manufactory and Shadowforge City. Leave and reset when you reach the bar.
+  tip About 14,000 XP per hour from kills at level 54 in a group of five (estimated from spawn counts, no rested XP). Expect around 23 hours of it.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 56
+
+step King Magni Bronzebeard
+  zone map 1455
+  when onquest 4363
+  tip In Ironforge. Some stops also give quests for the next dungeons.
+  turnin 4363 "The Princess's Surprise" npc 2784
+
+step Kibler
+  zone map 1418
+  when available 4862
+  tip In Badlands.
+  accept 4862 "En-Ay-Es-Tee-Why" npc 10260
+
+step Marshal Maxwell
+  zone map 1428
+  when complete 4322
+  tip In Burning Steppes.
+  turnin 4322 "Jail Break!" npc 9560
+
+step Helendis Riverhorn
+  zone map 1428
+  when available 4701
+  tip In Burning Steppes.
+  accept 4701 "Put Her Down" npc 9562
 
 step Level 56 check
   tip If you are short of 56 after the hand-ins, do another clear of Blackrock Depths. Otherwise train, repair and go on.

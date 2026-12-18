@@ -7,41 +7,58 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, stormwind stockade
-why 4 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 26.
+why 6 quests for the first run, then repeat clears to 26.
 next okamis-dungeon-leveling/a/05-blackfathom-deeps
 version 1
 
-step Warden Thelwater
-  zone map 1453
-  tip In Stormwind City. Pick up the Stormwind Stockade quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 387 "Quell the Uprising" npc 1719
+step Motley Garmason
+  zone map 1437
+  tip Quest chains first: the Stormwind Stockade quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for Stormwind Stockade: opens The Fury Runs Deep.
+  accept 303 -- Motley Garmason
 
-step Warden Thelwater
-  zone map 1453
-  when available 391
-  tip In Stormwind City.
-  accept 391 "The Stockade Riots" npc 1719
+step The Dark Iron War: Wetlands
+  zone Wetlands
+  kill 1051 quest 303 -- Dark Iron Dwarf
+  kill 1053 quest 303 -- Dark Iron Tunneler
+  kill 1052 quest 303 -- Dark Iron Saboteur
+  kill 1054 quest 303 -- Dark Iron Demolitionist
 
-step Nikova Raskol
-  zone map 1453
-  tip In Stormwind City.
-  accept 388 "The Color of Blood" npc 1721
+step Motley Garmason
+  zone map 1437
+  turnin 303 -- Motley Garmason
 
-step Councilman Millstipe
-  zone map 1431
-  tip In Duskwood.
-  accept 377 "Crime and Punishment" npc 270
+step Motley Garmason
+  zone map 1437
+  tip In Wetlands. Pick up the Stormwind Stockade quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 378 "The Fury Runs Deep" npc 1074
 
 step Guard Berton
   zone map 1433
   tip In Redridge Mountains.
   accept 386 "What Comes Around..." npc 859
 
-step Motley Garmason
-  zone map 1437
-  when available 378
-  tip In Wetlands.
-  accept 378 "The Fury Runs Deep" npc 1074
+step Councilman Millstipe
+  zone map 1431
+  tip In Duskwood.
+  accept 377 "Crime and Punishment" npc 270
+
+step Nikova Raskol
+  zone map 1453
+  tip In Stormwind City.
+  accept 388 "The Color of Blood" npc 1721
+
+step Baros Alexston
+  zone map 1453
+  tip In Stormwind City.
+  accept 389 "Bazil Thredd" npc 1646
+
+step Warden Thelwater
+  zone map 1453
+  tip In Stormwind City.
+  turnin 389 "Bazil Thredd" npc 1719
+  accept 387 "Quell the Uprising" npc 1719
+  accept 391 "The Stockade Riots" npc 1719
 
 step Stormwind Stockade: quest run
   zone map 1453
@@ -57,7 +74,7 @@ step Stormwind Stockade: quest run
 
 step Stormwind Stockade: farm to level 26
   tip The densest dungeon in this bracket and it sits inside Stormwind: pull whole cells, clear to Thredd, walk out, reset.
-  tip About 5,500 XP per full clear from kills at level 25 in a group of five (estimated from spawn counts, no rested XP). Expect around 8 more clears.
+  tip About 5,500 XP per full clear from kills at level 25 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 26
 

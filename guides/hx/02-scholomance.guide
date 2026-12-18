@@ -7,42 +7,82 @@ category Leveling
 kind dungeon
 folder Extra dungeons (Horde)
 keywords dungeon, dungeon leveling, scholomance
-why Not on the main route. 4 quests for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 60.
+why Not on the main route. 8 quests for the first run, then repeat clears to 60.
 version 1
+
+step Tinkee Steamboil
+  zone map 1428
+  tip Quest chains first: the Scholomance quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 4726 -- Tinkee Steamboil
+
+step Broodling Essence: Burning Steppes
+  zone Burning Steppes
+  collect 12283 quest 4726.1
+  use 12284 quest 4726.1 @81.0,28.0 map 1428
+
+step Tinkee Steamboil
+  zone map 1428
+  turnin 4726 -- Tinkee Steamboil
+  accept 4808 -- Tinkee Steamboil
+
+step Felnok Steelspring
+  zone map 1452
+  turnin 4808 -- Felnok Steelspring
+  accept 4809 -- Felnok Steelspring
+
+step Chillwind Horns: Winterspring
+  zone Winterspring
+  collect 12444 quest 4809.1 -- Uncracked Chillwind Horn
+
+step Felnok Steelspring
+  zone map 1452
+  turnin 4809 -- Felnok Steelspring
+  accept 4810 -- Felnok Steelspring
+
+step Tinkee Steamboil
+  zone map 1428
+  tip This part is a raid quest: it needs a raid group.
+  turnin 4810 -- Tinkee Steamboil
+  accept 4734 -- Tinkee Steamboil
+
+step Egg Freezing
+  complete 4734 -- Rookery Egg
+
+step Tinkee Steamboil
+  zone map 1428
+  tip This part is a raid quest: it needs a raid group.
+  turnin 4734 -- Tinkee Steamboil
+  accept 4735 -- Tinkee Steamboil
+
+step Egg Collection
+  complete 4735 -- Rookery Egg
+
+step Tinkee Steamboil
+  zone map 1428
+  tip Chain for Scholomance: opens Betina Bigglezink.
+  turnin 4735 -- Tinkee Steamboil
+  accept 5522 -- Tinkee Steamboil
 
 step Leonid Barthalomew the Revered
   zone map 1423
-  when available 5531
+  turnin 5522 -- Leonid Barthalomew the Revered
+
+step Leonid Barthalomew the Revered
+  zone map 1423
   tip In Eastern Plaguelands. Pick up the Scholomance quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 5531 "Betina Bigglezink" npc 11036
 
 step Betina Bigglezink
   zone map 1423
-  when onquest 5531
   tip In Eastern Plaguelands.
   turnin 5531 "Betina Bigglezink" npc 11035
-
-step Betina Bigglezink
-  zone map 1423
-  when available 4771
-  tip In Eastern Plaguelands.
-  accept 4771 "Dawn's Gambit" npc 11035
-
-step Betina Bigglezink
-  zone map 1423
-  tip In Eastern Plaguelands.
   accept 5529 "Plagued Hatchlings" npc 11035
+  accept 4771 "Dawn's Gambit" npc 11035
 
 step Alexi Barov
   zone map 1420
   tip In Tirisfal Glades.
   accept 5341 "Barov Family Fortune" npc 11022
-
-step Magistrate Marduke
-  zone map 1422
-  when available 5466
-  tip In Western Plaguelands.
-  accept 5466 "The Lich, Ras Frostwhisper" npc 11286
 
 step Eva Sarkhoff
   zone map 1422
@@ -58,7 +98,6 @@ step Scholomance: quest run
   complete 4771 "Dawn's Gambit" @69.9,74 map 1422 live
   complete 5341 "Barov Family Fortune" @69.9,74 map 1422 live
   complete 5382 "Doctor Theolen Krastinov, the Butcher" @69.9,74 map 1422 live
-  complete 5466 "The Lich, Ras Frostwhisper" @69.9,74 map 1422 live
 
 step Eva Sarkhoff
   zone map 1422
@@ -71,12 +110,6 @@ step Eva Sarkhoff
   when available 5515
   tip In Western Plaguelands.
   accept 5515 "Krastinov's Bag of Horrors" npc 11216
-
-step Magistrate Marduke
-  zone map 1422
-  when complete 5466
-  tip In Western Plaguelands.
-  turnin 5466 "The Lich, Ras Frostwhisper" npc 11286
 
 step Alexi Barov
   zone map 1420
@@ -102,17 +135,87 @@ step Scholomance: second run
   enter "Scholomance" @69.9,74 map 1422 live
   complete 5515 "Krastinov's Bag of Horrors" @69.9,74 map 1422 live
 
-step Scholomance: farm to level 60
-  tip By far the tightest spawns in our data: the first hall and the ossuary hold dozens of weak undead. Best with strong AoE and fear resistance.
-  tip About 26,500 XP per full clear from kills at level 59 in a group of five (estimated from spawn counts, no rested XP). Expect around 14 more clears.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
-  level 60
-
 step Eva Sarkhoff
   zone map 1422
   when complete 5515
   tip In Western Plaguelands.
   turnin 5515 "Krastinov's Bag of Horrors" npc 11216
+
+step Eva Sarkhoff
+  zone map 1422
+  when available 5384
+  tip In Western Plaguelands.
+  accept 5384 "Kirtonos the Herald" npc 11216
+
+step Scholomance: third run
+  zone map 1422
+  tip The follow-up quests send you back in. Skip it if you did not get the quests that open it.
+  enter "Scholomance" @69.9,74 map 1422 live
+  complete 5384 "Kirtonos the Herald" @69.9,74 map 1422 live -- Eva's Blood of Innocents calls him: use it at the brazier on the balcony inside Scholomance.
+
+step Eva Sarkhoff
+  zone map 1422
+  when complete 5384
+  tip In Western Plaguelands.
+  turnin 5384 "Kirtonos the Herald" npc 11216
+
+step Magistrate Marduke
+  zone map 1422
+  tip Quest chain for the fourth run: these open more Scholomance quests. Steps you have already done drop away by themselves.
+  accept 5461 -- Magistrate Marduke
+
+step The Human, Ras Frostwhisper
+  zone map 1417
+  collect 13585 quest 5461.1 -- Keepsake of Remembrance
+
+step Magistrate Marduke
+  zone map 1422
+  turnin 5461 -- Magistrate Marduke
+  accept 5462 -- Magistrate Marduke
+
+step Leonid Barthalomew the Revered
+  zone map 1423
+  turnin 5462 -- Leonid Barthalomew the Revered
+  accept 5463 -- Leonid Barthalomew the Revered
+
+step Menethil's Gift: Stratholme
+  tip Inside Stratholme, on the Scourge side (service entrance).
+  enter "Stratholme" @26.6,10.6 map 1423 live
+  turnin 5463 @26.6,10.6 map 1423 live object 176631
+  accept 5464 @26.6,10.6 map 1423 live object 176631
+
+step Leonid Barthalomew the Revered
+  zone map 1423
+  tip Chain for Scholomance: opens The Lich, Ras Frostwhisper.
+  turnin 5464 -- Leonid Barthalomew the Revered
+  accept 5465 -- Leonid Barthalomew the Revered
+
+step Magistrate Marduke
+  zone map 1422
+  turnin 5465 -- Magistrate Marduke
+
+step Quests for the fourth run
+  zone map 1422
+  tip Take them before you go back in.
+  accept 5466 "The Lich, Ras Frostwhisper" npc 11286
+
+step Scholomance: fourth run
+  zone map 1422
+  tip The follow-up quests send you back in. Skip it if you did not get the quests that open it.
+  enter "Scholomance" @69.9,74 map 1422 live
+  complete 5466 "The Lich, Ras Frostwhisper" @69.9,74 map 1422 live
+
+step Scholomance: farm to level 60
+  tip By far the tightest spawns in our data: the first hall and the ossuary hold dozens of weak undead. Best with strong AoE and fear resistance.
+  tip About 26,500 XP per full clear from kills at level 59 in a group of five (estimated from spawn counts, no rested XP). Expect around 13 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 60
+
+step Magistrate Marduke
+  zone map 1422
+  when complete 5466
+  tip In Western Plaguelands.
+  turnin 5466 "The Lich, Ras Frostwhisper" npc 11286
 
 step Level 60 check
   tip Keep clearing Scholomance until 60.

@@ -7,13 +7,27 @@ category Leveling
 kind dungeon
 folder Extra dungeons (Alliance)
 keywords dungeon, dungeon leveling, razorfen kraul
-why Not on the main route. 3 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 32.
+why Not on the main route. 4 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 32.
 next okamis-dungeon-leveling/a/08-city-of-dalaran
 version 1
 
+step Lonebrow's Journal
+  tip Quest chains first: the Razorfen Kraul quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for Razorfen Kraul: opens The Crone of the Kraul.
+  accept 1100 item 5791 -- Henrig Lonebrow's Journal: right-click it
+
+step Falfindel Waywarder
+  zone map 1444
+  turnin 1100 -- Falfindel Waywarder
+
+step Falfindel Waywarder
+  zone map 1444
+  tip In Feralas. Pick up the Razorfen Kraul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 1101 "The Crone of the Kraul" npc 4048
+
 step Eldrun Stormbreaker
   zone map 1455
-  tip In Ironforge. Pick up the Razorfen Kraul quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Ironforge.
   accept 94789 "Call of Air" npc 258098 only Shaman
 
 step Veyric Thunderhame
@@ -26,12 +40,6 @@ step Mebok Mizzyrix
   zone map 1413
   tip In The Barrens.
   accept 1221 "Blueleaf Tubers" npc 3446 -- Also take the crate, the command stick and the manual beside Mebok.
-
-step Falfindel Waywarder
-  zone map 1444
-  when available 1101
-  tip In Feralas.
-  accept 1101 "The Crone of the Kraul" npc 4048
 
 step Razorfen Kraul: quest run
   zone map 1413
@@ -49,7 +57,7 @@ step Razorfen Kraul: quest run
 
 step Razorfen Kraul: farm to level 32
   tip Quilboar camps between Ramtusk and Charlga are the best packs. Healers with totems die first.
-  tip About 9,500 XP per full clear from kills at level 31 in a group of five (estimated from spawn counts, no rested XP). Expect around 8 more clears.
+  tip About 9,500 XP per full clear from kills at level 31 in a group of five (estimated from spawn counts, no rested XP). Expect around 7 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 32
 

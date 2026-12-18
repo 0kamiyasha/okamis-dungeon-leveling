@@ -7,14 +7,110 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, blackmaw hold
-why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 57.
+why 8 quests for the first run, then repeat clears to 57.
 next okamis-dungeon-leveling/a/20-blackrock-spire
 version 1
 
-step Archmage Timear
-  zone map 1416
-  tip In Alterac Mountains. Pick up the Blackmaw Hold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 97173 "Blackmaw Magic" npc 31439
+step Ekkal
+  zone map 1447
+  tip Quest chains first: the Blackmaw Hold quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 86746 -- Ekkal
+
+step The Legashi Threat: Azshara
+  zone map 1447
+  kill 6200 quest 86746 @52.1,18.7 map 1447
+
+step The Legashi Threat: Azshara
+  zone map 1447
+  kill 6201 quest 86746 @52.1,19.1 map 1447
+
+step The Legashi Threat: Azshara
+  zone map 1447
+  kill 6202 quest 86746 @51.3,17.5 map 1447
+
+step Ekkal
+  zone map 1447
+  turnin 86746 -- Ekkal
+  accept 86752 -- Ekkal
+
+step Gatekeeper Rageroar
+  zone map 1447
+  turnin 86752 -- Gatekeeper Rageroar
+  accept 86791 -- Gatekeeper Rageroar
+
+step Korsa
+  zone map 1447
+  turnin 86791 -- Korsa
+  accept 86777 -- Korsa
+
+step Master Feardred: Azshara
+  zone Azshara
+  collect 235334 quest 86777.1 -- Feardred's Amulet
+
+step Korsa
+  zone map 1447
+  turnin 86777 -- Korsa
+  accept 86792 -- Korsa
+
+step Thinning Their Forces: Azshara
+  zone Azshara
+  kill 236874 quest 86792 -- Legashi Hellraiser
+  kill 236867 quest 86792 -- Legashi Soulstealer
+  kill 236876 quest 86792 -- Legashi Blackguard
+
+step Korsa
+  zone map 1447
+  turnin 86792 -- Korsa
+  accept 86797 -- Korsa
+
+step Gatekeeper Rageroar
+  zone map 1447
+  turnin 86797 -- Gatekeeper Rageroar
+  accept 86798 -- Gatekeeper Rageroar
+
+step Gorn One Eye
+  zone map 1448
+  turnin 86798 -- Gorn One Eye
+  accept 87346 -- Gorn One Eye
+
+step Chieftain Bloodmaw: Felwood
+  zone map 1448
+  collect 236631 quest 87346.1 @62.75,7.74 map 1448 -- Bloodmaw's Basher
+
+step Gorn One Eye
+  zone map 1448
+  tip Chain for Blackmaw Hold: opens Blackmaw Reclamation.
+  turnin 87346 -- Gorn One Eye
+  accept 86814 -- Gorn One Eye
+
+step Blackmaw Counter-Offensive: Azshara
+  zone Azshara
+  use 235518 quest 86814.1 @66.58,18.6 -- Timbermaw War Banner: where players' recordings saw the objective done
+  kill 235892 quest 86814 -- Prince Halanox
+
+step Gatekeeper Rageroar
+  zone map 1447
+  turnin 86814 -- Gatekeeper Rageroar
+
+step Gatekeeper Rageroar
+  zone map 1447
+  tip In Azshara. Pick up the Blackmaw Hold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 92065 "Blackmaw Reclamation" npc 236573
+
+step Lorekeeper Nok
+  zone map 1447
+  tip In Azshara.
+  accept 92066 "The Twin Bears" npc 249853
+
+step Ekkal
+  zone map 1447
+  tip In Azshara.
+  accept 97327 "Blackmaw Pouches" npc 235903
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  accept 92069 "Claws That Rend, Tusks that Gore" npc 8405
 
 step Commander Truesong
   zone map 1447
@@ -27,32 +123,10 @@ step Mathrengyl Bearwalker
   turnin 92345 "Beneath Nordrassil" npc 4217
   accept 92344 "Get to the Roots of It" npc 4217
 
-step Ogtinc
-  zone map 1447
-  tip In Azshara.
-  accept 92069 "Claws That Rend, Tusks that Gore" npc 8405
-
-step Ekkal
-  zone map 1447
-  when available 96246
-  tip In Azshara.
-  accept 96246 "Blackmaw Pouches" npc 235903
-
-step Ekkal
-  zone map 1447
-  tip In Azshara.
-  accept 97327 "Blackmaw Pouches" npc 235903
-
-step Gatekeeper Rageroar
-  zone map 1447
-  when available 92065
-  tip In Azshara.
-  accept 92065 "Blackmaw Reclamation" npc 236573
-
-step Lorekeeper Nok
-  zone map 1447
-  tip In Azshara.
-  accept 92066 "The Twin Bears" npc 249853
+step Archmage Timear
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 97173 "Blackmaw Magic" npc 31439
 
 step Blackmaw Hold: quest run
   zone map 1447
@@ -67,13 +141,6 @@ step Blackmaw Hold: quest run
   complete 97173 "Blackmaw Magic" @35,23.5 map 1447 live
   complete 92065 "Blackmaw Reclamation" @35,23.5 map 1447 live
   complete 97327 "Blackmaw Pouches" @35,23.5 map 1447 live
-  complete 96246 "Blackmaw Pouches" @35,23.5 map 1447 live
-
-step Blackmaw Hold: farm to level 57
-  tip Furbolg camps in the burrow stand close together and pull in groups.
-  tip About 17,500 XP per full clear from kills at level 56 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 more clears.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
-  level 57
 
 step Lorekeeper Nok
   zone map 1447
@@ -101,9 +168,9 @@ step Ekkal
 
 step Ekkal
   zone map 1447
-  when complete 96246
+  when available 96246
   tip In Azshara.
-  turnin 96246 "Blackmaw Pouches" npc 235903
+  accept 96246 "Blackmaw Pouches" npc 235903
 
 step Ogtinc
   zone map 1447
@@ -122,6 +189,24 @@ step Archmage Timear
   when complete 97173
   tip In Alterac Mountains.
   turnin 97173 "Blackmaw Magic" npc 31439
+
+step Blackmaw Hold: second run
+  zone map 1447
+  tip The follow-up quests send you back in.
+  enter "Blackmaw Hold" @35,23.5 map 1447 live
+  complete 96246 "Blackmaw Pouches" @35,23.5 map 1447 live
+
+step Blackmaw Hold: farm to level 57
+  tip Furbolg camps in the burrow stand close together and pull in groups.
+  tip About 17,500 XP per full clear from kills at level 56 in a group of five (estimated from spawn counts, no rested XP). Expect around 5 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 57
+
+step Ekkal
+  zone map 1447
+  when complete 96246
+  tip In Azshara.
+  turnin 96246 "Blackmaw Pouches" npc 235903
 
 step Level 57 check
   tip If you are short of 57 after the hand-ins, do another clear of Blackmaw Hold. Otherwise train, repair and go on.

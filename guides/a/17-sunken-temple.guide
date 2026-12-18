@@ -7,14 +7,385 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, sunken temple
-why 2 quests for the first run, up to 13 more if you did the earlier quests or play the right class, then repeat clears to 53.
+why 7 quests for the first run, up to 8 more if you did the earlier quests or play the right class, then repeat clears to 53.
 next okamis-dungeon-leveling/a/18-blackrock-depths
 version 1
 
+step Brohann Caskbelly
+  zone map 1453
+  tip Quest chains first: the Sunken Temple quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 1448 -- Brohann Caskbelly
+
+step In Search of The Temple: Swamp of Sorrows
+  zone Swamp of Sorrows
+  complete 1448 @70.2,45.2
+
+step Brohann Caskbelly
+  zone map 1453
+  turnin 1448 -- Brohann Caskbelly
+  accept 1449 -- Brohann Caskbelly
+
+step Falstad Wildhammer
+  zone map 1424
+  turnin 1449 -- Falstad Wildhammer
+  accept 1450 -- Falstad Wildhammer
+
+step Gryphon Master Talonaxe
+  zone map 1424
+  turnin 1450 -- Gryphon Master Talonaxe
+  accept 1451 -- Gryphon Master Talonaxe
+
+step Rhapsody Shindigger
+  zone map 1425
+  turnin 1451 -- Rhapsody Shindigger
+  accept 1452 -- Rhapsody Shindigger
+
+step Rhapsody's Kalimdor Kocktail
+  zone map 1446
+  collect 6257 quest 1452.1 -- Roc Gizzard
+  collect 6258 quest 1452.2 -- Ironfur Liver
+  collect 6259 quest 1452.3 -- Groddoc Liver
+
+step Rhapsody Shindigger
+  zone map 1425
+  tip Chain for Sunken Temple: opens Into The Temple of Atal'Hakkar.
+  turnin 1452 -- Rhapsody Shindigger
+  accept 1469 -- Rhapsody Shindigger
+
+step Brohann Caskbelly
+  zone map 1453
+  turnin 1469 -- Brohann Caskbelly
+
+step Angelas Moonbreeze
+  zone map 1444
+  accept 3445 -- Angelas Moonbreeze
+
+step Marvon Rivetseeker
+  zone map 1446
+  tip Chain for Sunken Temple: opens Into the Depths.
+  turnin 3445 -- Marvon Rivetseeker
+  accept 3444 -- Marvon Rivetseeker
+
+step The Stone Circle: Winterspring
+  zone map 1413
+  collect 10556 quest 3444.1 @62.5,38.5 map 1413 -- Stone Circle
+
+step Marvon Rivetseeker
+  zone map 1446
+  turnin 3444 -- Marvon Rivetseeker
+
+step Muigin
+  zone map 1449
+  accept 4141 -- Muigin
+
+step Muigin and Larion: Un'Goro Crater
+  zone Un'Goro Crater
+  collect 11316 quest 4141 @56.6,35.0 -- Bloodpetal, from the Lashers and Threshers
+
+step Muigin
+  zone map 1449
+  tip Chain for Sunken Temple: opens Haze of Evil.
+  turnin 4141 -- Muigin
+  accept 4142 -- Muigin
+
+step Gregan Brewspewer
+  zone map 1444
+  turnin 4142 -- Gregan Brewspewer
+
+step Holt Thunderhorn
+  only Hunter
+  zone map 1456
+  accept 8151 -- Holt Thunderhorn
+
+step Ogtinc
+  only Hunter
+  zone map 1447
+  turnin 8151 -- Ogtinc
+  accept 8153 -- Ogtinc
+
+step Courser Antlers: Azshara
+  only Hunter
+  zone Azshara
+  collect 20017 x2 quest 8153.1 -- Perfect Courser Antler, from Mosshoof Coursers
+
+step Ogtinc
+  only Hunter
+  zone map 1447
+  tip Chain for Sunken Temple: opens The Green Drake.
+  turnin 8153 -- Ogtinc
+  accept 8231 -- Ogtinc
+
+step Wavethrashing: Azshara
+  only Hunter
+  zone Azshara
+  collect 20087 x6 quest 8231.1 -- Wavethrasher Scales
+
+step Ogtinc
+  only Hunter
+  zone map 1447
+  turnin 8231 -- Ogtinc
+
+step Lord Jorach Ravenholdt
+  only Rogue
+  zone map 1416
+  accept 8234 -- Lord Jorach Ravenholdt
+
+step Sealed Azure Bag: Azshara
+  only Rogue
+  zone Azshara
+  collect 19775 quest 8234.1 -- Sealed Azure Bag: Timbermaw Shaman
+
+step Archmage Xylem
+  only Rogue
+  zone map 1447
+  tip Chain for Sunken Temple: opens The Azure Key.
+  turnin 8234 -- Archmage Xylem
+  accept 8235 -- Archmage Xylem
+
+step Encoded Fragments: Alterac Mountains
+  only Rogue
+  zone Alterac Mountains
+  collect 20023 x10 quest 8235.1 -- Encoded Fragment: Forest Ooze
+
+step Archmage Xylem
+  only Rogue
+  zone map 1447
+  turnin 8235 -- Archmage Xylem
+
+step Maginor Dumas
+  only Mage
+  zone map 1453
+  accept 8250 -- Maginor Dumas
+
+step Sanath Lim-yo
+  only Mage
+  zone map 1447
+  turnin 8250 -- Sanath Lim-yo
+
+step Archmage Xylem
+  only Mage
+  zone map 1447
+  accept 8251 -- Archmage Xylem
+
+step Magic Dust: Azshara
+  only Mage
+  zone Azshara
+  collect 20028 quest 8251.1 only Mage -- Glittering Dust, from the blood elf surveyors and reclaimers
+
+step Archmage Xylem
+  only Mage
+  zone map 1447
+  tip Chain for Sunken Temple: opens Destroy Morphaz.
+  turnin 8251 -- Archmage Xylem
+  accept 8252 -- Archmage Xylem
+
+step The Siren's Coral: Azshara
+  only Mage
+  zone Azshara
+  collect 20029 quest 8252.1 -- Enchanted Coral
+
+step Archmage Xylem
+  only Mage
+  zone map 1447
+  turnin 8252 -- Archmage Xylem
+
+step Brother Joshua
+  only Priest
+  zone map 1453
+  accept 8254 -- Brother Joshua
+
+step Ogtinc
+  only Priest
+  zone map 1447
+  turnin 8254 -- Ogtinc
+  accept 8255 -- Ogtinc
+
+step Of Coursers We Know: Azshara
+  only Priest
+  zone Azshara
+  collect 20027 quest 8255.1 -- Healthy Courser Gland
+
+step Ogtinc
+  only Priest
+  zone map 1447
+  tip Chain for Sunken Temple: opens Blood of Morphaz.
+  turnin 8255 -- Ogtinc
+  accept 8256 -- Ogtinc
+
+step The Ichor of Undeath: Azshara
+  only Priest
+  zone Azshara
+  collect 7972 quest 8256.1 only Priest -- Ichor of Undeath: the Lingering Highborne, about 10%
+
+step Ogtinc
+  only Priest
+  zone map 1447
+  turnin 8256 -- Ogtinc
+
+step Commander Ashlam Valorfist
+  only Paladin
+  zone map 1422
+  accept 8414 -- Commander Ashlam Valorfist
+
+step Dispelling Evil: Western Plaguelands
+  only Paladin
+  zone Western Plaguelands
+  collect 12840 quest 8414.1 -- Minion's Scourgestone x20
+
+step High Priest Thel'danis
+  only Paladin
+  zone map 1422
+  tip Chain for Sunken Temple: opens Forging the Mightstone.
+  turnin 8414 -- High Priest Thel'danis
+  accept 8416 -- High Priest Thel'danis
+
+step Commander Ashlam Valorfist
+  only Paladin
+  zone map 1422
+  turnin 8416 -- Commander Ashlam Valorfist
+
+step Demisette Cloyce
+  only Warlock
+  zone map 1453
+  accept 8419 -- Demisette Cloyce
+
+step An Imp's Request
+  only Warlock
+  zone map 1448
+  collect 14256 quest 8419.1 -- Felcloth
+
+step Impsy
+  only Warlock
+  zone map 1448
+  tip Chain for Sunken Temple: opens Trolls of a Feather.
+  turnin 8419 -- Impsy
+  accept 8421 -- Impsy
+
+step The Wrong Stuff: Felwood
+  only Warlock
+  zone Felwood
+  collect 20613 x10 quest 8421.1 -- Rotting Wood
+  collect 20614 x4 quest 8421.2 -- Bloodvenom Essence
+
+step Impsy
+  only Warlock
+  zone map 1448
+  turnin 8421 -- Impsy
+
+step Fallen Hero of the Horde
+  only Warrior
+  zone map 1435
+  accept 8423 -- Fallen Hero of the Horde
+
+step Warrior Kinship: Blasted Lands
+  only Warrior
+  zone Blasted Lands
+  kill 5993 x7 quest 8423 -- Helboar
+
+step Fallen Hero of the Horde
+  only Warrior
+  zone map 1435
+  tip Chain for Sunken Temple: opens Voodoo Feathers.
+  turnin 8423 -- Fallen Hero of the Horde
+  accept 8424 -- Fallen Hero of the Horde
+
+step War on the Shadowsworn: Blasted Lands
+  only Warrior
+  zone Blasted Lands
+  kill 6006 x20 quest 8424 -- Shadowsworn Adept
+  kill 6004 x10 quest 8424 -- Shadowsworn Cultist
+  kill 6005 x20 quest 8424 -- Shadowsworn Thug
+
+step Fallen Hero of the Horde
+  only Warrior
+  zone map 1435
+  turnin 8424 -- Fallen Hero of the Horde
+
+step Torwa Pathfinder
+  only Druid
+  zone map 1446
+  accept 9052 -- Torwa Pathfinder
+
+step Bloodpetal Poison: Un'Goro Crater
+  only Druid
+  zone Un'Goro Crater
+  collect 22435 x8 quest 9052.1 -- Gorishi Sting
+  collect 22434 x8 quest 9052.2 -- Bloodcap
+
+step Torwa Pathfinder
+  only Druid
+  zone map 1446
+  tip Chain for Sunken Temple: opens A Better Ingredient.
+  turnin 9052 -- Torwa Pathfinder
+  accept 9051 -- Torwa Pathfinder
+
+step Toxic Test: Un'Goro Crater
+  only Druid
+  zone Un'Goro Crater
+  kill 6498 quest 9051 "Stab a Devilsaur with the Devilsaur Barb" -- Devilsaur: stab it with the Devilsaur Barb
+
+step Torwa Pathfinder
+  only Druid
+  zone map 1446
+  turnin 9051 -- Torwa Pathfinder
+
+step Yeh'kinya
+  zone map 1446
+  tip Chain for Sunken Temple: opens The God Hakkar.
+  accept 4787 -- Yeh'kinya
+
+step The Ancient Egg
+  zone map 1425
+  collect 12402 quest 4787.1 -- Ancient Egg
+
+step Yeh'kinya
+  zone map 1446
+  turnin 4787 -- Yeh'kinya
+
+step Yeh'kinya
+  zone map 1446
+  tip In Tanaris. Pick up the Sunken Temple quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 3528 "The God Hakkar" npc 8579
+  turnin 3528 "The God Hakkar" npc 8579
+
+step Marvon Rivetseeker
+  zone map 1446
+  tip In Tanaris.
+  accept 3444 "The Stone Circle" npc 7771
+  turnin 3444 "The Stone Circle" npc 7771
+  accept 3446 "Into the Depths" npc 7771
+  accept 3447 "Secret of the Circle" npc 7771
+
+step Torwa Pathfinder
+  zone map 1446
+  tip In Tanaris.
+  accept 9053 "A Better Ingredient" npc 9619 only Druid
+
+step Gregan Brewspewer
+  zone map 1444
+  tip In Feralas.
+  accept 4143 "Haze of Evil" npc 7775
+
+step Impsy
+  zone map 1448
+  tip In Felwood.
+  accept 8422 "Trolls of a Feather" npc 14470 only Warlock
+
+step Archmage Xylem
+  zone map 1447
+  tip In Azshara.
+  accept 8236 "The Azure Key" npc 8379 only Rogue
+  accept 8253 "Destroy Morphaz" npc 8379 only Mage
+
+step Ogtinc
+  zone map 1447
+  tip In Azshara.
+  accept 8232 "The Green Drake" npc 8405 only Hunter
+  accept 8257 "Blood of Morphaz" npc 8405 only Priest
+
 step Commander Ashlam Valorfist
   zone map 1422
-  when available 8418
-  tip In Western Plaguelands. Pick up the Sunken Temple quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Western Plaguelands.
   accept 8418 "Forging the Mightstone" npc 10838 only Paladin,Human,Dwarf
 
 step Atal'ai Exile
@@ -22,81 +393,13 @@ step Atal'ai Exile
   tip In The Hinterlands.
   accept 1446 "Jammal'an the Prophet" npc 5598
 
-step Yeh'kinya
-  zone map 1446
-  when available 3528
-  tip In Tanaris.
-  accept 3528 "The God Hakkar" npc 8579
-
-step Yeh'kinya
-  zone map 1446
-  when onquest 3528
-  tip In Tanaris.
-  turnin 3528 "The God Hakkar" npc 8579
-
-step Marvon Rivetseeker
-  zone map 1446
-  when available 3446
-  tip In Tanaris.
-  accept 3446 "Into the Depths" npc 7771
-
-step Marvon Rivetseeker
-  zone map 1446
-  when available 3447
-  tip In Tanaris.
-  accept 3447 "Secret of the Circle" npc 7771
-
-step Torwa Pathfinder
-  zone map 1446
-  when available 9053
-  tip In Tanaris.
-  accept 9053 "A Better Ingredient" npc 9619 only Druid
-
-step Gregan Brewspewer
-  zone map 1444
-  when available 4143
-  tip In Feralas.
-  accept 4143 "Haze of Evil" npc 7775
-
-step Impsy
-  zone map 1448
-  when available 8422
-  tip In Felwood.
-  accept 8422 "Trolls of a Feather" npc 14470 only Warlock
-
-step Archmage Xylem
-  zone map 1447
-  when available 8236
-  tip In Azshara.
-  accept 8236 "The Azure Key" npc 8379 only Rogue
-
-step Archmage Xylem
-  zone map 1447
-  when available 8253
-  tip In Azshara.
-  accept 8253 "Destroy Morphaz" npc 8379 only Mage
-
-step Ogtinc
-  zone map 1447
-  when available 8232
-  tip In Azshara.
-  accept 8232 "The Green Drake" npc 8405 only Hunter
-
-step Ogtinc
-  zone map 1447
-  when available 8257
-  tip In Azshara.
-  accept 8257 "Blood of Morphaz" npc 8405 only Priest
-
 step Brohann Caskbelly
   zone map 1453
-  when available 1475
   tip In Stormwind City.
   accept 1475 "Into The Temple of Atal'Hakkar" npc 5384
 
 step Fallen Hero of the Horde
   zone map 1435
-  when available 8425
   tip In Swamp of Sorrows.
   accept 8425 "Voodoo Feathers" npc 7572 only Warrior
 
@@ -123,7 +426,7 @@ step Sunken Temple: quest run
 
 step Sunken Temple: farm to level 53
   tip The upper troll ring is the dense part. The dragonkin pit is slow: skip it on repeats.
-  tip About 13,000 XP per full clear from kills at level 52 in a group of five (estimated from spawn counts, no rested XP). Expect around 11 more clears.
+  tip About 13,000 XP per full clear from kills at level 52 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 53
 

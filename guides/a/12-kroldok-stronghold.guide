@@ -7,30 +7,106 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, krol'dok stronghold
-why 2 quests for the first run, up to 3 more if you did the earlier quests or play the right class, then repeat clears to 44.
+why 5 quests for the first run, then repeat clears to 44.
 next okamis-dungeon-leveling/a/13-uldaman
 version 1
 
-step Ranath Nightstride
-  zone map 1416
-  tip In Alterac Mountains. Pick up the Krol'dok Stronghold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 96771 "Vengeance of the Highborne" npc 268425
+step Ashe Amberhall
+  zone map 2548
+  tip Quest chains first: the Krol'dok Stronghold quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 94879 -- Ashe Amberhall
+
+step Scraps of Knowledge: Riverglades
+  zone Riverglades
+  collect 266424 x5 quest 94879.1 -- Twilight Page
 
 step Ashe Amberhall
   zone map 2548
-  when available 94984
-  tip In Riverglades.
+  turnin 94879 -- Ashe Amberhall
+
+step Demar Brant
+  zone map 2548
+  accept 94886 -- Demar Brant
+
+step Sergeant Riftan
+  zone map 2548
+  turnin 94886 -- Sergeant Riftan
+  accept 94888 -- Sergeant Riftan
+
+step No Soldier Left Behind: Riverglades
+  zone Riverglades
+  complete 94888 @27.2,46.7 -- free five captive Farholde Scouts in the southern camp
+
+step Sergeant Riftan
+  zone map 2548
+  turnin 94888 -- Sergeant Riftan
+  accept 94889 -- Sergeant Riftan
+
+step Carving a Path: Riverglades
+  zone map 2548
+  kill 256795 x8 quest 94889 @32.2,49.7 map 2548 -- Twilight Fanatic
+
+step Carving a Path: Riverglades
+  zone map 2548
+  kill 256797 x8 quest 94889 @32.7,46.6 map 2548 -- Twilight Corrupter
+
+step Carving a Path: Riverglades
+  zone map 2548
+  kill 256799 x8 quest 94889 @33.4,46.5 map 2548 -- Twilight Champion
+
+step Sergeant Riftan
+  zone map 2548
+  tip Chain for Krol'dok Stronghold: opens Twilight Mementos.
+  turnin 94889 -- Sergeant Riftan
+  accept 94890 -- Sergeant Riftan
+
+step Bring Me His Head: Riverglades
+  zone Riverglades
+  collect 265837 quest 94890.1 @26.7,44.9 -- Kilgar's Head
+
+step Sergeant Riftan
+  zone map 2548
+  turnin 94890 -- Sergeant Riftan
+
+step Ashe Amberhall
+  zone map 2548
+  accept 94881 -- Ashe Amberhall
+
+step Curious Trinkets: Riverglades
+  zone Riverglades
+  collect 266425 x25 quest 94881.1 -- Twilight Charm
+
+step Ashe Amberhall
+  zone map 2548
+  tip Chain for Krol'dok Stronghold: opens Tome of Twilight.
+  turnin 94881 -- Ashe Amberhall
+  accept 94907 -- Ashe Amberhall
+
+step A Small Favor: Riverglades
+  zone Riverglades
+  complete 94907 @27.6,48.0 -- kill a Twilight Thrall
+
+step Ashe Amberhall
+  zone map 2548
+  turnin 94907 -- Ashe Amberhall
+
+step Ashe Amberhall
+  zone map 2548
+  tip In Riverglades. Pick up the Krol'dok Stronghold quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 94984 "Tome of Twilight" npc 257591
 
 step Demar Brant
   zone map 2548
-  when available 94982
   tip In Riverglades.
   accept 94982 "Eye of Mugg" npc 257558
 
+step Ranath Nightstride
+  zone map 1416
+  tip In Alterac Mountains.
+  accept 96771 "Vengeance of the Highborne" npc 268425
+
 step Sergeant Riftan
   zone map 2548
-  when available 94983
   tip In Riverglades.
   accept 94983 "Twilight Mementos" npc 258023
 
@@ -47,7 +123,7 @@ step Krol'dok Stronghold: quest run
 
 step Krol'dok Stronghold: farm to level 44
   tip Tight orc camps with short walks between them: the best kill XP at 41 to 45 in our numbers. Ashka's yard and Toof's bridge are optional packs.
-  tip About 14,500 XP per full clear from kills at level 42 in a group of five (kill speed from logged runs, no rested XP). Expect around 20 more clears.
+  tip About 14,500 XP per full clear from kills at level 42 in a group of five (kill speed from logged runs, no rested XP). Expect around 17 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 44
 

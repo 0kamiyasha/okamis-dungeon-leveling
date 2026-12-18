@@ -7,38 +7,34 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Horde)
 keywords dungeon, dungeon leveling, alcaz prison
-why 1 quest for the first run, up to 4 more if you did the earlier quests or play the right class, then repeat clears to 52.
+why 5 quests for the first run, then repeat clears to 52.
 next okamis-dungeon-leveling/h/18-sunken-temple
 version 1
 
-step Nazgrel
-  zone map 1454
-  when available 96376
-  tip In Orgrimmar. Pick up the Alcaz Prison quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 96376 "State Secrets" npc 3230
-
-step Nazgrel
-  zone map 1454
-  when onquest 96376
-  tip In Orgrimmar.
-  turnin 96376 "State Secrets" npc 3230
+step Nazeer Bloodpike
+  zone map 1413
+  tip Quest chains first: the Alcaz Prison quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 95284 -- Nazeer Bloodpike
 
 step Sergeant Ulka
   zone map 1445
-  when available 95309
-  tip In Dustwallow Marsh.
+  tip Chain for Alcaz Prison: opens No Orc Left Behind.
+  turnin 95284 -- Sergeant Ulka
+  accept 95285 -- Sergeant Ulka
+
+step Right Place, Wrong Time
+  zone map 1445
+  talk 260383 quest 95285 -- Speak with Sergeant Ulka
+
+step Sergeant Ulka
+  zone map 1445
+  turnin 95285 -- Sergeant Ulka
+
+step Sergeant Ulka
+  zone map 1445
+  tip In Dustwallow Marsh. Pick up the Alcaz Prison quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 95309 "No Orc Left Behind" npc 260383
-
-step Sergeant Ulka
-  zone map 1445
-  when available 96332
-  tip In Dustwallow Marsh.
   accept 96332 "A Little Payback" npc 260383
-
-step Sergeant Ulka
-  zone map 1445
-  when available 96334
-  tip In Dustwallow Marsh.
   accept 96334 "Blood Red Bandanas" npc 260383
 
 step Alcaz Prison: quest run
@@ -46,18 +42,14 @@ step Alcaz Prison: quest run
   tip Kill the two naga adds first on Ca'zass and interrupt Polymorph. Clear the cells around Overseer Wrex. His key opens the way to Katerina. Talk to Mason Connery in Blazeroar's hall before you kill The Questioner, or his quest is lost.
   tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
   enter "Alcaz Prison" @75.4,13.9 map 1445 live optional
+  kill 257016 @75.4,13.9 map 1445 live quest 95309
   turnin 95309 "No Orc Left Behind" @75.4,13.9 map 1445 live
   complete 96332 "A Little Payback" @75.4,13.9 map 1445 live
   complete 96334 "Blood Red Bandanas" @75.4,13.9 map 1445 live
   accept 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live npc 264770 optional
   complete 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live optional
   turnin 96335 "The Man in the Iron Chains" @75.4,13.9 map 1445 live npc 264770 optional
-
-step Alcaz Prison: farm to level 52
-  tip Short run with cells close together. Pull cell blocks one after another, kill The Questioner on the way out, reset.
-  tip About 14,000 XP per full clear from kills at level 50 in a group of five (estimated from spawn counts, no rested XP). Expect around 31 more clears.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
-  level 52
+  accept 96337 @75.4,13.9 map 1445 live npc 264770 optional -- Mason Connery, in here, once the quest before is handed in
 
 step Sergeant Ulka
   zone map 1445
@@ -70,6 +62,38 @@ step Eitrigg
   when complete 96334
   tip In Orgrimmar.
   turnin 96334 "Blood Red Bandanas" npc 3144
+
+step More Valuable Than Gold
+  zone map 1436
+  tip Quest chain for the second run: these open more Alcaz Prison quests. Steps you have already done drop away by themselves.
+  complete 96337 @43.4,67.9 map 1436 live -- Find Mason Connery's Treasure
+
+step More Valuable Than Gold
+  zone map 1436
+  turnin 96337
+
+step Quests for the second run
+  zone map 1454
+  tip Take them before you go back in.
+  accept 96376 "State Secrets" npc 3230
+
+step Alcaz Prison: second run
+  zone map 1445
+  tip The follow-up quests send you back in.
+  enter "Alcaz Prison" @75.4,13.9 map 1445 live optional
+  complete 96376 "State Secrets" @75.4,13.9 map 1445 live
+
+step Alcaz Prison: farm to level 52
+  tip Short run with cells close together. Pull cell blocks one after another, kill The Questioner on the way out, reset.
+  tip About 14,000 XP per full clear from kills at level 50 in a group of five (estimated from spawn counts, no rested XP). Expect around 28 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 52
+
+step Nazgrel
+  zone map 1454
+  when complete 96376
+  tip In Orgrimmar.
+  turnin 96376 "State Secrets" npc 3230
 
 step Level 52 check
   tip If you are short of 52 after the hand-ins, do another clear of Alcaz Prison. Otherwise train, repair and go on.

@@ -7,25 +7,73 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, uldaman
-why 10 quests for the first run, up to 4 more if you did the earlier quests or play the right class, then repeat clears to 45.
+why 13 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 45.
 next okamis-dungeon-leveling/a/14-zulfarrak
 version 1
 
 step Tabetha
+  only Mage
   zone map 1445
-  when available 1956
-  tip In Dustwallow Marsh. Pick up the Uldaman quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip Quest chains first: the Uldaman quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 1954 -- Tabetha
+
+step The Infernal Orb: Desolace
+  only Mage
+  zone Desolace
+  collect 7291 quest 1954.1 -- Infernal Orb: Burning Blade Summoner
+
+step Tabetha
+  only Mage
+  zone map 1445
+  tip Chain for Uldaman: opens Power in Uldaman.
+  turnin 1954 -- Tabetha
+  accept 1955 -- Tabetha
+
+step The Exorcism: Dustwallow Marsh
+  only Mage
+  zone Dustwallow Marsh
+  kill 6549 quest 1955 -- Demon of the Orb (elite, 40)
+
+step Tabetha
+  only Mage
+  zone map 1445
+  turnin 1955 -- Tabetha
+
+step Ghak Healtouch
+  zone map 1432
+  tip Chain for Uldaman: opens Uldaman Reagent Run.
+  accept 2500 -- Ghak Healtouch
+
+step Badlands Reagent Run: Badlands
+  zone Badlands
+  collect 7846 quest 2500 -- Crag Coyote Fang
+  collect 7847 quest 2500 @57.5,28.6 map 1418 -- Buzzard Gizzard: the Starving Buzzards (35-37) circling the hills north of the digsite drop it most often; leave the Giant Buzzards (39-41) of the far west
+  collect 7847 quest 2500 @50.0,60.0 map 1418 -- Buzzard Gizzard, if you still need one: the Buzzards east of Agmond's End drop it only rarely
+  collect 7848 quest 2500 -- Rock Elemental Shard
+
+step Ghak Healtouch
+  zone map 1432
+  turnin 2500 -- Ghak Healtouch
+
+step Ghak Healtouch
+  zone map 1432
+  tip In Loch Modan. Pick up the Uldaman quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 17 "Uldaman Reagent Run" npc 1470
+
+step Prospector Stormpike
+  zone map 1455
+  tip In Ironforge.
+  accept 2398 "The Lost Dwarves" npc 1356
+
+step Krom Stoutarm
+  zone map 1455
+  tip In Ironforge.
+  accept 1360 "Reclaimed Treasures" npc 6294
+
+step Tabetha
+  zone map 1445
+  tip In Dustwallow Marsh.
   accept 1956 "Power in Uldaman" npc 6546 only Mage
-
-step Theldurin the Lost
-  zone map 1418
-  tip In Badlands.
-  accept 709 "Solution to Doom" npc 2785
-
-step Rigglefuzz
-  zone map 1418
-  tip In Badlands.
-  accept 2418 "Power Stones" npc 2817
 
 step Crumpled Map
   zone map 1418
@@ -44,27 +92,15 @@ step Hammertoe Grez
   turnin 721 "A Sign of Hope" npc 2909
   accept 722 "Amulet of Secrets" npc 2909
 
-step Ghak Healtouch
-  zone map 1432
-  when available 17
-  tip In Loch Modan.
-  accept 17 "Uldaman Reagent Run" npc 1470
+step Rigglefuzz
+  zone map 1418
+  tip In Badlands.
+  accept 2418 "Power Stones" npc 2817
 
-step Advisor Belgrum
-  zone map 1455
-  when available 1139
-  tip In Ironforge.
-  accept 1139 "The Lost Tablets of Will" npc 2918
-
-step Krom Stoutarm
-  zone map 1455
-  tip In Ironforge.
-  accept 1360 "Reclaimed Treasures" npc 6294
-
-step Prospector Stormpike
-  zone map 1455
-  tip In Ironforge.
-  accept 2398 "The Lost Dwarves" npc 1356
+step Theldurin the Lost
+  zone map 1418
+  tip In Badlands.
+  accept 709 "Solution to Doom" npc 2785
 
 step Uldaman: quest run
   zone map 1418
@@ -81,22 +117,15 @@ step Uldaman: quest run
   accept 2198 "The Shattered Necklace" item 7666 optional
   complete 17 "Uldaman Reagent Run" @67.8,44.4 map 1418 live -- Also outside the portal.
   complete 1360 "Reclaimed Treasures" @67.8,44.4 map 1418 live -- In the dig tunnels before the portal.
-  complete 1139 "The Lost Tablets of Will" @67.8,44.4 map 1418 live
   accept 2278 "The Platinum Discs" @67.8,44.4 map 1418 live object 131474 optional
   complete 2278 "The Platinum Discs" @67.8,44.4 map 1418 live optional
   turnin 2278 "The Platinum Discs" @67.8,44.4 map 1418 live object 131474 optional
   accept 2279 "The Platinum Discs" @67.8,44.4 map 1418 live object 131474 optional
 
-step Uldaman: farm to level 45
-  tip Trogg and scorpid halls are dense and mostly non-elite, but their levels are low: do not stay past 45.
-  tip About 16,000 XP per full clear from kills at level 44 in a group of five (estimated from spawn counts, no rested XP). Expect around 3 more clears.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
-  level 45
-
 step Theldurin the Lost
   zone map 1418
   when complete 709
-  tip In Badlands. Some stops also give quests for the next dungeons.
+  tip In Badlands.
   turnin 709 "Solution to Doom" npc 2785
 
 step Rigglefuzz
@@ -116,12 +145,6 @@ step Ghak Healtouch
   when complete 17
   tip In Loch Modan.
   turnin 17 "Uldaman Reagent Run" npc 1470
-
-step Advisor Belgrum
-  zone map 1455
-  when complete 1139
-  tip In Ironforge.
-  turnin 1139 "The Lost Tablets of Will" npc 2918
 
 step Krom Stoutarm
   zone map 1455
@@ -152,6 +175,78 @@ step Tabetha
   when complete 1956
   tip In Dustwallow Marsh.
   turnin 1956 "Power in Uldaman" npc 6546 only Mage
+
+step Talvash del Kissel
+  zone map 1455
+  tip Quest chain for the second run: these open more Uldaman quests. Steps you have already done drop away by themselves.
+  tip Chain for Uldaman: opens Back to Uldaman.
+  accept 2199 -- Talvash del Kissel
+
+step Lore for a Price
+  zone map 1455
+  collect 2842 @32.8,64.9 map 1455 live quest 2199.1 -- Silver Bar: it is made with Engineering
+
+step Talvash del Kissel
+  zone map 1455
+  turnin 2199 -- Talvash del Kissel
+
+step Hammertoe Grez
+  zone map 1418
+  accept 723 -- Hammertoe Grez
+
+step Prospector Ryedol
+  zone map 1418
+  turnin 723 -- Prospector Ryedol
+  accept 724 -- Prospector Ryedol
+
+step Historian Karnik
+  zone map 1455
+  turnin 724 -- Historian Karnik
+  accept 725 -- Historian Karnik
+
+step Advisor Belgrum
+  zone map 1455
+  turnin 725 -- Advisor Belgrum
+  accept 726 -- Advisor Belgrum
+
+step Historian Karnik
+  zone map 1455
+  tip Chain for Uldaman: opens The Lost Tablets of Will.
+  turnin 726 -- Historian Karnik
+  accept 762 -- Historian Karnik
+
+step An Ambassador of Evil
+  zone map 1418
+  collect 4621 quest 762.1 -- Ambassador Infernus' Bracer
+
+step Advisor Belgrum
+  zone map 1455
+  turnin 762 -- Advisor Belgrum
+
+step Quests for the second run
+  zone map 1455
+  tip Take them before you go back in.
+  accept 2200 "Back to Uldaman" npc 6826
+  accept 1139 "The Lost Tablets of Will" npc 2918
+
+step Uldaman: second run
+  zone map 1418
+  tip The follow-up quests send you back in.
+  enter "Uldaman" @67.8,44.4 map 1418 live
+  turnin 2200 "Back to Uldaman" @67.8,44.4 map 1418 live npc 6912
+  complete 1139 "The Lost Tablets of Will" @67.8,44.4 map 1418 live
+
+step Uldaman: farm to level 45
+  tip Trogg and scorpid halls are dense and mostly non-elite, but their levels are low: do not stay past 45.
+  tip About 16,000 XP per full clear from kills at level 44 in a group of five (estimated from spawn counts, no rested XP). Expect around 2 more clears.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+  level 45
+
+step Advisor Belgrum
+  zone map 1455
+  when complete 1139
+  tip In Ironforge. Some stops also give quests for the next dungeons.
+  turnin 1139 "The Lost Tablets of Will" npc 2918
 
 step Tabetha
   zone map 1445

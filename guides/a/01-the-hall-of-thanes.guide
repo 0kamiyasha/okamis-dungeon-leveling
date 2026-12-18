@@ -7,13 +7,21 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, the hall of thanes
-why Starts at 13, the first level a dungeon pays. Below that, use a starting zone guide. 4 quests for the first run, up to 1 more if you did the earlier quests or play the right class, then repeat clears to 16.
+why Starts at 13, the first level a dungeon pays. Below that, use a starting zone guide. 5 quests for the first run, then repeat clears to 16.
 next okamis-dungeon-leveling/a/02-ruins-of-lordaeron
 version 1
 
+step Underground Map
+  tip Quest chains first: the The Hall of Thanes quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for The Hall of Thanes: opens Old Ironforge Incursion.
+  accept 96391 item 274268 -- Dark Iron Map: right-click it
+
 step Earthseer Farsen
   zone map 1426
-  when available 96393
+  turnin 96391 -- Earthseer Farsen
+
+step Earthseer Farsen
+  zone map 1426
   tip In Dun Morogh. Pick up the The Hall of Thanes quests before you go in. Steps for quests you cannot take yet are left out by themselves.
   accept 96393 "Old Ironforge Incursion" npc 264936
 
@@ -42,7 +50,7 @@ step The Hall of Thanes: quest run
 
 step The Hall of Thanes: farm to level 16
   tip The Dark Iron cave and the pillared hall are the best packs. After Durgen, the lever in the vault opens a shortcut back to the entrance.
-  tip About 4,500 XP per full clear from kills at level 14 in a group of five (estimated from spawn counts, no rested XP). Expect around 6 more clears.
+  tip About 4,500 XP per full clear from kills at level 14 in a group of five (estimated from spawn counts, no rested XP). Expect around 5 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 16
 

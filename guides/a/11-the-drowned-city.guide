@@ -7,26 +7,76 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, the drowned city
-why 3 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 41.
+why 5 quests for the first run, then repeat clears to 41.
 next okamis-dungeon-leveling/a/12-kroldok-stronghold
 version 1
 
+step Sergeant Yohwa
+  zone map 1434
+  tip Quest chains first: the The Drowned City quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 204 -- Sergeant Yohwa
+
+step Bad Medicine: Stranglethorn Vale
+  zone map 1434
+  collect 2633 quest 204.1 @44.1,9.4 map 1434 era -- Jungle Remedy, from Kurzen Medicine Men on the west edge
+
+step Bad Medicine: Stranglethorn Vale
+  zone Stranglethorn Vale
+  collect 2634 quest 204.2 -- Venom Fern Extract, from a Kurzen Supplies crate
+
+step Sergeant Yohwa
+  zone map 1434
+  turnin 204 -- Sergeant Yohwa
+  accept 203 -- Sergeant Yohwa
+
+step The Second Rebellion: Stranglethorn Vale
+  zone Stranglethorn Vale
+  kill 937 quest 203 -- Kurzen Jungle Fighter
+
+step Sergeant Yohwa
+  zone map 1434
+  turnin 203 -- Sergeant Yohwa
+
+step Brother Nimetz
+  zone map 1434
+  accept 207 -- Brother Nimetz
+
+step Kurzen's Mystery: Stranglethorn Vale
+  zone Stranglethorn Vale
+  collect 2005 quest 207.1 -- The First Troll Legend: Moon Over the Vale
+  collect 2006 quest 207.2 -- The Second Troll Legend: Gri'lek the Wanderer; underwater
+  collect 2007 quest 207.3 -- The Third Troll Legend: Fall of Gurubashi
+  collect 2008 quest 207.4 -- The Fourth Troll Legend: The Emperor's Tomb
+
+step Brother Nimetz
+  zone map 1434
+  turnin 207 -- Brother Nimetz
+  accept 205 -- Brother Nimetz
+
+step Troll Witchery: Stranglethorn Vale
+  zone map 1434
+  collect 2466 quest 205 @45.5,36.5 map 1434 -- Skullsplitter Fetish, from the Skullsplitter Mystics
+
+step Brother Nimetz
+  zone map 1434
+  tip Chain for The Drowned City: opens Take Two With Water.
+  turnin 205 -- Brother Nimetz
+  accept 95786 -- Brother Nimetz
+
+step Loremaster Dibbs
+  zone map 1424
+  turnin 95786 -- Loremaster Dibbs
+
+step Loremaster Dibbs
+  zone map 1424
+  tip In Hillsbrad Foothills. Pick up the The Drowned City quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95787 "Take Two With Water" npc 2277
+  accept 95788 "Magics of the Drowned City" npc 2277
+
 step Archmage Timear
   zone map 1416
-  tip In Alterac Mountains. Pick up the The Drowned City quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  tip In Alterac Mountains.
   accept 97130 "Ancient Gurubashi Secrets" npc 31439
-
-step Loremaster Dibbs
-  zone map 1424
-  when available 95787
-  tip In Hillsbrad Foothills.
-  accept 95787 "Take Two With Water" npc 2277
-
-step Loremaster Dibbs
-  zone map 1424
-  when available 95788
-  tip In Hillsbrad Foothills.
-  accept 95788 "Magics of the Drowned City" npc 2277
 
 step Krazek
   zone map 1434
@@ -47,7 +97,7 @@ step The Drowned City: quest run
 
 step The Drowned City: farm to level 41
   tip Saltseer pirates and the naga around the Altar of the Serpent are the best packs. Trash inside respawns slowly, so reset between clears.
-  tip About 9,000 XP per full clear from kills at level 40 in a group of five (kill speed from logged runs, no rested XP). Expect around 6 more clears.
+  tip About 9,000 XP per full clear from kills at level 40 in a group of five (kill speed from logged runs, no rested XP). Expect around 4 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 41
 

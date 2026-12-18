@@ -7,14 +7,64 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Horde)
 keywords dungeon, dungeon leveling, the drowned city
-why 3 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 41.
+why 5 quests for the first run, then repeat clears to 41.
 next okamis-dungeon-leveling/h/13-kroldok-stronghold
 version 1
 
-step Mazu'kon
-  zone map 1412
-  tip In Mulgore. Pick up the The Drowned City quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 96774 "Ancient Gurubashi Idol" npc 264074
+step Kin'weelay
+  zone map 1434
+  tip Quest chains first: the The Drowned City quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  accept 629 -- Kin'weelay
+
+step The Vile Reef: Stranglethorn Vale
+  zone Stranglethorn Vale
+  collect 4094 quest 629.1 -- Underwater, outer western reef edge away from Gazban
+
+step Kin'weelay
+  zone map 1434
+  turnin 629 -- Kin'weelay
+  accept 95748 -- Kin'weelay
+
+step The Gurubashi Legends of Old: Stranglethorn Vale
+  zone map 1434
+  collect 2007 quest 95748.1 @22.89,12.06 map 1434 -- from the Fall of Gurubashi, in the ruins
+
+step Kin'weelay
+  zone map 1434
+  tip Chain for The Drowned City: opens The Only Good Brinescale....
+  turnin 95748 -- Kin'weelay
+  accept 95770 -- Kin'weelay
+
+step Locating the Lost City: Stranglethorn Vale
+  zone map 1434
+  complete 95770 @21.8,27.6 map 1434 -- the Drowned City's entrance, underwater
+
+step Kin'weelay
+  zone map 1434
+  turnin 95770 -- Kin'weelay
+
+step Commander Aggro'gosh
+  zone map 1434
+  tip Chain for The Drowned City: opens The Only Good Brinescale....
+  accept 95773 -- Commander Aggro'gosh
+
+step Enemies in the Water: Stranglethorn Vale
+  zone Stranglethorn Vale
+  collect 270305 quest 95773.1 npc 262397 -- Brinescale Trident
+
+step Commander Aggro'gosh
+  zone map 1434
+  turnin 95773 -- Commander Aggro'gosh
+
+step Commander Aggro'gosh
+  zone map 1434
+  tip In Stranglethorn Vale. Pick up the The Drowned City quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95776 "The Only Good Brinescale..." npc 2464
+
+step Kin'weelay
+  zone map 1434
+  tip In Stranglethorn Vale.
+  accept 95775 "The Drowned City" npc 2519
 
 step Krazek
   zone map 1434
@@ -22,17 +72,10 @@ step Krazek
   accept 95789 "Shady Saltseers" npc 773
   accept 95791 "The Saltseer Captain" npc 773
 
-step Commander Aggro'gosh
-  zone map 1434
-  when available 95776
-  tip In Stranglethorn Vale.
-  accept 95776 "The Only Good Brinescale..." npc 2464
-
-step Kin'weelay
-  zone map 1434
-  when available 95775
-  tip In Stranglethorn Vale.
-  accept 95775 "The Drowned City" npc 2519
+step Mazu'kon
+  zone map 1412
+  tip In Mulgore.
+  accept 96774 "Ancient Gurubashi Idol" npc 264074
 
 step The Drowned City: quest run
   zone map 1434
@@ -47,7 +90,7 @@ step The Drowned City: quest run
 
 step The Drowned City: farm to level 41
   tip Saltseer pirates and the naga around the Altar of the Serpent are the best packs. Trash inside respawns slowly, so reset between clears.
-  tip About 9,000 XP per full clear from kills at level 40 in a group of five (kill speed from logged runs, no rested XP). Expect around 6 more clears.
+  tip About 9,000 XP per full clear from kills at level 40 in a group of five (kill speed from logged runs, no rested XP). Expect around 4 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 41
 

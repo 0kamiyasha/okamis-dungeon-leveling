@@ -7,31 +7,75 @@ category Leveling
 kind dungeon
 folder Dungeon leveling (Alliance)
 keywords dungeon, dungeon leveling, excavation site: wetlands
-why 6 quests for the first run, up to 2 more if you did the earlier quests or play the right class, then repeat clears to 29.
+why 8 quests for the first run, then repeat clears to 29.
 next okamis-dungeon-leveling/a/07-gnomeregan
 version 1
 
-step Dorin Songblade
-  zone map 1433
-  tip In Redridge Mountains. Pick up the Excavation Site: Wetlands quests before you go in. Steps for quests you cannot take yet are left out by themselves.
-  accept 95772 "Songblade Search" npc 956
+step James Halloran
+  zone map 1437
+  tip Quest chains first: the Excavation Site: Wetlands quests below only open once these are done, so this part is outside the dungeon. Steps you have already done drop away by themselves.
+  tip Chain for Excavation Site: Wetlands: opens Highland Hides.
+  accept 484 -- James Halloran
+
+step Young Crocolisk Skins: Ashenvale
+  zone Ashenvale
+  collect 3397 quest 484 -- Young Crocolisk Skin
 
 step James Halloran
   zone map 1437
-  when available 98815
-  tip In Wetlands.
-  accept 98815 "Highland Hides" npc 2094
+  turnin 484 -- James Halloran
+
+step Rethiel the Greenwarden
+  zone map 1437
+  accept 276 -- Rethiel the Greenwarden
+
+step Tramping Paws: Ashenvale
+  zone Ashenvale
+  kill 1007 quest 276 -- Mosshide Gnoll
+  kill 1008 quest 276 -- Mosshide Mongrel
+
+step Rethiel the Greenwarden
+  zone map 1437
+  turnin 276 -- Rethiel the Greenwarden
+  accept 277 -- Rethiel the Greenwarden
+
+step Fire Taboo: Wetlands
+  zone Wetlands
+  collect 2611 quest 277 -- Crude Flint: the Mosshide Fenrunners and Trappers by the river
+
+step Rethiel the Greenwarden
+  zone map 1437
+  tip Chain for Excavation Site: Wetlands: opens Horrors in the Highland.
+  turnin 277 -- Rethiel the Greenwarden
+  accept 275 -- Rethiel the Greenwarden
+
+step Blisters on the Land: Wetlands
+  zone Wetlands
+  kill 1040 quest 275 -- Fen Creeper
+
+step Rethiel the Greenwarden
+  zone map 1437
+  turnin 275 -- Rethiel the Greenwarden
+
+step Rethiel the Greenwarden
+  zone map 1437
+  tip In Wetlands. Pick up the Excavation Site: Wetlands quests before you go in. Steps for quests you cannot take yet are left out by themselves.
+  accept 95646 "Horrors in the Highland" npc 1244
 
 step Caitlin Grassman
   zone map 1437
   tip In Wetlands.
   accept 95647 "Lost in the Thicket Things" npc 1480
 
-step Rethiel the Greenwarden
+step James Halloran
   zone map 1437
-  when available 95646
   tip In Wetlands.
-  accept 95646 "Horrors in the Highland" npc 1244
+  accept 98815 "Highland Hides" npc 2094
+
+step Dorin Songblade
+  zone map 1433
+  tip In Redridge Mountains.
+  accept 95772 "Songblade Search" npc 956
 
 step Excavation Site: Wetlands: quest run
   zone map 1437
@@ -50,7 +94,7 @@ step Excavation Site: Wetlands: quest run
 
 step Excavation Site: Wetlands: farm to level 29
   tip Raptors in Stalker's Thicket come in groups and are the best pulls. The lake is slow: skip it on repeats.
-  tip About 7,000 XP per full clear from kills at level 28 in a group of five (kill speed from logged runs, no rested XP). Expect around 6 more clears.
+  tip About 7,000 XP per full clear from kills at level 28 in a group of five (kill speed from logged runs, no rested XP). Expect around 5 more clears.
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 29
 

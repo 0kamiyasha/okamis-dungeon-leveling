@@ -108,12 +108,6 @@ step Alcaz Prison: farm to level 52
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 52
 
-step Archmage Timear
-  zone map 1416
-  when available 97173
-  tip In Alterac Mountains. Some stops also give quests for the next dungeons.
-  accept 97173 "Blackmaw Magic" npc 31439
-
 step Renzik "The Shiv"
   zone map 1453
   when complete 96377

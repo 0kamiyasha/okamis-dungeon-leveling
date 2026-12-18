@@ -81,7 +81,7 @@ step Stormwind Stockade: farm to level 26
 step Warden Thelwater
   zone map 1453
   when complete 387
-  tip In Stormwind City. Some stops also give quests for the next dungeons.
+  tip In Stormwind City.
   turnin 387 "Quell the Uprising" npc 1719
 
 step Warden Thelwater
@@ -89,12 +89,6 @@ step Warden Thelwater
   when complete 391
   tip In Stormwind City.
   turnin 391 "The Stockade Riots" npc 1719
-
-step Shoni the Shilent
-  zone map 1453
-  when available 2928
-  tip In Stormwind City.
-  accept 2928 "Gyrodrillmatic Excavationators" npc 6579
 
 step Nikova Raskol
   zone map 1453
@@ -113,18 +107,6 @@ step Guard Berton
   when complete 386
   tip In Redridge Mountains.
   turnin 386 "What Comes Around..." npc 859
-
-step Dorin Songblade
-  zone map 1433
-  when available 95772
-  tip In Redridge Mountains.
-  accept 95772 "Songblade Search" npc 956
-
-step Caitlin Grassman
-  zone map 1437
-  when available 95647
-  tip In Wetlands.
-  accept 95647 "Lost in the Thicket Things" npc 1480
 
 step Motley Garmason
   zone map 1437

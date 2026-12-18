@@ -94,14 +94,8 @@ step City of Dalaran: farm to level 33
 step Doctor Martin Felben
   zone map 1458
   when complete 96988
-  tip In Undercity. Some stops also give quests for the next dungeons.
-  turnin 96988 "Source of Power" npc 11044
-
-step Varimathras
-  zone map 1458
-  when available 1048
   tip In Undercity.
-  accept 1048 "Into The Scarlet Monastery" npc 2425
+  turnin 96988 "Source of Power" npc 11044
 
 step Magus Wordeen Voidglare
   zone map 1416

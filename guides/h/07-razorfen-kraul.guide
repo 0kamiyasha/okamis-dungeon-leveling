@@ -84,12 +84,6 @@ step Auld Stonespire
   tip In Thunder Bluff.
   turnin 1102 "A Vengeful Fate" npc 4451
 
-step Sage Truthseeker
-  zone map 1456
-  when available 1049
-  tip In Thunder Bluff.
-  accept 1049 "Compendium of the Fallen" npc 3978 only Orc,Tauren,Troll,Skyborne
-
 step Master Apothecary Faranell
   zone map 1458
   when complete 1109

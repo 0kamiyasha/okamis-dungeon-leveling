@@ -119,12 +119,6 @@ step Rahauro
   tip In Thunder Bluff.
   turnin 5724 "Returning the Lost Satchel" npc 11833
 
-step Apothecary Zamah
-  zone map 1456
-  when available 962
-  tip In Thunder Bluff.
-  accept 962 "Serpentbloom" npc 3419
-
 step Varimathras
   zone map 1458
   when complete 5725
@@ -136,12 +130,6 @@ step Morbin Lightbane
   when available 92421
   tip In Undercity.
   accept 92421 "Light's Justice" npc 266484
-
-step Keeper Bel'dugur
-  zone map 1458
-  when available 1013
-  tip In Undercity.
-  accept 1013 "The Book of Ur" npc 2934
 
 step Level 17 check
   tip If you are short of 17 after the hand-ins, do another clear of Ragefire Chasm. Otherwise train, repair and go on.

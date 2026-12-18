@@ -433,20 +433,44 @@ step Sunken Temple: farm to level 53
 step Fallen Hero of the Horde
   zone map 1435
   when complete 8425
-  tip In Swamp of Sorrows. Some stops also give quests for the next dungeons.
+  tip In Swamp of Sorrows.
   turnin 8425 "Voodoo Feathers" npc 7572 only Warrior
 
-step Brohann Caskbelly
-  zone map 1453
-  when complete 1475
-  tip In Stormwind City.
-  turnin 1475 "Into The Temple of Atal'Hakkar" npc 5384
+step Impsy
+  zone map 1448
+  when complete 8422
+  tip In Felwood.
+  turnin 8422 "Trolls of a Feather" npc 14470 only Warlock
 
-step Archmage Timear
-  zone map 1416
-  when available 97173
-  tip In Alterac Mountains.
-  accept 97173 "Blackmaw Magic" npc 31439
+step Greta Mosshoof
+  zone map 1448
+  when complete 8257
+  tip In Felwood.
+  turnin 8257 "Blood of Morphaz" npc 10922 only Priest
+
+step Archmage Xylem
+  zone map 1447
+  when complete 8253
+  tip In Azshara.
+  turnin 8253 "Destroy Morphaz" npc 8379 only Mage
+
+step Ogtinc
+  zone map 1447
+  when complete 8232
+  tip In Azshara.
+  turnin 8232 "The Green Drake" npc 8405 only Hunter
+
+step Muigin
+  zone map 1449
+  when complete 4143
+  tip In Un'Goro Crater.
+  turnin 4143 "Haze of Evil" npc 9119
+
+step Torwa Pathfinder
+  zone map 1446
+  when complete 9053
+  tip In Tanaris.
+  turnin 9053 "A Better Ingredient" npc 9619 only Druid
 
 step Commander Ashlam Valorfist
   zone map 1422
@@ -466,53 +490,11 @@ step Atal'ai Exile
   tip In The Hinterlands.
   turnin 1446 "Jammal'an the Prophet" npc 5598
 
-step Archmage Xylem
-  zone map 1447
-  when complete 8253
-  tip In Azshara.
-  turnin 8253 "Destroy Morphaz" npc 8379 only Mage
-
-step Ogtinc
-  zone map 1447
-  when complete 8232
-  tip In Azshara.
-  turnin 8232 "The Green Drake" npc 8405 only Hunter
-
-step Ogtinc
-  zone map 1447
-  when available 92069
-  tip In Azshara.
-  accept 92069 "Claws That Rend, Tusks that Gore" npc 8405
-
-step Lorekeeper Nok
-  zone map 1447
-  when available 92066
-  tip In Azshara.
-  accept 92066 "The Twin Bears" npc 249853
-
-step Impsy
-  zone map 1448
-  when complete 8422
-  tip In Felwood.
-  turnin 8422 "Trolls of a Feather" npc 14470 only Warlock
-
-step Greta Mosshoof
-  zone map 1448
-  when complete 8257
-  tip In Felwood.
-  turnin 8257 "Blood of Morphaz" npc 10922 only Priest
-
-step Muigin
-  zone map 1449
-  when complete 4143
-  tip In Un'Goro Crater.
-  turnin 4143 "Haze of Evil" npc 9119
-
-step Torwa Pathfinder
-  zone map 1446
-  when complete 9053
-  tip In Tanaris.
-  turnin 9053 "A Better Ingredient" npc 9619 only Druid
+step Brohann Caskbelly
+  zone map 1453
+  when complete 1475
+  tip In Stormwind City.
+  turnin 1475 "Into The Temple of Atal'Hakkar" npc 5384
 
 step Level 53 check
   tip If you are short of 53 after the hand-ins, do another clear of Sunken Temple. Otherwise train, repair and go on.

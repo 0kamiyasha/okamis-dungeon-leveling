@@ -67,7 +67,7 @@ step Maraudon: farm to level 49
 step Vark Battlescar
   zone map 1443
   when complete 7029
-  tip In Desolace. Some stops also give quests for the next dungeons.
+  tip In Desolace.
   turnin 7029 "Vyletongue Corruption" npc 11823
 
 step Selendra
@@ -87,12 +87,6 @@ step Olana Brighthoof
   when complete 96776
   tip In Mulgore.
   turnin 96776 "An'she's Radiance" npc 268557
-
-step Alaana Stormwalker
-  zone map 1412
-  when available 97197
-  tip In Mulgore.
-  accept 97197 "Fragment of the Firelands" npc 259119
 
 step Keeper Remulos
   zone map 1450

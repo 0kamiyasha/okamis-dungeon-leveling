@@ -46,18 +46,6 @@ step Gnomeregan: farm to level 34
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 34
 
-step Krazek
-  zone map 1434
-  when available 95789
-  tip In Stranglethorn Vale. Some stops also give quests for the next dungeons.
-  accept 95789 "Shady Saltseers" npc 773
-
-step Krazek
-  zone map 1434
-  when available 95791
-  tip In Stranglethorn Vale.
-  accept 95791 "The Saltseer Captain" npc 773
-
 step Scooty
   zone map 1434
   when complete 2904

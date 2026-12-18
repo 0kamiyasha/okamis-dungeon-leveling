@@ -339,28 +339,10 @@ step Blackrock Depths: farm to level 56
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 56
 
-step Kibler
-  zone map 1418
-  when available 4862
-  tip In Badlands. Some stops also give quests for the next dungeons.
-  accept 4862 "En-Ay-Es-Tee-Why" npc 10260
-
-step Galamav the Marksman
-  zone map 1418
-  when available 4724
-  tip In Badlands.
-  accept 4724 "The Pack Mistress" npc 9081
-
-step Lexlort
-  zone map 1418
-  when available 4981
-  tip In Badlands.
-  accept 4981 "Operative Bijou" npc 9080
-
 step Warlord Goretooth
   zone map 1418
   when complete 4082
-  tip In Badlands.
+  tip In Badlands. Some stops also give quests for the next dungeons.
   turnin 4082 "KILL ON SIGHT: High Ranking Dark Iron Officials" npc 9077
 
 step Muln Earthfury

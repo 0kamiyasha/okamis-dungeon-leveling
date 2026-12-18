@@ -365,29 +365,17 @@ step Blackrock Depths: farm to level 56
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 56
 
-step King Magni Bronzebeard
-  zone map 1455
-  when onquest 4363
-  tip In Ironforge. Some stops also give quests for the next dungeons.
-  turnin 4363 "The Princess's Surprise" npc 2784
-
-step Kibler
-  zone map 1418
-  when available 4862
-  tip In Badlands.
-  accept 4862 "En-Ay-Es-Tee-Why" npc 10260
-
 step Marshal Maxwell
   zone map 1428
   when complete 4322
   tip In Burning Steppes.
   turnin 4322 "Jail Break!" npc 9560
 
-step Helendis Riverhorn
-  zone map 1428
-  when available 4701
-  tip In Burning Steppes.
-  accept 4701 "Put Her Down" npc 9562
+step King Magni Bronzebeard
+  zone map 1455
+  when onquest 4363
+  tip In Ironforge.
+  turnin 4363 "The Princess's Surprise" npc 2784
 
 step Level 56 check
   tip If you are short of 56 after the hand-ins, do another clear of Blackrock Depths. Otherwise train, repair and go on.

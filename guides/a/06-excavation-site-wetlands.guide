@@ -122,12 +122,6 @@ step High Explorer Magellas
   tip In Ironforge.
   turnin 98824 "Prehistoric Prism" npc 5387
 
-step Librarian Mae Paledust
-  zone map 1455
-  when available 1050
-  tip In Ironforge.
-  accept 1050 "Mythology of the Titans" npc 3979
-
 step Klockmort Spannerspan
   zone map 1455
   when available 2924

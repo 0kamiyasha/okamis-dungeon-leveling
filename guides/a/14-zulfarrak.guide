@@ -121,7 +121,7 @@ step Zul'Farrak: farm to level 47
 step Trenton Lighthammer
   zone map 1446
   when complete 3042
-  tip In Tanaris. Some stops also give quests for the next dungeons.
+  tip In Tanaris.
   turnin 3042 "Troll Temper" npc 7804
 
 step Chief Engineer Bilgewhizzle
@@ -159,12 +159,6 @@ step Archmage Lan'dalock
   when complete 96770
   tip In Alterac Mountains.
   turnin 96770 "The Witch Doctor's Head" npc 20735
-
-step Archmage Lan'dalock
-  zone map 1416
-  when available 96772
-  tip In Alterac Mountains.
-  accept 96772 "The Dragon's Journal" npc 20735
 
 step Thadius Grimshade
   zone map 1419

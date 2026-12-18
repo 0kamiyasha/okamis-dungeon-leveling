@@ -130,7 +130,7 @@ step Krol'dok Stronghold: farm to level 44
 step Sergeant Riftan
   zone map 2548
   when complete 94983
-  tip In Riverglades. Some stops also give quests for the next dungeons.
+  tip In Riverglades.
   turnin 94983 "Twilight Mementos" npc 258023
 
 step Alphonse Dumas
@@ -150,12 +150,6 @@ step Ashe Amberhall
   when complete 94984
   tip In Riverglades.
   turnin 94984 "Tome of Twilight" npc 257591
-
-step Archmage Lan'dalock
-  zone map 1416
-  when available 96770
-  tip In Alterac Mountains.
-  accept 96770 "The Witch Doctor's Head" npc 20735
 
 step Ranath Nightstride
   zone map 1416

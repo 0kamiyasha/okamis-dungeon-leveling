@@ -87,23 +87,11 @@ step Gnomeregan: farm to level 31
   tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
   level 31
 
-step Tinkmaster Overspark
+step Talvash del Kissel
   zone map 1455
-  when complete 2922
+  when onquest 2947
   tip In Ironforge. Some stops also give quests for the next dungeons.
-  turnin 2922 "Save Techbot's Brain!" npc 7944
-
-step High Tinker Mekkatorque
-  zone map 1455
-  when complete 2929
-  tip In Ironforge.
-  turnin 2929 "The Grand Betrayal" npc 7937
-
-step Master Mechanic Castpipe
-  zone map 1455
-  when complete 2930
-  tip In Ironforge.
-  turnin 2930 "Data Rescue" npc 7950
+  turnin 2947 "Return of the Ring" npc 6826
 
 step Klockmort Spannerspan
   zone map 1455
@@ -111,17 +99,23 @@ step Klockmort Spannerspan
   tip In Ironforge.
   turnin 2924 "Essential Artificials" npc 6169
 
-step Librarian Mae Paledust
+step Master Mechanic Castpipe
   zone map 1455
-  when available 1050
+  when complete 2930
   tip In Ironforge.
-  accept 1050 "Mythology of the Titans" npc 3979
+  turnin 2930 "Data Rescue" npc 7950
 
-step Talvash del Kissel
+step High Tinker Mekkatorque
   zone map 1455
-  when onquest 2947
+  when complete 2929
   tip In Ironforge.
-  turnin 2947 "Return of the Ring" npc 6826
+  turnin 2929 "The Grand Betrayal" npc 7937
+
+step Tinkmaster Overspark
+  zone map 1455
+  when complete 2922
+  tip In Ironforge.
+  turnin 2922 "Save Techbot's Brain!" npc 7944
 
 step Ozzie Togglevolt
   zone map 1426

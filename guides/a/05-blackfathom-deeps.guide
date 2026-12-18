@@ -46,7 +46,7 @@ step Blackfathom Deeps: farm to level 27
 step Dawnwatcher Selgorm
   zone map 1457
   when complete 1200
-  tip In Darnassus. Some stops also give quests for the next dungeons.
+  tip In Darnassus.
   turnin 1200 "Blackfathom Villainy" npc 4783
 
 step Argent Guard Manados
@@ -60,30 +60,6 @@ step Gerrig Bonegrip
   when complete 971
   tip In Ironforge.
   turnin 971 "Knowledge in the Deeps" npc 2786
-
-step Klockmort Spannerspan
-  zone map 1455
-  when available 2924
-  tip In Ironforge.
-  accept 2924 "Essential Artificials" npc 6169
-
-step High Tinker Mekkatorque
-  zone map 1455
-  when available 2929
-  tip In Ironforge.
-  accept 2929 "The Grand Betrayal" npc 7937
-
-step Tinkmaster Overspark
-  zone map 1455
-  when available 2922
-  tip In Ironforge.
-  accept 2922 "Save Techbot's Brain!" npc 7944
-
-step Master Mechanic Castpipe
-  zone map 1455
-  when available 2930
-  tip In Ironforge.
-  accept 2930 "Data Rescue" npc 7950
 
 step Level 27 check
   tip If you are short of 27 after the hand-ins, do another clear of Blackfathom Deeps. Otherwise train, repair and go on.

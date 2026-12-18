@@ -70,23 +70,17 @@ step Mazu'kon
   tip In Mulgore.
   accept 96774 "Ancient Gurubashi Idol" npc 264074
 
-step Varimathras
-  zone map 1458
-  when complete 6521
-  tip In Undercity.
-  turnin 6521 "An Unholy Alliance" npc 2425
-
-step Patrick Garrett
-  zone map 1458
-  when available 2342
-  tip In Undercity.
-  accept 2342 "Reclaimed Treasures" npc 5651
-
 step Andrew Brownell
   zone map 1458
   when complete 3341
   tip In Undercity.
   turnin 3341 "Bring the End" npc 2308
+
+step Varimathras
+  zone map 1458
+  when complete 6521
+  tip In Undercity.
+  turnin 6521 "An Unholy Alliance" npc 2425
 
 step Level 40 check
   tip If you are short of 40 after the hand-ins, do another clear of Razorfen Downs. Otherwise train, repair and go on.

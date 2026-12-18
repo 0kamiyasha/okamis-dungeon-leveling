@@ -49,12 +49,6 @@ step Deathstalker Agent
   tip In Wetlands. Some stops also give quests for the next dungeons.
   turnin 95682 "Open the Maw" npc 13155
 
-step Nogg
-  zone map 1454
-  when available 2841
-  tip In Orgrimmar.
-  accept 2841 "Rig Wars" npc 3412
-
 step Borstan
   zone map 1454
   when complete 95697

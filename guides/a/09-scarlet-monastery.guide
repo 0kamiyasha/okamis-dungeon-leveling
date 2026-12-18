@@ -100,23 +100,11 @@ step Magus Olvek
   tip In Alterac Mountains. Some stops also give quests for the next dungeons.
   turnin 96800 "Past Due" npc 264265
 
-step Ranath Nightstride
-  zone map 1416
-  when available 96771
-  tip In Alterac Mountains.
-  accept 96771 "Vengeance of the Highborne" npc 268425
-
 step Archmage Lan'dalock
   zone map 1416
   when available 96773
   tip In Alterac Mountains.
   accept 96773 "The Coldbringer's Eye" npc 20735
-
-step Archmage Timear
-  zone map 1416
-  when available 97130
-  tip In Alterac Mountains.
-  accept 97130 "Ancient Gurubashi Secrets" npc 31439
 
 step Raleigh the Devout
   zone map 1424

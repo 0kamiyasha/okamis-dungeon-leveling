@@ -52,23 +52,17 @@ step Myriam Moonsinger
   tip In The Barrens. Some stops also give quests for the next dungeons.
   turnin 6626 "A Host of Evil" npc 12866
 
-step Ranath Nightstride
+step Archmage Lan'dalock
   zone map 1416
-  when available 96771
+  when complete 96773
   tip In Alterac Mountains.
-  accept 96771 "Vengeance of the Highborne" npc 268425
+  turnin 96773 "The Coldbringer's Eye" npc 20735
 
 step Archmage Timear
   zone map 1416
   when available 97130
   tip In Alterac Mountains.
   accept 97130 "Ancient Gurubashi Secrets" npc 31439
-
-step Archmage Lan'dalock
-  zone map 1416
-  when complete 96773
-  tip In Alterac Mountains.
-  turnin 96773 "The Coldbringer's Eye" npc 20735
 
 step Archbishop Benedictus
   zone map 1453

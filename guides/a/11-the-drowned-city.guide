@@ -113,12 +113,6 @@ step Krazek
   tip In Stranglethorn Vale.
   turnin 95791 "The Saltseer Captain" npc 773
 
-step Archmage Lan'dalock
-  zone map 1416
-  when available 96770
-  tip In Alterac Mountains.
-  accept 96770 "The Witch Doctor's Head" npc 20735
-
 step Archmage Timear
   zone map 1416
   when complete 97130

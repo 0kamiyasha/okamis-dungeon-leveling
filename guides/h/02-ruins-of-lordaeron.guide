@@ -110,7 +110,7 @@ step Ruins of Lordaeron: farm to level 20
 step Deathguard Kristof
   zone map 1420
   when complete 92422
-  tip In Tirisfal Glades. Some stops also give quests for the next dungeons.
+  tip In Tirisfal Glades.
   turnin 92422 "The Wrath of Rath'mael" npc 251001
 
 step Oran Snakewrithe
@@ -118,12 +118,6 @@ step Oran Snakewrithe
   when onquest 95204
   tip In Undercity.
   turnin 95204 "Crest of Lordaeron" npc 7825
-
-step Keeper Bel'dugur
-  zone map 1458
-  when available 1013
-  tip In Undercity.
-  accept 1013 "The Book of Ur" npc 2934
 
 step Master Apothecary Faranell
   zone map 1458
@@ -166,18 +160,6 @@ step Morbin Lightbane
   when complete 92421
   tip In Undercity.
   turnin 92421 "Light's Justice" npc 266484
-
-step Dalar Dawnweaver
-  zone map 1421
-  when available 1014
-  tip In Silverpine Forest.
-  accept 1014 "Arugal Must Die" npc 1938
-
-step High Executor Hadrec
-  zone map 1421
-  when available 1098
-  tip In Silverpine Forest.
-  accept 1098 "Deathstalkers in Shadowfang" npc 1952
 
 step Tabitha Heartweaver
   zone map 1421

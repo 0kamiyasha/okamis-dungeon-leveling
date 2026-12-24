@@ -129,21 +129,58 @@ step Parqual Fintallas
   turnin 1159 -- Parqual Fintallas
   accept 1160 "Test of Lore" npc 4488
 
-step Scarlet Monastery: quest run
+step Scarlet Monastery: Graveyard quest run
   zone map 1420
-  tip Do the Library first: the Scarlet Key from Arcanist Doan's chest opens Armory and Cathedral. Leave line of sight before Doan's Detonation. Step out of Herod's Whirlwind. Clear the whole chapel before Mograine.
-  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it. Not every quest has to be done in one run: skip this step when you want to move on, and only finished quests are handed in.
-  enter "Scarlet Monastery" @85.2,31.3 map 1420 live
-  complete 1113 "Hearts of Zeal" @85.2,31.3 map 1420 live
-  complete 1160 "Test of Lore" @85.2,31.3 map 1420 live
-  complete 1049 "Compendium of the Fallen" @85.2,31.3 map 1420 live only Orc,Tauren,Troll,Skyborne
-  complete 1951 "Rituals of Power" @85.2,31.3 map 1420 live only Mage
-  complete 1048 "Into The Scarlet Monastery" @85.2,31.3 map 1420 live
+  tip The Graveyard: ghosts, torturers and Interrogator Vishas, with Bloodmage Thalnos at the end. Its mobs are 25 to 34, too low to farm at this level, so clear it once.
+  enter "Scarlet Monastery" @84.9,30.7 map 1420 live
+  accept 1051 @84.9,30.7 map 1420 live npc 3981 optional -- Vorrel Sengutz's ghost, in the Graveyard: his wedding ring is outside, on the way to the hand-ins
 
-step Scarlet Monastery: farm to level 38
-  tip The farm for these levels. Cathedral and Armory are packed with humanoids that pull in groups. Rotate the wings as you level: Graveyard and Library first, Armory and Cathedral from about 36.
-  tip About 21,500 XP per full clear from kills at level 36 in a group of five (kill speed from logged runs, no rested XP). Expect around 11 more clears.
-  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour. Your finished quests count towards the target, so hand them in when the guide moves on.
+step Scarlet Monastery: Library quest run
+  zone map 1420
+  tip The Library: Houndmaster Loksey, then Arcanist Doan at the end. Doan's chest holds the Scarlet Key, which opens the Armory and Cathedral doors: someone in the group needs it. Leave his line of sight before his Detonation.
+  tip Everyone should be within 12 levels of the mobs: if one player is 13 or more above a mob, nobody gets XP for it.
+  enter "Scarlet Monastery" @85.3,32.1 map 1420 live
+  complete 1113 "Hearts of Zeal" @85.3,32.1 map 1420 live
+  complete 1160 "Test of Lore" @85.3,32.1 map 1420 live
+  complete 1049 "Compendium of the Fallen" @85.3,32.1 map 1420 live only Orc,Tauren,Troll,Skyborne
+  complete 1951 "Rituals of Power" @85.3,32.1 map 1420 live only Mage
+  kill 3974 @85.3,32.1 map 1420 live quest 1048 -- Houndmaster Loksey, in the Library
+
+step Scarlet Monastery: Library to level 36
+  zone map 1420
+  tip Clear to Doan and reset. The halls before Loksey are the quickest pulls.
+  tip About 5,500 XP per clear from kills at level 35 in a group of five (estimated from spawn counts, no rested XP): around 24 clears from 34 to 36, fewer with the quest hand-ins.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour.
+  enter "Scarlet Monastery" @85.3,32.1 map 1420 live
+  level 36
+
+step Scarlet Monastery: Armory quest run
+  zone map 1420
+  tip The Armory: a long hall of soldiers and guardsmen up to Herod. Step out of his Whirlwind and kill the trainees that rush in after him.
+  enter "Scarlet Monastery" @85.6,31.6 map 1420 live
+  kill 3975 @85.6,31.6 map 1420 live quest 1048 -- Herod, in the Armory
+
+step Scarlet Monastery: Armory to level 37
+  zone map 1420
+  tip Clear to Herod and reset: the packs stand close together and nothing here is slow.
+  tip About 5,000 XP per clear from kills at level 36 in a group of five (estimated from spawn counts, no rested XP): around 14 clears from 36 to 37, fewer with the quest hand-ins.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour.
+  enter "Scarlet Monastery" @85.6,31.6 map 1420 live
+  level 37
+
+step Scarlet Monastery: Cathedral quest run
+  zone map 1420
+  tip The Cathedral: clear the courtyard, then the whole chapel before you pull Mograine. Whitemane comes in when he falls and raises him once.
+  enter "Scarlet Monastery" @85.3,30.7 map 1420 live
+  kill 3977 @85.3,30.7 map 1420 live quest 1048 -- High Inquisitor Whitemane, in the Cathedral
+  kill 3976 @85.3,30.7 map 1420 live quest 1048 -- Scarlet Commander Mograine, in the Cathedral
+
+step Scarlet Monastery: Cathedral to level 38
+  zone map 1420
+  tip Clear the courtyard and the chapel, kill Fairbanks, Mograine and Whitemane, reset.
+  tip About 7,500 XP per clear from kills at level 37 in a group of five (estimated from spawn counts, no rested XP): around 11 clears from 37 to 38, fewer with the quest hand-ins.
+  tip Reset: everyone leaves, then the leader right-clicks their own portrait and picks Reset all instances. You can enter ten instances per hour.
+  enter "Scarlet Monastery" @85.3,30.7 map 1420 live
   level 38
 
 step Andrew Brownell
@@ -170,6 +207,16 @@ step Varimathras
   tip In Undercity.
   turnin 1048 "Into The Scarlet Monastery" npc 2425
 
+step Vorrel's Revenge
+  zone map 1416
+  tip In Alterac Mountains.
+  collect 5538 quest 1051.1 -- Vorrel's Wedding Ring, from Nancy Vishas
+
+step Monika Sengutz
+  zone map 1416
+  tip In Alterac Mountains.
+  turnin 1051 -- Monika Sengutz
+
 step Sage Truthseeker
   zone map 1456
   when complete 1049
@@ -183,5 +230,5 @@ step Tabetha
   turnin 1951 "Rituals of Power" npc 6546 only Mage
 
 step Level 38 check
-  tip If you are short of 38 after the hand-ins, do another clear of Scarlet Monastery. Otherwise train, repair and go on.
+  tip If you are short of 38 after the hand-ins, do another clear of Scarlet Monastery Cathedral. Otherwise train, repair and go on.
   level 38
